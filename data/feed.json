@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:35:37.641625+00:00",
+  "updated": "2026-12-05T23:41:24.613982+00:00",
   "errors": [],
   "items": [
     {
@@ -37,15 +37,6 @@
       "source": "Business Insider Africa",
       "kind": "뉴스·기관 발표",
       "evidence": "Africa’s richest country takes the lead in advanced manufacturing as an aerospace company installs Africa's first robotic metal-printing system    Business Insider Africa"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "Sponsored Content | Stop Clapping. START BUILDING. - U.S. Naval Institute",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmpyM3BCczFJbHFSNi1hb29Kd2N5a3hLLWhVWm5ScHAtaE1NeGRGYU1uQkRhUFhXOEdLdXIzOGpZb2ZZdVFBTnRHTTA1WFJqbGxNQWlQMzQtMnhFTEZoQXJDcjg0VFJoSy04U2tuWGpoX0QzUURFelN6d0pmNmoyWFFlay1mR3dH?oc=5",
-      "date": "Tue, 01 Dec 2026 13:00:39 GMT",
-      "source": "U.S. Naval Institute",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Sponsored Content | Stop Clapping. START BUILDING.    U.S. Naval Institute"
     },
     {
       "category": "DED·WAAM",
@@ -301,15 +292,6 @@
     },
     {
       "category": "PBF",
-      "title": "ORNL’s 3D Printed Tungsten Tiles Survive Live Plasma in Nuclear Reactor Test - 3D Printing Industry",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazZfSjRhbTFEWktFWXl6SU1mb0o1ZGNtYldiN2tVSzlXNEY5MWt6TjlVOERmZUNEcENlM0tQVjJTSlR1cGZqOFRuQS11bXh0RUl3bjN0T2Q0ZVl6MmU0UjRiN3hNbHhMekdkU3VKMGtBX2tlckhPVU5BRzRGNy1qUmk5RmdDLTVFcWFocFNkblVhRGt4RE5sZU12VXdqTE90VGQyWHkyNEdrbTJRdFRkUllRQTdPNmxPMWhZ?oc=5",
-      "date": "Mon, 30 Nov 2026 15:13:05 GMT",
-      "source": "3D Printing Industry",
-      "kind": "뉴스·기관 발표",
-      "evidence": "ORNL’s 3D Printed Tungsten Tiles Survive Live Plasma in Nuclear Reactor Test    3D Printing Industry"
-    },
-    {
-      "category": "PBF",
       "title": "Fives AddUp, Dyndrite partner for additive manufacturing software integration - Today's Medical Developments",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjVGN3pSUlJrZjBKQ3FKanYwdlJnU25mQ0tSbTZKYms5bHNBT0JSTEFVXy0wbXF2Slc0aW9zeENWMnRCWFVwTUVrSnVfVFI2ODc0WExUMnZqaVR0cU9jaTRfQWZkazgwcHdDQkROQWFhMjFZbl94eG1BdDJfejZTRXdrLWF4Z0RDOXNxbTQxNzdpY0kyX3B1akJyS0V1eVBtRDlfNW5vc0RJTXdwQ1d6dWREazNYXzVRNTFGQw?oc=5",
       "date": "Fri, 04 Dec 2026 06:00:00 GMT",
@@ -433,6 +415,15 @@
       "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
       "evidence": "Exploratory Ultrasonic Treatment Shows Smaller Subsurface Impact Damage in 3D-Printed PLA    Bioengineer.org"
+    },
+    {
+      "category": "FDM",
+      "title": "Beyond Buying Machines: How Manufacturing SMEs Can Level Up with 3D Printing - JurnalPost",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmpFTTNjbmM0OXM5b1hMc05KdlhSM1Y1ZjJ4QnUyaFZpQWhQT2FEZ3huQ1FDVWVHVnhrTE1kZU9jNVFQenhIcFI3V2x2NzFpMUtldzZYcU8yTXZHT04zaXNVMXM5dk0yVHZxc1l2N2J0WlNGV2lLMUhaQkN0UkxWNEZXVlBhcktyaGtPblJCQjZtMHhaZ3VCT0kzM2h6MFpnX0lOODNVTmt5RUJ1?oc=5",
+      "date": "Sun, 29 Nov 2026 17:56:39 GMT",
+      "source": "JurnalPost",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Beyond Buying Machines: How Manufacturing SMEs Can Level Up with 3D Printing    JurnalPost"
     },
     {
       "category": "FDM",
@@ -730,6 +721,24 @@
       "source": "PhilPapers (PhilPapers Foundation)",
       "kind": "논문·연구자료",
       "evidence": "Electrified agricultural machinery increasingly relies on permanent-magnet synchronous motor drives that must remain dependable under variable traction, terrain-induced vibration, thermal cycling, contamination, and intermittent duty. Existing work offers mature methods for motor fault diagnosis, digital twins, predictive maintenance, and distributed-drive fault-tolerant control, but their health information is often not shared across diagnosis, maintenance, and control. This article develops a multiphysics digital-twin framework in which electrical, thermal, mechanical, and vibrational evidence maintains a probabilistic health belief that constrains both supervisory maintenance decisions and torque redistribution. The framework formalizes observability, uncertainty-aware health factors, deterministic safety shielding, multi-rate fallback logic, and agriculture-specific traction constraints. Reproducible low-fidelity numerical studies provide preliminary support for context-conditioned residual diagnosis and the revised thermal-continuity trade-off underlying health-aware derating, including robustness and sensitivity analyses. They do not validate sim-to-real transfer or the reinforcement-learning policy itself; those hypotheses remain open for dynamometer and hardware-in-the-loop testing. The results are therefore interpreted as mechanism-level evidence rather than field-performance validation."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Sponsored Content | Stop Clapping. START BUILDING. - U.S. Naval Institute",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmpyM3BCczFJbHFSNi1hb29Kd2N5a3hLLWhVWm5ScHAtaE1NeGRGYU1uQkRhUFhXOEdLdXIzOGpZb2ZZdVFBTnRHTTA1WFJqbGxNQWlQMzQtMnhFTEZoQXJDcjg0VFJoSy04U2tuWGpoX0QzUURFelN6d0pmNmoyWFFlay1mR3dH?oc=5",
+      "date": "Tue, 01 Dec 2026 13:00:39 GMT",
+      "source": "U.S. Naval Institute",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Sponsored Content | Stop Clapping. START BUILDING.    U.S. Naval Institute"
+    },
+    {
+      "category": "PBF",
+      "title": "ORNL’s 3D Printed Tungsten Tiles Survive Live Plasma in Nuclear Reactor Test - 3D Printing Industry",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazZfSjRhbTFEWktFWXl6SU1mb0o1ZGNtYldiN2tVSzlXNEY5MWt6TjlVOERmZUNEcENlM0tQVjJTSlR1cGZqOFRuQS11bXh0RUl3bjN0T2Q0ZVl6MmU0UjRiN3hNbHhMekdkU3VKMGtBX2tlckhPVU5BRzRGNy1qUmk5RmdDLTVFcWFocFNkblVhRGt4RE5sZU12VXdqTE90VGQyWHkyNEdrbTJRdFRkUllRQTdPNmxPMWhZ?oc=5",
+      "date": "Mon, 30 Nov 2026 15:13:05 GMT",
+      "source": "3D Printing Industry",
+      "kind": "뉴스·기관 발표",
+      "evidence": "ORNL’s 3D Printed Tungsten Tiles Survive Live Plasma in Nuclear Reactor Test    3D Printing Industry"
     }
   ]
 }
