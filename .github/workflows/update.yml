@@ -1,1 +1,63 @@
+name: Update AM Radar
 
+"on":
+  workflow_dispatch: {}
+  schedule:
+    - cron: '0 21 * * *'
+    - cron: '0 23 * * *'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Collect and summarize AM news
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ "${{ github.event.schedule }}" = '0 21 * * *' ]; then
+            python update.py collect
+          elif [ "${{ github.event.schedule }}" = '0 23 * * *' ]; then
+            python update.py publish
+          else
+            python update.py all
+          fi
+
+      - name: Save updated data
+        run: |
+          git config user.name "AM Radar Bot"
+          git config user.email "radar@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Update technology feed"
+          git push
+
+      - name: Configure GitHub Pages
+        if: github.event.schedule != '0 21 * * *'
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: github.event.schedule != '0 21 * * *'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy GitHub Pages
+        if: github.event.schedule != '0 21 * * *'
+        uses: actions/deploy-pages@v4
