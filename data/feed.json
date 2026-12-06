@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:41:24.613982+00:00",
+  "updated": "2026-12-06T23:42:18.220664+00:00",
   "errors": [],
   "items": [
     {
@@ -49,15 +49,6 @@
     },
     {
       "category": "DED·WAAM",
-      "title": "South African company becomes first in Africa to deploy a robotic wire-laser DED system - Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTW1ZNW5oR3NrenVVNEExZndnZi1kQlg4VjdZRmIwcFVmelhYdXFQRkE4RmtHb1hXcm4yZ3RtYnNMV2lLSjAyLU9SOGdZbGtFamhYcWdLRS1GWVQyTGhUcEVvZlNBQ2I3dWxldkh6MVJZSjAzM2NZRk0tbFJnT01UTjV3eDJhV1BNOXNtR3RIcTVxcjYyWktvXzZEVjlweFdnNllJX1l2d3RVT0lLQzRuREE2ZEZZdHhLZ3p2U2JOZ2plTC05eVZENFV1SUpDZzNhWUVBVXJuOA?oc=5",
-      "date": "Tue, 01 Dec 2026 07:26:00 GMT",
-      "source": "Engineering News",
-      "kind": "뉴스·기관 발표",
-      "evidence": "South African company becomes first in Africa to deploy a robotic wire-laser DED system    Engineering News"
-    },
-    {
-      "category": "DED·WAAM",
       "title": "RoboDK expands CAM software with features for robot-assisted 3D printing - 3Druck.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2RqSnNId0hJMHNVZHBNb0pXUkhuLWFVRjVsejVPeVQ4Ym1BbTI3THl1b2Z5V1gwVzRQWmNYN2ZhUHV1UEx4QnE4dHlqRk5EdS00QkxEb0FPTHdtX0VueEh0aFB2cEJaa3QyT09sY3BWZTRVV0NYRWtrbkFncndsS1pLMzlkMlVYV1J6MjJNalZZaEFQdE5Qa1VlVHRwYkIyeEJKaHdoYTZreFdTV3BqWlZFbw?oc=5",
       "date": "Fri, 04 Dec 2026 18:31:42 GMT",
@@ -67,30 +58,12 @@
     },
     {
       "category": "DED·WAAM",
-      "title": "Petrawell adopts robot-assisted metal 3D printing with Meltio Engine Blue - 3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONG1tcXpVRzgzOEdjZm9YdklYR0t0Z1Juc1kzN0pBcUhmLUp3Mzd2SjFuRWdRYUV2MUdxU2tJZU1IY3o5bTgxUEhrT2lFcmRmVnBxV3F6MHhmVm8yaHFybGZlVjNkaHQ0bWFyZ1E3TjIyalRDSGM1U3pVcEZEbnZzMG9fVnRBMEdiWURjcHhWRlBCRXJKLTlFZk1xVjJoY1NCbFJ4Z1BBQk1SZXlpenN6d1U0V2haZ0tMUXF3?oc=5",
-      "date": "Tue, 01 Dec 2026 14:55:47 GMT",
-      "source": "3Druck.com",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Petrawell adopts robot-assisted metal 3D printing with Meltio Engine Blue    3Druck.com"
-    },
-    {
-      "category": "DED·WAAM",
       "title": "Meltio expands its metal 3D printing to the African market - Foro3D",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSV92eUtqMUNyUThkY19oRERtaEh3Z1hOWUFlWW44Yi1Tb1pKY0czZHJfWV9pZmp2WDVneE5EaUVTVUw2QnBudzFsMWVtalJHNE9pWGRLcklla0V1bnE4ZERyNE9YV01yeGtDNm4tM0JNNW5yXzF3TXpwcDN1U3VJOWoySGItcU1rNEw2dUFYSEt3VFU0U0RkSVFRSVlwMWx2LXc?oc=5",
       "date": "Fri, 04 Dec 2026 14:28:42 GMT",
       "source": "Foro3D",
       "kind": "뉴스·기관 발표",
       "evidence": "Meltio expands its metal 3D printing to the African market    Foro3D"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "Petrawell Installs Wire-Laser Metal Deposition in Cape Town - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcU5fd050TWZZUUhkczJWdFpfbzU3NHQyM2lYVGhPc01uRVI0aXBsMmlCZGM3cURlUVg3a0lmSlRybzE3X2tMVzUwRS1uS1ZzUW1qek9WOFd2RWdOQ2lONXBXU2xYa3ozcnNQYmNsQVZuSzJHU1g1UmJ2My16OXZlMDMyVzRMTjJrYVlQTHNDeDdpalNJSi1J?oc=5",
-      "date": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "source": "Wisevoter",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Petrawell Installs Wire-Laser Metal Deposition in Cape Town    Wisevoter"
     },
     {
       "category": "DED·WAAM",
@@ -181,15 +154,6 @@
       "source": "World Journal of Gastroenterology",
       "kind": "논문·연구자료",
       "evidence": "Inflammatory bowel disease (IBD) is a chronic inflammatory intestinal disorder affecting more than 7 million people worldwide, with a growing global burden. Psychological stress may aggravate intestinal inflammation by disrupting autonomic nervous system (ANS) balance. This review considers the contribution of the ANS to stress-related IBD. Sympathetic and vagal pathways can exert distinct effects on intestinal barrier integrity, immune responses, and inflammatory activity through neurotransmitters and neuroimmune signaling. We also explore ANS-targeted therapies, such as β-blockers and vagus nerve stimulation, as potential precision interventions for IBD."
-    },
-    {
-      "category": "BAAM",
-      "title": "CR-3D adds direct pellet extrusion with P65X+: Technical Specifications and Pricing - 3D Printing Industry",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVl85bjNJcWItUzlZNGRSTWF2WW5DN3E5dktJak02UEZrOE1ibnNjQUM1dXh6NTRoODVxdTBwcm9Tel9xREV1TG5SZ1Z1MldNdHI0R0FRdUlFVkZqTGVmaUw4eUtxQXZKcnRJRktwcVpVejJPdnR5a0NobnFyM3hxVDhwNGx2QUVrU1dHX0RWdjFVSXF0R1BLa3AwczI4dTR1bXpEZjZXWGY5Q2owVUUtT1pwOS16ZS1zRmgweXgzaUEyQUE?oc=5",
-      "date": "Mon, 30 Nov 2026 11:49:21 GMT",
-      "source": "3D Printing Industry",
-      "kind": "뉴스·기관 발표",
-      "evidence": "CR-3D adds direct pellet extrusion with P65X+: Technical Specifications and Pricing    3D Printing Industry"
     },
     {
       "category": "BAAM",
@@ -301,21 +265,21 @@
     },
     {
       "category": "PBF",
+      "title": "2 DN Solutions engineers receive government awards for manufacturing innovation - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVV9UMTlyVWlxM1JDd0hzUjZ4Z0NpVktsX1BOVm1iSDdWdWNSU3IyUlFFMUFrRFdfVm5TVGloQW5KcFRYa3ZTa2NxQ3ZnTTd4LWtUanl2UWVUdk9nc01aY21KMjk3MzVqS2tyQVBROVlUXzl5U19hNlBOcDRvUk1IUmhn0gGWAUFVX3lxTE1aQS1BellQODVDblBRQkQxaDNsbjkta3otYXJRcW9ZZ3ZGWkF1T2w2MU5LOS1RLUYxTVFyazA2VS1icG15Vjh2UTBwd2RGQXQ0ZDN3ckE1aFNZZ0lFR3BzSHp3TDU2XzNFYXBNWEdzREFLM01rNEI4cnFQeHlxVGMyeS05WmJZcTVYUmpDQjBpMzB3Y0kwdw?oc=5",
+      "date": "Thu, 03 Dec 2026 04:34:00 GMT",
+      "source": "Chosunbiz",
+      "kind": "뉴스·기관 발표",
+      "evidence": "2 DN Solutions engineers receive government awards for manufacturing innovation    Chosunbiz"
+    },
+    {
+      "category": "PBF",
       "title": "Metal 3D Printing: ATLIX Appoints Nick Estock to Lead U.S. Operations - 3Druck.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd09nTm43TlNIXzRoWVc2VWNKY0tMdGJOSnhHLXJta3BKMmFSWkJlRlgwQnl5MTZDb1BwMVlST3BJYV9pb1lUaTV1dkZWZEYxNTBIdHRUU0x0bDlpMmRDeXNQNXQ3Z3pKQW52OXl6bjdEOFBibmFtbTlRRnhGdHNyQ0hKR2R2ZjZQMHd5bXNjZkpNdXNMcUYxeWVMMnRYV0xqVnJRejJ1eFRwQ3Z5bTJULQ?oc=5",
       "date": "Thu, 03 Dec 2026 18:02:42 GMT",
       "source": "3Druck.com",
       "kind": "뉴스·기관 발표",
       "evidence": "Metal 3D Printing: ATLIX Appoints Nick Estock to Lead U.S. Operations    3Druck.com"
-    },
-    {
-      "category": "PBF",
-      "title": "2 DN Solutions engineers receive government awards for manufacturing innovation - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWkEtQXpZUDg1Q25QUUJEMWgzbG45LWt6LWFyUXFvWWd2RlpBdU9sNjFOSzktUS1GMU1RcmswNlUtYnBteVY4dlEwcHdkRkF0NGQzd3JBNWhTWWdJRUdwc0h6d0w1Nl8zRWFwTVhHc0RBSzNNazRCOHJxUHh5cVRjMnktOVpiWXE1WFJqQ0IwaTMwd2NJMHfSAZYBQVVfeXFMTVpBLUF6WVA4NUNuUFFCRDFoM2xuOS1rei1hclFxb1lndkZaQXVPbDYxTks5LVEtRjFNUXJrMDZVLWJwbXlWOHZRMHB3ZEZBdDRkM3dyQTVoU1lnSUVHcHNIendMNTZfM0VhcE1YR3NEQUszTWs0QjhycVB4eXFUYzJ5LTlaYllxNVhSakNCMGkzMHdjSTB3?oc=5",
-      "date": "Thu, 03 Dec 2026 04:34:00 GMT",
-      "source": "Chosunbiz",
-      "kind": "뉴스·기관 발표",
-      "evidence": "2 DN Solutions engineers receive government awards for manufacturing innovation    Chosunbiz"
     },
     {
       "category": "PBF",
@@ -331,7 +295,7 @@
       "title": "Additive Manufacturing of Functionally Graded Aluminum Matrix Composites for Thermal Management Applications",
       "url": "https://doi.org/10.5281/zenodo.24687340",
       "date": "2027-01-18",
-      "source": "Acta Scientiae",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
       "kind": "논문·연구자료",
       "evidence": "Modern high-power-density electronic devices, electric vehicle inverters, and aerospace avionics demand advanced thermal management materials that simultaneously provide high thermal conductivity (TC) and a low coefficient of thermal expansion (CTE) to mitigate thermomechanical fatigue. Homogeneous aluminum matrix composites (AMCs) often struggle to balance interfacial thermal resistance with structural machinability. In this study, functionally graded aluminum matrix composites (FG-AMCs) comprising an AlSi10Mg matrix reinforced with varying volume fractions (0, 10, 20, and 30 vol.%) of Silicon Carbide (SiC) particles were fabricated via Laser Powder Bed Fusion (LPBF). A continuous compositional gradient was achieved along the build direction (Z-axis) using a multi-hopper powder delivery system. Microstructural characterization via Scanning Electron Microscopy (SEM) and X-Ray Diffraction (XRD) confirmed metallurgical bonding across the graded interfaces without macroscopic delamination, though localized Al4C3 Interfacial phase formation was observed at higher laser energy densities. Thermophysical evaluation revealed a smooth spatial transition in CTE from 21.410-6K-1 in the unreinforced AlSi10Mg base to 13.210-6K-1 at the 30 vol.% SiC top surface, closely matching semiconductor substrates (Si and GaN). Meanwhile, through-thickness thermal conductivity remained high at 158 W/(m.K) due to the suppression of abrupt interfacial thermal barriers. The results demonstrate that LPBF-processed FG-AMCs offer a viable, single-step manufacturing pathway for next-generation, net-shape heat sinks and electronic packaging substrates. Keywords: Additive Manufacturing; Laser Powder Bed Fusion (LPBF); Functionally Graded Materials (FGMs); Aluminum Matrix Composites (AMCs); Thermal Management; Coefficient of Thermal Expansion (CTE); Silicon Carbide (SiC)."
     },
@@ -391,21 +355,21 @@
     },
     {
       "category": "PBF",
+      "title": "New insights into LPSO phase transformation and mechanical property uniformity of Mg-Gd-Y-Zn-Zr alloy fabricated by wire-arc directed energy deposition with interlayer friction stir processing",
+      "url": "https://doi.org/10.1016/j.jma.2026.102364",
+      "date": "2026-12-05",
+      "source": "Journal of Magnesium and Alloys",
+      "kind": "논문·연구자료",
+      "evidence": "Mg-RE-Zn alloys exhibit broad application prospects in fields such as aerospace due to their high strength and good thermal stability. However, coarse grains and continuous brittle phases distributed along grain boundaries generated during conventional additive manufacturing severely constrain the balance between strength and ductility. This study proposes a hybrid manufacturing method that integrates interlayer friction stir processing (IFSP) with wire-arc directed energy deposition (WA-DED) for Mg-Gd-Y-Zn-Zr alloy, aiming to achieve a breakthrough in comprehensive performance through in-situ microstructure regulation. The results indicate that the introduction of IFSP, via intense thermomechanical coupling, refines the average grain size of the as-deposited alloy from approximately 15.9–26.3 µm to about 1.1–2.2 µm, completely fragments the network-like β-(Mg,Zn) 3 (Gd,Y) and LPSO phases along grain boundaries, and promotes the re-dissolution of RE and Zn atoms. Simultaneously, the hybrid process induces the in-situ formation of numerous nanoscale, dispersed metastable LPSO building blocks within the α-Mg matrix. This significantly enhances the thermal stability of the modified microstructure and facilitates phase transformation into stable 14H-LPSO phases during subsequent thermal cycles, thereby constructing a hybrid structure composed of a fine-grained matrix and nano-strengthening phases. Benefiting from this, the hybrid-processed samples exhibit excellent strength-ductility synergy, with yield strength, ultimate tensile strength, and elongation reaching 345 MPa, 375 MPa, and 13.4%, respectively. These values represent increases of approximately 114%, 46%, and 58% compared to those achieved with the single WA-DED process. Moreover, the mechanical properties tend to be consistent across different sampling directions, indicating a significant reduction in anisotropy. This study provides a feasible process solution and theoretical basis for the additive manufacturing of high-performance, low-anisotropy Mg-RE alloys."
+    },
+    {
+      "category": "PBF",
       "title": "Sim-to-real transfer learning for real-time melt pool geometry prediction in directed energy deposition",
       "url": "https://doi.org/10.1007/s00170-026-19549-6",
       "date": "2026-12-04",
       "source": "The International Journal of Advanced Manufacturing Technology",
       "kind": "논문·연구자료",
       "evidence": "In Directed Energy Deposition (DED), melt pool geometry governs part quality, but its depth lies below the surface and cannot be measured directly in real time, a long-standing barrier to closed-loop control. This paper presents a Sim-to-Real transfer learning framework that predicts melt pool width and depth in real time from infrared (IR) imagery and process parameters, bridging physics-based thermal simulation with a small set of experimental data. A multi-input hybrid CNN is pretrained on a large, simulated corpus of surface temperature maps paired with laser power, scan speed, and spot size, then fine-tuned, with all layers unfrozen, on a limited set of labeled IR frames from single-track builds. Against a baseline trained on experiments alone, the fine-tuned model is more accurate and converges faster and more stably, with the clearest gains for depth in the low-data regime (for small training sets it reaches R² > 0.7 where the baseline stays below 0.2). On six previously unseen single-track builds, frame-by-frame real-time prediction yields a mean absolute percentage error (MAPE) of 7.41% for width and 22.45% for depth, versus 29.35% and 74.66% for the baseline. An input ablation confirms that pairing thermal imagery with process parameters gives the best accuracy. Together these results show the approach is practical for sensor-driven monitoring and points toward closed-loop control in metal additive manufacturing."
-    },
-    {
-      "category": "PBF",
-      "title": "OpenLattice: a research-oriented platform for accelerating design-to-manufacturing workflow of diverse lattice architectures for additive manufacturing",
-      "url": "https://doi.org/10.1007/s40964-026-02098-5",
-      "date": "2026-12-04",
-      "source": "Progress in Additive Manufacturing",
-      "kind": "논문·연구자료",
-      "evidence": "Designing functionally graded lattices requires a workflow that connects geometry generation, effective material properties and structural optimization. This paper presents OpenLattice, a research-oriented, Python-based platform that combines these tasks in a single environment. The software generates triply periodic minimal surface (TPMS), strut-based and auxetic lattices and computes their anisotropic effective elastic and thermal properties by numerical homogenization. The density-dependent properties are used in homogenization-based topology optimization (HMTO), and the optimized density field is reconstructed as a continuously graded lattice that is exported as an STL surface for additive manufacturing and as a voxel mesh for finite element analysis (FEA). The homogenization results agree closely with published elastic and thermal property curves. For a Messerschmitt-Bölkow-Blohm (MBB) beam and a flatwise compression benchmark, the HMTO stiffness differs from the reference values by 5.6% and 0.7%, respectively. Full-resolution finite element analyses of the reconstructed lattices, with up to 54 million elements, confirm the HMTO stiffness within about 4% at the finest reconstruction resolution when at least three elements per unit-cell edge are used in the optimization, while each HMTO analysis requires only a fraction of the time of a single full-resolution analysis. Additionally, the examples show that high reconstruction resolution is essential to capture the thinnest cell walls. OpenLattice is intended for academic research and for developing and benchmarking graded lattice design methods."
     },
     {
       "category": "FDM",
@@ -415,15 +379,6 @@
       "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
       "evidence": "Exploratory Ultrasonic Treatment Shows Smaller Subsurface Impact Damage in 3D-Printed PLA    Bioengineer.org"
-    },
-    {
-      "category": "FDM",
-      "title": "Beyond Buying Machines: How Manufacturing SMEs Can Level Up with 3D Printing - JurnalPost",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmpFTTNjbmM0OXM5b1hMc05KdlhSM1Y1ZjJ4QnUyaFZpQWhQT2FEZ3huQ1FDVWVHVnhrTE1kZU9jNVFQenhIcFI3V2x2NzFpMUtldzZYcU8yTXZHT04zaXNVMXM5dk0yVHZxc1l2N2J0WlNGV2lLMUhaQkN0UkxWNEZXVlBhcktyaGtPblJCQjZtMHhaZ3VCT0kzM2h6MFpnX0lOODNVTmt5RUJ1?oc=5",
-      "date": "Sun, 29 Nov 2026 17:56:39 GMT",
-      "source": "JurnalPost",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Beyond Buying Machines: How Manufacturing SMEs Can Level Up with 3D Printing    JurnalPost"
     },
     {
       "category": "FDM",
@@ -496,15 +451,6 @@
       "source": "VoxelMatters",
       "kind": "뉴스·기관 발표",
       "evidence": "Orange Maker now licensing rotational SLA 3D printing    VoxelMatters"
-    },
-    {
-      "category": "SLA",
-      "title": "A teenager's 160-printer warehouse shows how 3D printing outgrew the hobby shop - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeDFiRklVVlUzeFdtalZPcFBmdGhZcF9WbTl1MFp1enFzUnEwOU05c1BVUTJGMFhSWWhKQ0RfZVJFUnZCSFhaa3gzRVN1NVlWWWVsRWJqSll3M1dUMzhrSXUzWlZZRkpXb3F5b2cydmJidk0tZWtTaTlqZDhBeXdPR1NZNEg5eVpLSkwzbg?oc=5",
-      "date": "Sun, 29 Nov 2026 14:19:00 GMT",
-      "source": "Fortune",
-      "kind": "뉴스·기관 발표",
-      "evidence": "A teenager's 160-printer warehouse shows how 3D printing outgrew the hobby shop    Fortune"
     },
     {
       "category": "SLA",
@@ -625,30 +571,21 @@
     },
     {
       "category": "SLA",
-      "title": "Real-time horizontal parallax only holographic stereogram display using a 14K liquid crystal panel",
-      "url": "https://doi.org/10.1117/12.3118557",
+      "title": "On the Mechanism of Catalytic Chain Transfer Photopolymerization (CCTP2): the Good, the Bad, and the Ugly",
+      "url": "https://doi.org/10.1021/acscatal.6c08369",
       "date": "2026-12-05",
-      "source": "OpenAlex",
+      "source": "ACS Catalysis",
       "kind": "논문·연구자료",
-      "evidence": "It is realized that 14K (13,320 x 5,120 pixel) horizontal parallax only holographic stereogram display with a transmission liquid crystal panel, which is originally designed for stereolithography 3D printer. The liquid crystal panel is 256.5 mm (10.1”) diagonal size with polarizers, and a transmission hologram can be reconstructed. Since the pixel pitch of the panel is 16.7 µm in horizontal and 24.4 µm in vertical that provides small reconstructed image but binocular observation is possible with some motion parallax. Over 10 holograms generation and display per second is realized with a personal computer."
+      "evidence": "Previously, the addition of catalytic quantities of cobalt(II) complexes to standard methacrylate-based formulations was found to reduce the crosslinking density, glass transition temperature, modulus, and stiffness of the resultant photopolymeric materials proportional to catalyst loading. We have dubbed this technique catalytic chain transfer photopolymerization (CCTP2), which is conceptually and mechanistically linked to its predecessor catalytic chain transfer polymerization (CCTP), but uses photoinitiation, multifunctional methacrylate monomers, and creates crosslinked materials. Expansion of this technology has been met with issues related to nonlinear catalyst performance, limited methacrylate conversion, and long exposure times. These roadblocks prompted us to develop a working mechanistic model for CCTP2 using a combined experimental and computational approach, which is presented here. We anticipate that understanding the good, the bad, and the ugly of this catalytic process will inform future catalyst development, formulation chemistry, and broader applications of this technique toward the synthesis of functional materials and stereolithography."
     },
     {
       "category": "SLA",
-      "title": "Additively manufactured adjustable acoustic metamaterials for tuneable dynamics",
-      "url": "https://doi.org/10.5525/gla.thesis.86402",
-      "date": "2026-12-04",
-      "source": "Enlighten: Theses (The University of Glasgow)",
+      "title": "Experimental study of the Reynolds number effect on the mean flow and coherent structures in a 180° bent pipe flow using PIV",
+      "url": "https://doi.org/10.21203/rs.3.rs-11825163/v1",
+      "date": "2026-12-05",
+      "source": "Research Square",
       "kind": "논문·연구자료",
-      "evidence": "This thesis describes an investigation into state-of-the-art low-frequency acoustic metamaterial (AMM) resonators to facilitate novel features, such as: subwavelength dimensions, tuneable acoustic resonance, and fully-realised additively manufacturable prototypes. These efforts will address the wavelength-scale sizing and ease of production experienced in the progression of AMMs for audio applications, such as acoustic sensing, audio devices and vibration attenuation. Novel research contributions within this work are predominately described by two collections of studies, with the first pertaining to the design and testing of a novel AMM design, and the second detailing the characterisation and optimization of a custom magnetic resin for Stereolithography (SL) printing. A comprehensive literature review was conducted surveying the current capabilities of additive manufacturing methods to fabricate AMMs, with promising literature examples included. The ability of each 3D printing method is quantified within four key metrics: mass production, minimum feature size, multi-material capabilities, and active AMM fabrication. SL was highlighted as a promising method to develop further for fabricating AMMs, due to its high resolution, fast print speeds, and potential to incorporate novel effects via embedded nanoparticles in the base resin. A novel AMM resonator design was created with extreme subwavelength dimensions alongside resonance tuneability within sub 200 Hz frequencies. The design specifications include a Helmholtz resonator connected in series with an acoustically-coupled plate with adjustable tension. This prototype is fully SL printable, with the active component printed with a custom magnetorheological elastomer synthesised to be modulated by applied magnetic fields. Methodologies are described for the analytical modelling, fabrication and experimental testing of AMM prototypes for acoustic testing. The resin developed in this study has is material properties characterised, namely the magnetisation of saturation, density, and Young’s modulus. Experimental validation of the device included mechanical characterisation of the plate’s Young’s modulus and tensile prestress and magnetic testing of the custom resin at different poling regimes. To expand the tuneable bandwidth of the magnetic plates, three key properties were identified as having a significant positive relation, these are: Young’s modulus, magnetisation of saturation, and curing rate. Within the optical optimization studies, fifteen unique resin formulae were tested with varied combinations of base monomers/oligomers, co-polymers, crosslinkers, photo curers, and photo blockers, for the purpose of increasing curing rate and characterising optical properties whilst preserving mechanical properties. Resins with magnetite nanoparticles of three different particle diameters, and carbonyl iron nanoparticles, were magnetically characterised under different poling regimes to optimize the magnetisation without the need for a post-manufacture poling stage. Investigations into resin microstructure and nanoparticle aggregation were completed using SEM and micro-CT scanning. This optimized magnetic resin formula for 3D printing is a valuable contribution to AMM research, but also additional fields like flexible electronics and sensing applications."
-    },
-    {
-      "category": "기타 소식",
-      "title": "ORNL Scientists Earn Battelle Inventor Honors - Mirage News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjlDdEdEejhjTERNWjB1MjNONnRoNlktRTkxX0Q5dk5JU0Y0VG5oOHZQcDQ2OE5wTUNtVFRwSFMwR1BodzN4Q28taXViNjJleWUzM0lTRldJZlNXRUVpY3cyVFpOWFlBWld0MjBGRjA4dnlDWW1qV05rUDdsWlh0ZW9hdHNoQ0Rl?oc=5",
-      "date": "Mon, 30 Nov 2026 21:06:00 GMT",
-      "source": "Mirage News",
-      "kind": "뉴스·기관 발표",
-      "evidence": "ORNL Scientists Earn Battelle Inventor Honors    Mirage News"
+      "evidence": "In this work, we study the effect of Reynolds number on the flow in a 180° pipe bend with a curvature of γ = 0.2. We perform planar particle image velocimetry (PIV) in the symmetry plane of the pipe for bulk Reynolds numbers ReD from 10 000 to 60 000 with water as the working fluid. To remove the refraction at the pipe wall, a hybrid method is employed. A mixture of water, glycerol and sodium iodide is used to match the refractive index of the pipe at its outer interface. The refraction at the inner interface is corrected using reverse ray tracing. The measurements are validated against direct numerical simulations at ReD = 10 000 and 20 000 and against hot-wire data from the literature at 60 000. As the Reynolds number increases, the mean velocity profiles in and downstream of the bend become flatter. Furthermore, a second vortex pair, with the opposite direction of rotation to the Dean vortices, forms further downstream, between bend angles of 116° and 126°. A modal decomposition of the planar velocity fields shows that the coherent structures keep their spatial features at all Reynolds numbers. Their Strouhal numbers remain nearly unchanged and show no monotonic trend."
     },
     {
       "category": "기타 소식",
@@ -721,6 +658,105 @@
       "source": "PhilPapers (PhilPapers Foundation)",
       "kind": "논문·연구자료",
       "evidence": "Electrified agricultural machinery increasingly relies on permanent-magnet synchronous motor drives that must remain dependable under variable traction, terrain-induced vibration, thermal cycling, contamination, and intermittent duty. Existing work offers mature methods for motor fault diagnosis, digital twins, predictive maintenance, and distributed-drive fault-tolerant control, but their health information is often not shared across diagnosis, maintenance, and control. This article develops a multiphysics digital-twin framework in which electrical, thermal, mechanical, and vibrational evidence maintains a probabilistic health belief that constrains both supervisory maintenance decisions and torque redistribution. The framework formalizes observability, uncertainty-aware health factors, deterministic safety shielding, multi-rate fallback logic, and agriculture-specific traction constraints. Reproducible low-fidelity numerical studies provide preliminary support for context-conditioned residual diagnosis and the revised thermal-continuity trade-off underlying health-aware derating, including robustness and sensitivity analyses. They do not validate sim-to-real transfer or the reinforcement-learning policy itself; those hypotheses remain open for dynamometer and hardware-in-the-loop testing. The results are therefore interpreted as mechanism-level evidence rather than field-performance validation."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "South African company becomes first in Africa to deploy a robotic wire-laser DED system - Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTW1ZNW5oR3NrenVVNEExZndnZi1kQlg4VjdZRmIwcFVmelhYdXFQRkE4RmtHb1hXcm4yZ3RtYnNMV2lLSjAyLU9SOGdZbGtFamhYcWdLRS1GWVQyTGhUcEVvZlNBQ2I3dWxldkh6MVJZSjAzM2NZRk0tbFJnT01UTjV3eDJhV1BNOXNtR3RIcTVxcjYyWktvXzZEVjlweFdnNllJX1l2d3RVT0lLQzRuREE2ZEZZdHhLZ3p2U2JOZ2plTC05eVZENFV1SUpDZzNhWUVBVXJuOA?oc=5",
+      "date": "Tue, 01 Dec 2026 07:26:00 GMT",
+      "source": "Engineering News",
+      "kind": "뉴스·기관 발표",
+      "evidence": "South African company becomes first in Africa to deploy a robotic wire-laser DED system    Engineering News"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Petrawell adopts robot-assisted metal 3D printing with Meltio Engine Blue - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONG1tcXpVRzgzOEdjZm9YdklYR0t0Z1Juc1kzN0pBcUhmLUp3Mzd2SjFuRWdRYUV2MUdxU2tJZU1IY3o5bTgxUEhrT2lFcmRmVnBxV3F6MHhmVm8yaHFybGZlVjNkaHQ0bWFyZ1E3TjIyalRDSGM1U3pVcEZEbnZzMG9fVnRBMEdiWURjcHhWRlBCRXJKLTlFZk1xVjJoY1NCbFJ4Z1BBQk1SZXlpenN6d1U0V2haZ0tMUXF3?oc=5",
+      "date": "Tue, 01 Dec 2026 14:55:47 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Petrawell adopts robot-assisted metal 3D printing with Meltio Engine Blue    3Druck.com"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Petrawell Installs Wire-Laser Metal Deposition in Cape Town - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcU5fd050TWZZUUhkczJWdFpfbzU3NHQyM2lYVGhPc01uRVI0aXBsMmlCZGM3cURlUVg3a0lmSlRybzE3X2tMVzUwRS1uS1ZzUW1qek9WOFd2RWdOQ2lONXBXU2xYa3ozcnNQYmNsQVZuSzJHU1g1UmJ2My16OXZlMDMyVzRMTjJrYVlQTHNDeDdpalNJSi1J?oc=5",
+      "date": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "source": "Wisevoter",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Petrawell Installs Wire-Laser Metal Deposition in Cape Town    Wisevoter"
+    },
+    {
+      "category": "BAAM",
+      "title": "CR-3D adds direct pellet extrusion with P65X+: Technical Specifications and Pricing - 3D Printing Industry",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVl85bjNJcWItUzlZNGRSTWF2WW5DN3E5dktJak02UEZrOE1ibnNjQUM1dXh6NTRoODVxdTBwcm9Tel9xREV1TG5SZ1Z1MldNdHI0R0FRdUlFVkZqTGVmaUw4eUtxQXZKcnRJRktwcVpVejJPdnR5a0NobnFyM3hxVDhwNGx2QUVrU1dHX0RWdjFVSXF0R1BLa3AwczI4dTR1bXpEZjZXWGY5Q2owVUUtT1pwOS16ZS1zRmgweXgzaUEyQUE?oc=5",
+      "date": "Mon, 30 Nov 2026 11:49:21 GMT",
+      "source": "3D Printing Industry",
+      "kind": "뉴스·기관 발표",
+      "evidence": "CR-3D adds direct pellet extrusion with P65X+: Technical Specifications and Pricing    3D Printing Industry"
+    },
+    {
+      "category": "PBF",
+      "title": "2 DN Solutions engineers receive government awards for manufacturing innovation - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWkEtQXpZUDg1Q25QUUJEMWgzbG45LWt6LWFyUXFvWWd2RlpBdU9sNjFOSzktUS1GMU1RcmswNlUtYnBteVY4dlEwcHdkRkF0NGQzd3JBNWhTWWdJRUdwc0h6d0w1Nl8zRWFwTVhHc0RBSzNNazRCOHJxUHh5cVRjMnktOVpiWXE1WFJqQ0IwaTMwd2NJMHfSAZYBQVVfeXFMTVpBLUF6WVA4NUNuUFFCRDFoM2xuOS1rei1hclFxb1lndkZaQXVPbDYxTks5LVEtRjFNUXJrMDZVLWJwbXlWOHZRMHB3ZEZBdDRkM3dyQTVoU1lnSUVHcHNIendMNTZfM0VhcE1YR3NEQUszTWs0QjhycVB4eXFUYzJ5LTlaYllxNVhSakNCMGkzMHdjSTB3?oc=5",
+      "date": "Thu, 03 Dec 2026 04:34:00 GMT",
+      "source": "Chosunbiz",
+      "kind": "뉴스·기관 발표",
+      "evidence": "2 DN Solutions engineers receive government awards for manufacturing innovation    Chosunbiz"
+    },
+    {
+      "category": "PBF",
+      "title": "OpenLattice: a research-oriented platform for accelerating design-to-manufacturing workflow of diverse lattice architectures for additive manufacturing",
+      "url": "https://doi.org/10.1007/s40964-026-02098-5",
+      "date": "2026-12-04",
+      "source": "Progress in Additive Manufacturing",
+      "kind": "논문·연구자료",
+      "evidence": "Designing functionally graded lattices requires a workflow that connects geometry generation, effective material properties and structural optimization. This paper presents OpenLattice, a research-oriented, Python-based platform that combines these tasks in a single environment. The software generates triply periodic minimal surface (TPMS), strut-based and auxetic lattices and computes their anisotropic effective elastic and thermal properties by numerical homogenization. The density-dependent properties are used in homogenization-based topology optimization (HMTO), and the optimized density field is reconstructed as a continuously graded lattice that is exported as an STL surface for additive manufacturing and as a voxel mesh for finite element analysis (FEA). The homogenization results agree closely with published elastic and thermal property curves. For a Messerschmitt-Bölkow-Blohm (MBB) beam and a flatwise compression benchmark, the HMTO stiffness differs from the reference values by 5.6% and 0.7%, respectively. Full-resolution finite element analyses of the reconstructed lattices, with up to 54 million elements, confirm the HMTO stiffness within about 4% at the finest reconstruction resolution when at least three elements per unit-cell edge are used in the optimization, while each HMTO analysis requires only a fraction of the time of a single full-resolution analysis. Additionally, the examples show that high reconstruction resolution is essential to capture the thinnest cell walls. OpenLattice is intended for academic research and for developing and benchmarking graded lattice design methods."
+    },
+    {
+      "category": "FDM",
+      "title": "Beyond Buying Machines: How Manufacturing SMEs Can Level Up with 3D Printing - JurnalPost",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmpFTTNjbmM0OXM5b1hMc05KdlhSM1Y1ZjJ4QnUyaFZpQWhQT2FEZ3huQ1FDVWVHVnhrTE1kZU9jNVFQenhIcFI3V2x2NzFpMUtldzZYcU8yTXZHT04zaXNVMXM5dk0yVHZxc1l2N2J0WlNGV2lLMUhaQkN0UkxWNEZXVlBhcktyaGtPblJCQjZtMHhaZ3VCT0kzM2h6MFpnX0lOODNVTmt5RUJ1?oc=5",
+      "date": "Sun, 29 Nov 2026 17:56:39 GMT",
+      "source": "JurnalPost",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Beyond Buying Machines: How Manufacturing SMEs Can Level Up with 3D Printing    JurnalPost"
+    },
+    {
+      "category": "SLA",
+      "title": "A teenager's 160-printer warehouse shows how 3D printing outgrew the hobby shop - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeDFiRklVVlUzeFdtalZPcFBmdGhZcF9WbTl1MFp1enFzUnEwOU05c1BVUTJGMFhSWWhKQ0RfZVJFUnZCSFhaa3gzRVN1NVlWWWVsRWJqSll3M1dUMzhrSXUzWlZZRkpXb3F5b2cydmJidk0tZWtTaTlqZDhBeXdPR1NZNEg5eVpLSkwzbg?oc=5",
+      "date": "Sun, 29 Nov 2026 14:19:00 GMT",
+      "source": "Fortune",
+      "kind": "뉴스·기관 발표",
+      "evidence": "A teenager's 160-printer warehouse shows how 3D printing outgrew the hobby shop    Fortune"
+    },
+    {
+      "category": "SLA",
+      "title": "Real-time horizontal parallax only holographic stereogram display using a 14K liquid crystal panel",
+      "url": "https://doi.org/10.1117/12.3118557",
+      "date": "2026-12-05",
+      "source": "OpenAlex",
+      "kind": "논문·연구자료",
+      "evidence": "It is realized that 14K (13,320 x 5,120 pixel) horizontal parallax only holographic stereogram display with a transmission liquid crystal panel, which is originally designed for stereolithography 3D printer. The liquid crystal panel is 256.5 mm (10.1”) diagonal size with polarizers, and a transmission hologram can be reconstructed. Since the pixel pitch of the panel is 16.7 µm in horizontal and 24.4 µm in vertical that provides small reconstructed image but binocular observation is possible with some motion parallax. Over 10 holograms generation and display per second is realized with a personal computer."
+    },
+    {
+      "category": "SLA",
+      "title": "Additively manufactured adjustable acoustic metamaterials for tuneable dynamics",
+      "url": "https://doi.org/10.5525/gla.thesis.86402",
+      "date": "2026-12-04",
+      "source": "Enlighten: Theses (The University of Glasgow)",
+      "kind": "논문·연구자료",
+      "evidence": "This thesis describes an investigation into state-of-the-art low-frequency acoustic metamaterial (AMM) resonators to facilitate novel features, such as: subwavelength dimensions, tuneable acoustic resonance, and fully-realised additively manufacturable prototypes. These efforts will address the wavelength-scale sizing and ease of production experienced in the progression of AMMs for audio applications, such as acoustic sensing, audio devices and vibration attenuation. Novel research contributions within this work are predominately described by two collections of studies, with the first pertaining to the design and testing of a novel AMM design, and the second detailing the characterisation and optimization of a custom magnetic resin for Stereolithography (SL) printing. A comprehensive literature review was conducted surveying the current capabilities of additive manufacturing methods to fabricate AMMs, with promising literature examples included. The ability of each 3D printing method is quantified within four key metrics: mass production, minimum feature size, multi-material capabilities, and active AMM fabrication. SL was highlighted as a promising method to develop further for fabricating AMMs, due to its high resolution, fast print speeds, and potential to incorporate novel effects via embedded nanoparticles in the base resin. A novel AMM resonator design was created with extreme subwavelength dimensions alongside resonance tuneability within sub 200 Hz frequencies. The design specifications include a Helmholtz resonator connected in series with an acoustically-coupled plate with adjustable tension. This prototype is fully SL printable, with the active component printed with a custom magnetorheological elastomer synthesised to be modulated by applied magnetic fields. Methodologies are described for the analytical modelling, fabrication and experimental testing of AMM prototypes for acoustic testing. The resin developed in this study has is material properties characterised, namely the magnetisation of saturation, density, and Young’s modulus. Experimental validation of the device included mechanical characterisation of the plate’s Young’s modulus and tensile prestress and magnetic testing of the custom resin at different poling regimes. To expand the tuneable bandwidth of the magnetic plates, three key properties were identified as having a significant positive relation, these are: Young’s modulus, magnetisation of saturation, and curing rate. Within the optical optimization studies, fifteen unique resin formulae were tested with varied combinations of base monomers/oligomers, co-polymers, crosslinkers, photo curers, and photo blockers, for the purpose of increasing curing rate and characterising optical properties whilst preserving mechanical properties. Resins with magnetite nanoparticles of three different particle diameters, and carbonyl iron nanoparticles, were magnetically characterised under different poling regimes to optimize the magnetisation without the need for a post-manufacture poling stage. Investigations into resin microstructure and nanoparticle aggregation were completed using SEM and micro-CT scanning. This optimized magnetic resin formula for 3D printing is a valuable contribution to AMM research, but also additional fields like flexible electronics and sensing applications."
+    },
+    {
+      "category": "기타 소식",
+      "title": "ORNL Scientists Earn Battelle Inventor Honors - Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjlDdEdEejhjTERNWjB1MjNONnRoNlktRTkxX0Q5dk5JU0Y0VG5oOHZQcDQ2OE5wTUNtVFRwSFMwR1BodzN4Q28taXViNjJleWUzM0lTRldJZlNXRUVpY3cyVFpOWFlBWld0MjBGRjA4dnlDWW1qV05rUDdsWlh0ZW9hdHNoQ0Rl?oc=5",
+      "date": "Mon, 30 Nov 2026 21:06:00 GMT",
+      "source": "Mirage News",
+      "kind": "뉴스·기관 발표",
+      "evidence": "ORNL Scientists Earn Battelle Inventor Honors    Mirage News"
     },
     {
       "category": "DED·WAAM",
