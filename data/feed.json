@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:42:18.220664+00:00",
+  "updated": "2026-12-07T23:55:09.903751+00:00",
   "errors": [],
   "items": [
     {
@@ -10,15 +10,6 @@
       "source": "Metal Additive Manufacturing magazine",
       "kind": "뉴스·기관 발표",
       "evidence": "Shimizu manufactures 1 m-class rocket propellant tank using Wire Arc Additive Manufacturing    Metal Additive Manufacturing magazine"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "Additive Manufacturing Yields Crack-Free Aluminum Composites With High Strength and Ductility - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEhaVG9ULXhLT1lHNlBLUW5MaWFsOTczdGpKcDk4VTg4QXloMkcwN2RLa0JDNVpDeFA0N0lwU083QmgwN09fZ3RKeVFVYU1sZFpTTy1ISUtFcUozRUl0Ny1YVDJlZzZDRDQ4cnNUSGxUQU9LYmRyNHJHZUNadFo1QVpwZW9MOTg3ZkhieEhOa2pNRllwVXFjSlpUdG9tYV9lWFNXMUdnejlVZE5fSkJNRHNueUNSelRFS1E?oc=5",
-      "date": "Mon, 30 Nov 2026 06:10:06 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Additive Manufacturing Yields Crack-Free Aluminum Composites With High Strength and Ductility    Bioengineer.org"
     },
     {
       "category": "DED·WAAM",
@@ -37,15 +28,6 @@
       "source": "Business Insider Africa",
       "kind": "뉴스·기관 발표",
       "evidence": "Africa’s richest country takes the lead in advanced manufacturing as an aerospace company installs Africa's first robotic metal-printing system    Business Insider Africa"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "AM PravaH 3.0 expands process simulation for metal 3D printing - 3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVVOeDNISnNndEVVTG5kdmdSTUFpbWtrcGpYNU43OHN2ZmpNcFhTLTJ0eHJRWEhOTTJraGQ1ODdyU1d3NS0xSk9zRnd1Q2ljZ1dKU2dmLWVLZzE5Wk9qUnVNVzdjTi1QUDMtRDBES2g3dEp4UTk1YlpoRkRKQVcwa21IZ0pmUk53YVdkZng0dmxtdFpSeXhPZ3J4VEsxbk1rNHBPOTd3?oc=5",
-      "date": "Mon, 30 Nov 2026 10:28:22 GMT",
-      "source": "3Druck.com",
-      "kind": "뉴스·기관 발표",
-      "evidence": "AM PravaH 3.0 expands process simulation for metal 3D printing    3Druck.com"
     },
     {
       "category": "DED·WAAM",
@@ -157,15 +139,6 @@
     },
     {
       "category": "BAAM",
-      "title": "Rapid Fusion & LEAM collaborate on Prometheus large-format additive manufacturing cell - TCT Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObDBWcDNUWFBrOGNyMi10NzNYNm16a3JpNk1SYWRnTk1zYkEzc1MwUHVGQi1hZjlvLWNuYXh6bTJZVjJHakpzY05DdlVTTU1KYUlsQk9neWRGOEduTVdOcFZyZ2stOUs4S0dGZHV3QXNvemJTQUtuREl1VWItckkyZEVjRVlsa0FFOGUzM3pxaDhTc0xQNmRXYWZQeFU0NmhQUVdabWt6Y1Vkd2luRVptR3lQaw?oc=5",
-      "date": "Mon, 30 Nov 2026 11:09:07 GMT",
-      "source": "TCT Magazine",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Rapid Fusion & LEAM collaborate on Prometheus large-format additive manufacturing cell    TCT Magazine"
-    },
-    {
-      "category": "BAAM",
       "title": "Influence of Heat Treatment on Structure Density and Hardness of Al–Mg–Fe–Ni Alloys for High-Density Nuclear Applications",
       "url": "https://doi.org/10.5829/ije.2027.40.01a.02",
       "date": "2027-01-01",
@@ -256,6 +229,24 @@
     },
     {
       "category": "PBF",
+      "title": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zX0dGNmNDeG1HM0NybUpGTnpOY1lZdmxucURBaGRHVkcwTmpPTmRaVnZnTHBkTm9hQUVpbndYNU1JZUprOWxQcHY5RGpaNllINTVMUkdwTEdKVDFCUUtR?oc=5",
+      "date": "Mon, 07 Dec 2026 17:18:12 GMT",
+      "source": "Nature",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion    Nature"
+    },
+    {
+      "category": "PBF",
+      "title": "Printed Aluminum Lattice Plays Secondary Role in Hybrid Ceramic-Steel Ballistic Tests - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk42UElTLWVTblFDMkltZ2xrTU1Pc0htSklqb2o1WUpwaW1taWJlTzZOTjgxeHVvZVdPVzJHOUh5Tmpwa0VpMUFPaTRXYTlvQUQ0cjdKUXZRNUNaUDB6MUJSUDhfQWdFVUl0NjVNSU16c1doUERUUS05QUFZdFJmYTZxWWc4VDY3NDY2SFRWdGFlczdWc2JOa3lGdW9YbUhwcGRnNExSY0g4WHZpeU1F?oc=5",
+      "date": "Mon, 07 Dec 2026 20:47:46 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Printed Aluminum Lattice Plays Secondary Role in Hybrid Ceramic-Steel Ballistic Tests    Bioengineer.org"
+    },
+    {
+      "category": "PBF",
       "title": "Fives AddUp, Dyndrite partner for additive manufacturing software integration - Today's Medical Developments",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjVGN3pSUlJrZjBKQ3FKanYwdlJnU25mQ0tSbTZKYms5bHNBT0JSTEFVXy0wbXF2Slc0aW9zeENWMnRCWFVwTUVrSnVfVFI2ODc0WExUMnZqaVR0cU9jaTRfQWZkazgwcHdDQkROQWFhMjFZbl94eG1BdDJfejZTRXdrLWF4Z0RDOXNxbTQxNzdpY0kyX3B1akJyS0V1eVBtRDlfNW5vc0RJTXdwQ1d6dWREazNYXzVRNTFGQw?oc=5",
       "date": "Fri, 04 Dec 2026 06:00:00 GMT",
@@ -274,12 +265,21 @@
     },
     {
       "category": "PBF",
-      "title": "Metal 3D Printing: ATLIX Appoints Nick Estock to Lead U.S. Operations - 3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd09nTm43TlNIXzRoWVc2VWNKY0tMdGJOSnhHLXJta3BKMmFSWkJlRlgwQnl5MTZDb1BwMVlST3BJYV9pb1lUaTV1dkZWZEYxNTBIdHRUU0x0bDlpMmRDeXNQNXQ3Z3pKQW52OXl6bjdEOFBibmFtbTlRRnhGdHNyQ0hKR2R2ZjZQMHd5bXNjZkpNdXNMcUYxeWVMMnRYV0xqVnJRejJ1eFRwQ3Z5bTJULQ?oc=5",
-      "date": "Thu, 03 Dec 2026 18:02:42 GMT",
-      "source": "3Druck.com",
+      "title": "Analytical Model Predicts Radial and Bending Stiffness of 3D-Printed Heart Valve Stents - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDMzaVV2VDloYU15RHpNTWZHYlNlRkZMbDE5X3Y0b3lUUnVaeFVrYmZGMlo2OFlQM1pyTzhoa2tPWWlFcE9DRFUtQVo2bDB3OG5tS2EzYm1md2ZKOUhCZlFJTlpnMlV0NENzRGlJRUNMUzlRZjBqZVVwX0xWNE93eTFVVGFnaEtIZm9HZUtnSEplQU5DLTl2eEt4SDczWUpQQ21taDZfTUdqQ0Y1dkM5TXB3?oc=5",
+      "date": "Wed, 02 Dec 2026 01:14:36 GMT",
+      "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
-      "evidence": "Metal 3D Printing: ATLIX Appoints Nick Estock to Lead U.S. Operations    3Druck.com"
+      "evidence": "Analytical Model Predicts Radial and Bending Stiffness of 3D-Printed Heart Valve Stents    Bioengineer.org"
+    },
+    {
+      "category": "PBF",
+      "title": "Tekna and Safran secure metal powders for series additive manufacturing - Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEdpSFpjWXE3ZkhYQXRES0lGUWczX01kSzZuQWxwbzQzZ0hRaW5ncHlOczcwZkVuVGUzRHduQmN2OWVoRk9LaVBaQlc5eDRWMVBWTXhfbnlWNTJveXVIS0J6b2FWUGpOSkFzNTVVNW53UEJLcURRdU1LdFRGaHdkQTBLbDZWZ2dVVmF5OFllNWxacFZVS1ZyYU5vMlEtdlcwbEMwLXJWN2lWcWVyOVoyZ1Nn?oc=5",
+      "date": "Mon, 07 Dec 2026 16:15:12 GMT",
+      "source": "Foro3D",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Tekna and Safran secure metal powders for series additive manufacturing    Foro3D"
     },
     {
       "category": "PBF",
@@ -355,21 +355,21 @@
     },
     {
       "category": "PBF",
-      "title": "New insights into LPSO phase transformation and mechanical property uniformity of Mg-Gd-Y-Zn-Zr alloy fabricated by wire-arc directed energy deposition with interlayer friction stir processing",
-      "url": "https://doi.org/10.1016/j.jma.2026.102364",
-      "date": "2026-12-05",
-      "source": "Journal of Magnesium and Alloys",
+      "title": "Correction: Laser powder-bed fusion of CuCr1Zr: parameter study, properties and microstructure",
+      "url": "https://doi.org/10.1007/s40964-026-02120-w",
+      "date": "2026-12-07",
+      "source": "Progress in Additive Manufacturing",
       "kind": "논문·연구자료",
-      "evidence": "Mg-RE-Zn alloys exhibit broad application prospects in fields such as aerospace due to their high strength and good thermal stability. However, coarse grains and continuous brittle phases distributed along grain boundaries generated during conventional additive manufacturing severely constrain the balance between strength and ductility. This study proposes a hybrid manufacturing method that integrates interlayer friction stir processing (IFSP) with wire-arc directed energy deposition (WA-DED) for Mg-Gd-Y-Zn-Zr alloy, aiming to achieve a breakthrough in comprehensive performance through in-situ microstructure regulation. The results indicate that the introduction of IFSP, via intense thermomechanical coupling, refines the average grain size of the as-deposited alloy from approximately 15.9–26.3 µm to about 1.1–2.2 µm, completely fragments the network-like β-(Mg,Zn) 3 (Gd,Y) and LPSO phases along grain boundaries, and promotes the re-dissolution of RE and Zn atoms. Simultaneously, the hybrid process induces the in-situ formation of numerous nanoscale, dispersed metastable LPSO building blocks within the α-Mg matrix. This significantly enhances the thermal stability of the modified microstructure and facilitates phase transformation into stable 14H-LPSO phases during subsequent thermal cycles, thereby constructing a hybrid structure composed of a fine-grained matrix and nano-strengthening phases. Benefiting from this, the hybrid-processed samples exhibit excellent strength-ductility synergy, with yield strength, ultimate tensile strength, and elongation reaching 345 MPa, 375 MPa, and 13.4%, respectively. These values represent increases of approximately 114%, 46%, and 58% compared to those achieved with the single WA-DED process. Moreover, the mechanical properties tend to be consistent across different sampling directions, indicating a significant reduction in anisotropy. This study provides a feasible process solution and theoretical basis for the additive manufacturing of high-performance, low-anisotropy Mg-RE alloys."
+      "evidence": ""
     },
     {
       "category": "PBF",
-      "title": "Sim-to-real transfer learning for real-time melt pool geometry prediction in directed energy deposition",
-      "url": "https://doi.org/10.1007/s00170-026-19549-6",
-      "date": "2026-12-04",
-      "source": "The International Journal of Advanced Manufacturing Technology",
+      "title": "TWO-PHASE MICROCHANNEL COOLING WITH LOW-GWP REFRIGERANTS FOR HIGH-DENSITY AI DATA CENTERS: SIMULATION, FABRICATION, AND APPLICATION",
+      "url": "https://doi.org/10.30574/wjarr.2026.32.3.3085",
+      "date": "2026-12-06",
+      "source": "World Journal of Advanced Research and Reviews",
       "kind": "논문·연구자료",
-      "evidence": "In Directed Energy Deposition (DED), melt pool geometry governs part quality, but its depth lies below the surface and cannot be measured directly in real time, a long-standing barrier to closed-loop control. This paper presents a Sim-to-Real transfer learning framework that predicts melt pool width and depth in real time from infrared (IR) imagery and process parameters, bridging physics-based thermal simulation with a small set of experimental data. A multi-input hybrid CNN is pretrained on a large, simulated corpus of surface temperature maps paired with laser power, scan speed, and spot size, then fine-tuned, with all layers unfrozen, on a limited set of labeled IR frames from single-track builds. Against a baseline trained on experiments alone, the fine-tuned model is more accurate and converges faster and more stably, with the clearest gains for depth in the low-data regime (for small training sets it reaches R² > 0.7 where the baseline stays below 0.2). On six previously unseen single-track builds, frame-by-frame real-time prediction yields a mean absolute percentage error (MAPE) of 7.41% for width and 22.45% for depth, versus 29.35% and 74.66% for the baseline. An input ablation confirms that pairing thermal imagery with process parameters gives the best accuracy. Together these results show the approach is practical for sensor-driven monitoring and points toward closed-loop control in metal additive manufacturing."
+      "evidence": "Rising chip power in artificial intelligence (AI) servers is pushing air cooling and single-phase liquid cooling toward their practical limits, while regulations are phasing down the high global warming potential (GWP) refrigerants on which most two-phase cooling research has relied. This chapter reviews two-phase cooling in microchannels with low-GWP refrigerants as a microfluidic technology for data-center thermal management. It first summarizes the physics of confined flow boiling: flow patterns, heat transfer mechanisms, pressure drop, critical heat flux, and flow instabilities. It then compares candidate working fluids, including R-1234ze(E), R-1233zd(E) and R-515B, in terms of GWP, safety class and operating pressure. Simulation approaches are reviewed as a hierarchy, from empirical correlations and one-dimensional loop models to interface-resolving computational fluid dynamics and data-driven models, with attention to their validation limits. Fabrication methods for microchannel cold plates are discussed together with the surface and channel structures that stabilize boiling. Application is examined at rack scale, where pumped two-phase direct-to-chip systems have been demonstrated at heat fluxes of about 100 W/cm². The chapter closes with open research questions, chiefly the need for experimental data and validated models for the regulated fluids at AI-relevant conditions."
     },
     {
       "category": "FDM",
@@ -409,6 +409,15 @@
     },
     {
       "category": "FDM",
+      "title": "Design and synthesis of novel n-substituted pyrrole derivatives as potential antioxidant agents: In silico and DFT studies",
+      "url": "https://doi.org/10.4314/bcse.v41i1.7",
+      "date": "2027-01-01",
+      "source": "Bulletin of the Chemical Society of Ethiopia",
+      "kind": "논문·연구자료",
+      "evidence": "In this work, various aryl-pyrroles 3a-d were synthesized by condensing different primary amines with 2,5-dimethoxytetrahydrofuran. Then, a Vilsmeier-Haack reaction was performed on the synthesized rings, affording the required formylated derivatives 4a-d with good yields up to 81%. These compounds were subsequently used to generate a series of new unsaturated α-β alkenes via condensation with two different activated methylenes. Beyond the standard spectroscopic characterization IR, ¹H and ¹³C-NMR spectra, X-ray diffraction analysis was also performed. Alternatively, molecular docking was used to predict and discuss possible interactions between these compounds and the active pockets of the crystal structure of water-forming NADPH Oxidase (PDB: 2CDU), revealing satisfying features regarding compounds 6a and 6b. Finally, additional computational investigations such as DFT computations and ADME profile screening were carried out on the top active compounds to gain some insight into their structure-activity correlations. A safe ADMET profile was predicted, and the relation between their electronic structures and their potential reactive sites was determined. KEY WORDS: Pyrrole derivatives, Antioxidant activity, Molecular docking, ADMET, DFT Bull. Chem. Soc. Ethiop. 2027, 41(1), 81-97. DOI: https://dx.doi.org/10.4314/bcse.v41i1.7"
+    },
+    {
+      "category": "FDM",
       "title": "Modeling and Optimization of Electromagnetic Wave Absorbing Epoxy Nano-Coatings Using an Imitation-Based Algorithm",
       "url": "https://doi.org/10.5829/ije.2027.40.01a.20",
       "date": "2027-01-01",
@@ -435,15 +444,6 @@
       "evidence": "Early and accurate diagnosis of Alzheimer’s disease (AD) is crucial for timely clinical intervention and treatment planning. Recent advances in deep learning have facilitated the automatic extraction of informative biomarkers from neuroimaging data. In this study, we proposed a multimodal framework that integrates structural magnetic resonance imaging (MRI) and functional positron emission tomography (PET) using three-dimensional convolutional neural networks (3D-CNNs) with wavelet-domain feature extraction (CO.2). First, MRI and PET volumes are decomposed into multiple sub-bands via discrete wavelet transform (DWT) to capture complementary frequency-domain patterns. Next, a custom 3D-CNN extracts multi-scale hierarchical features from each modality (CO.3,4). The resulting modality-specific embeddings are fused at the decision level through a stacked one-dimensional CNN (1D-CNN) ensemble to classify subjects into AD, mild cognitive impairment (MCI), and normal control (NC) groups. Experiments on the ADNI dataset show strong performance across three binary tasks, achieving 97.9% (AD vs. NC), 97.5% (MCI vs. NC), and 99.6% (AD vs. MCI, AUC ≈ 0.997). These results demonstrate that the proposed wavelet-enhanced stacked multimodal model provides a robust and generalizable tool for early-stage AD detection, particularly in distinguishing subtle transitions between MCI and AD (CO.2)."
     },
     {
-      "category": "FDM",
-      "title": "Dietary Isoflavonoids and Brain Tumors: Unlocking Neuroprotective Potential, Molecular Mechanisms, and Novel Therapeutic Avenues in Neuro-Oncology",
-      "url": "https://doi.org/10.5530/phrev.20270006",
-      "date": "2027-01-01",
-      "source": "Pharmacognosy Reviews/Bioinformatics Trends/Pharmacognosy review",
-      "kind": "논문·연구자료",
-      "evidence": "Brain tumours, particularly Glioblastoma (GBM), remain among the most aggressive malignancies because of profound molecular heterogeneity, Blood-Brain Barrier (BBB)-restricted drug delivery, therapeutic resistance, and an immunosuppressive tumour microenvironment. Naturally occurring dietary isoflavonoids, including genistein, daidzein, biochanin A, formononetin, glycitein, and the metabolite equol, have emerged as promising multitarget phytochemicals with potential applications in neuro-oncology. This review comprehensively summarises current evidence regarding the molecular mechanisms, pharmacokinetic characteristics, preclinical efficacy, translational advances, and emerging therapeutic applications of dietary isoflavonoids in brain tumour prevention and treatment, with particular emphasis on glioblastoma. A narrative literature review was conducted using PubMed, Scopus, Embase, and Web of Science to identify English-language studies published between 2000 and 2025. Experimental investigations, clinical studies, systematic reviews, and relevant regulatory reports were critically evaluated. Evidence was synthesised to examine BBB transport, epigenetic regulation, oxidative stress modulation, apoptosis, angiogenesis, immune remodeling, anti-invasive mechanisms, nanotechnology-based drug delivery, and combination therapeutic strategies. Accumulating evidence demonstrates that dietary isoflavonoids regulate multiple oncogenic pathways by inhibiting DNA methyltransferases, suppressing PI3K/Akt, NF-κB, STAT3, and VEGF signalling, promoting mitochondrial apoptosis, reversing epithelial-mesenchymal transition, reducing matrix metalloproteinase activity, and enhancing antitumor immune responses through macrophage polarisation and PD-L1 modulation. Nanocarrier formulations substantially improve BBB penetration, bioavailability, and therapeutic efficacy while enhancing sensitivity to temozolomide and radiotherapy. Nevertheless, clinical translation remains constrained by metabolic variability, limited oral bioavailability, gut microbiota-dependent equol production, and sex-related pharmacokinetic differences. Dietary isoflavonoids represent promising multitarget adjunctive agents for precision neuro-oncology by simultaneously targeting tumour cells, the BBB, and the tumour microenvironment. Future well-designed clinical trials integrating biomarker-guided patient selection, nanomedicine platforms, microbiome-based interventions, and personalized pharmacokinetic optimisation are essential to establish their clinical value in brain tumour management."
-    },
-    {
       "category": "SLA",
       "title": "Orange Maker now licensing rotational SLA 3D printing - VoxelMatters",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM0lUd1RKVElWcnFBT3RLc2JWVDEtdy1uTjl6Y3gtR2VNRjdZT0NYc3hFR2Q4ekc5ekVKRjR1cmZmNS0tQlZ1LThEUjhETHBuWDBDd1NKMUV0TmZHYWlKUGZndGNvYTRfdHlUTmJQdWd6OWRXaTdfODMxVlg4ck0zSXZNMlJ1ZXQ1U2FF0gGQAUFVX3lxTE5pYUxxb1lwek1lTm5mblg4bFpER2pIS1lCRzJELVJ5S1ZpbGktNzJCSnVKenF2RTg5OFBEMzd5VlBQbFNJbmljWFZhNHpfRXhZWVBkTlZrcERYV29MLTZhUXcyWno0Z3F3SUxQS0RaUHo0a0hvTjBMUndPT3Q4aVpHQUMwOXVnZ2hUMXA3NFlLdw?oc=5",
@@ -451,6 +451,15 @@
       "source": "VoxelMatters",
       "kind": "뉴스·기관 발표",
       "evidence": "Orange Maker now licensing rotational SLA 3D printing    VoxelMatters"
+    },
+    {
+      "category": "SLA",
+      "title": "Stereolithography Printers Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2pSSGJwUmlDdm9iWC05VHF0d2NaQUdPSlYyQ1o5a2V2NnZMcTVGZlk5dTNKQzNBRkF1MTVuTmdxQlNCbGY5Vkw2N1Z5Z2stRi1jSmVuMXNlZmE3R29BODdYOExKa0dfSER4VklwSWQyTHhybGNJNk1iMXB5b0JoLXF0UVJ3WmR5SE5ybHpJMjN5dzBNSHRYYVViR1JoX2IxY3VpMDZpQWxHWG9OMHprczNqbElzNVFZRHBV?oc=5",
+      "date": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Stereolithography Printers Market in South Korea: Size, Trends and Forecast to 2035    IndexBox"
     },
     {
       "category": "SLA",
@@ -463,39 +472,12 @@
     },
     {
       "category": "SLA",
-      "title": "3D Systems Wins $9m Aerospace & Defence Order for SLA 825 Dual 3D Printers - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMEg3UXM2Z2JvQzMyT1UwekdzdmlETlJvSmhIQkZHT1BGYTkxbEp0SzR2TEtTWFdtTDJNT3JEcUduTGMyQkptN2ZVQ2I0dFY1RlczQXNWc0JfQ1dxZnc4YmdscV9ZSmNGaE8zRC1rTVhzWVlYaFNTUDJGeWZpWHdBUnE1dTkwcFM0SEZQNDlaQlRWdFRJVVFkRThOY0h1YV9wR1Z0SEE0eS1IUVR2NXAxMEhDME96dzQyU2huWVdR?oc=5",
-      "date": "Tue, 01 Dec 2026 17:32:53 GMT",
-      "source": "IndexBox",
+      "title": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWZXVERzRDhTdHBEaWhFMGlvTXJyV1gxSW1EVG9xXzhRSU5RUFM4WTl5eEdOeTNmSlgwd3dtaE5BWkxzZms3WHgwck9xcjJrV2JiU3FXaHZXSG9lZ0N0RUdKVTBKNHF3N2ZhZHhORi04UHFucTVlNmx1MnVlTWM2N1JvemVyRE1mQUZodDAxeTlYcks3VEh1d3YwTGo4QjRuWmlOYnZQcWw1Zw?oc=5",
+      "date": "Mon, 07 Dec 2026 13:32:34 GMT",
+      "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
-      "evidence": "3D Systems Wins $9m Aerospace & Defence Order for SLA 825 Dual 3D Printers - News and Statistics    IndexBox"
-    },
-    {
-      "category": "SLA",
-      "title": "DWS Systems introduces HYBRID SLA for multi-material 3D printing - 3D Printing Industry",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYmE1M3FRZFJnZkN6cHVWTDl0WUhLWkdYbFctLU9xRnNDay1fZnhMNy0tNDJ2ZmY5U3dOT0tSWGFGbjhNT2kzbTJucTZyNHdfZjdONzM4OWRaQVluUlMyQ2hhUHY4SHA5a2VDNmowSnRiakdKY2haeEN4ZVBUd09mZS1hUnp0Y2VINUdIODA4RDhKLW1Ia1VibDNDVXBuLWFZTEZiek9QdWJ1Z2dV?oc=5",
-      "date": "Mon, 30 Nov 2026 11:26:24 GMT",
-      "source": "3D Printing Industry",
-      "kind": "뉴스·기관 발표",
-      "evidence": "DWS Systems introduces HYBRID SLA for multi-material 3D printing    3D Printing Industry"
-    },
-    {
-      "category": "SLA",
-      "title": "3D Systems Wins $9 Million Order for SLA 825 Dual - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h6cEMtWElRa3owMTJ1enB2MFBscjJ6RHlENk5wWFMxMGlUMTZoYkFfVjhITi1YYWNQejFRd2dFajBVbXBxWlpGZ2J0VGtFN19EbHNNT3dUX251bkJfQ3YzN3ktb2tQVnlST2VTdFoyRG85VUQzMVFLS3VYcURkVUFpRnp2THBtdVktQ3VsUGM2S21YdjJxUnNn?oc=5",
-      "date": "Fri, 04 Dec 2026 13:04:41 GMT",
-      "source": "Wisevoter",
-      "kind": "뉴스·기관 발표",
-      "evidence": "3D Systems Wins $9 Million Order for SLA 825 Dual    Wisevoter"
-    },
-    {
-      "category": "SLA",
-      "title": "3DCERAM changes hands with a management buy-out backed by its founders - Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkRNSWk2RDY5aGhVVEE3bUZmN0kwMWd5MjZMWnZpWlFQN3ZwTkpKcHlCQjFWcndFN3g2em1yb0ZSQUIweVBWTEM5VjEzVkhOeUd0SzI2M3N6V1BHS1Bnb1pLZFo3VEpWMi1pRWhMcjZCREVuMGVZa204ZHlMM3FhdjJVc2ZUd0JucWhiclRuV3VLMTNibEVINlZEbjd6T2w0ejcyaVFlMjZzRFlqX0JuWF9R?oc=5",
-      "date": "Mon, 30 Nov 2026 13:43:02 GMT",
-      "source": "Foro3D",
-      "kind": "뉴스·기관 발표",
-      "evidence": "3DCERAM changes hands with a management buy-out backed by its founders    Foro3D"
+      "evidence": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants    Bioengineer.org"
     },
     {
       "category": "SLA",
@@ -535,6 +517,15 @@
     },
     {
       "category": "SLA",
+      "title": "Reactive oxygen species-responsive polymers for drug delivery",
+      "url": "https://doi.org/10.1039/d6pm00159a",
+      "date": "2027-01-01",
+      "source": "RSC Pharmaceutics",
+      "kind": "논문·연구자료",
+      "evidence": "Stimuli-responsive or “smart” polymers are engineered materials that undergo reversible structural and functional changes upon exposure to specific triggers."
+    },
+    {
+      "category": "SLA",
       "title": "Dissolvable microneedle scleral patch for minimally invasive delivery of regorafenib nanoparticles to treat choroidal neovascularization",
       "url": "https://doi.org/10.1039/d6pm00472e",
       "date": "2027-01-01",
@@ -571,21 +562,12 @@
     },
     {
       "category": "SLA",
-      "title": "On the Mechanism of Catalytic Chain Transfer Photopolymerization (CCTP2): the Good, the Bad, and the Ugly",
-      "url": "https://doi.org/10.1021/acscatal.6c08369",
-      "date": "2026-12-05",
-      "source": "ACS Catalysis",
+      "title": "Simulation in Congenital Cardiac Surgery: A Scoping Review of Modalities, Applications, and Educational Outcomes",
+      "url": "https://doi.org/10.83942/thj.2026.1",
+      "date": "2026-12-06",
+      "source": "OpenAlex",
       "kind": "논문·연구자료",
-      "evidence": "Previously, the addition of catalytic quantities of cobalt(II) complexes to standard methacrylate-based formulations was found to reduce the crosslinking density, glass transition temperature, modulus, and stiffness of the resultant photopolymeric materials proportional to catalyst loading. We have dubbed this technique catalytic chain transfer photopolymerization (CCTP2), which is conceptually and mechanistically linked to its predecessor catalytic chain transfer polymerization (CCTP), but uses photoinitiation, multifunctional methacrylate monomers, and creates crosslinked materials. Expansion of this technology has been met with issues related to nonlinear catalyst performance, limited methacrylate conversion, and long exposure times. These roadblocks prompted us to develop a working mechanistic model for CCTP2 using a combined experimental and computational approach, which is presented here. We anticipate that understanding the good, the bad, and the ugly of this catalytic process will inform future catalyst development, formulation chemistry, and broader applications of this technique toward the synthesis of functional materials and stereolithography."
-    },
-    {
-      "category": "SLA",
-      "title": "Experimental study of the Reynolds number effect on the mean flow and coherent structures in a 180° bent pipe flow using PIV",
-      "url": "https://doi.org/10.21203/rs.3.rs-11825163/v1",
-      "date": "2026-12-05",
-      "source": "Research Square",
-      "kind": "논문·연구자료",
-      "evidence": "In this work, we study the effect of Reynolds number on the flow in a 180° pipe bend with a curvature of γ = 0.2. We perform planar particle image velocimetry (PIV) in the symmetry plane of the pipe for bulk Reynolds numbers ReD from 10 000 to 60 000 with water as the working fluid. To remove the refraction at the pipe wall, a hybrid method is employed. A mixture of water, glycerol and sodium iodide is used to match the refractive index of the pipe at its outer interface. The refraction at the inner interface is corrected using reverse ray tracing. The measurements are validated against direct numerical simulations at ReD = 10 000 and 20 000 and against hot-wire data from the literature at 60 000. As the Reynolds number increases, the mean velocity profiles in and downstream of the bend become flatter. Furthermore, a second vortex pair, with the opposite direction of rotation to the Dean vortices, forms further downstream, between bend angles of 116° and 126°. A modal decomposition of the planar velocity fields shows that the coherent structures keep their spatial features at all Reynolds numbers. Their Strouhal numbers remain nearly unchanged and show no monotonic trend."
+      "evidence": "Background: Congenital cardiac surgical training is constrained by low procedural volumes, anatomical heterogeneity, and limited opportunities for repeated practice. Simulation may supplement operative experience, but its applications and educational outcomes remain incompletely characterized. This scoping review mapped simulation modalities, training and clinical applications, assessment approaches, outcomes, and implementation requirements in congenital cardiac surgery. Methods: A scoping review was conducted according to Joanna Briggs Institute guidance and reported following PRISMA-ScR. PubMed/MEDLINE, Scopus, and Web of Science Core Collection were searched for English-language original studies published between 2010 and 2026. Data were charted across simulation technologies, procedures, learner groups, instructional design, assessment, educational outcomes, and implementation characteristics. Outcomes were classified using a modified Kirkpatrick framework and synthesized descriptively. Results: Of 3,553 records identified, 16 studies published between 2015 and 2024 met the inclusion criteria; 12 (75.0%) were published from 2020 onward. Studies were predominantly small and non-randomized, with no randomized controlled trials identified. Physical simulation predominated, particularly three-dimensional printed models, alongside silicone-molded, biological, and hybrid platforms. Applications included technical skills training, procedure-specific assessment, operative rehearsal, and patient-specific planning. Repeated practice was associated with improved simulator-based technical performance, while satisfaction and confidence were commonly reported. Retention was infrequently assessed and varied across procedures. Only one study systematically evaluated transfer to clinical practice, reporting improvements in operative performance and selected clinical-process outcomes. Resource requirements varied substantially, economic reporting was incomplete, and evidence remained concentrated in specialist centers. Conclusions: Simulation supports technical practice, assessment, and operative preparation in congenital cardiac surgery. Evidence is strongest for simulator-based skill acquisition, whereas sustained retention, clinical transfer, and patient benefit remain insufficiently established. Multicenter studies, validated proficiency standards, longitudinal assessment, and comprehensive economic evaluation are needed to guide curriculum integration and wider implementation."
     },
     {
       "category": "기타 소식",
@@ -658,6 +640,123 @@
       "source": "PhilPapers (PhilPapers Foundation)",
       "kind": "논문·연구자료",
       "evidence": "Electrified agricultural machinery increasingly relies on permanent-magnet synchronous motor drives that must remain dependable under variable traction, terrain-induced vibration, thermal cycling, contamination, and intermittent duty. Existing work offers mature methods for motor fault diagnosis, digital twins, predictive maintenance, and distributed-drive fault-tolerant control, but their health information is often not shared across diagnosis, maintenance, and control. This article develops a multiphysics digital-twin framework in which electrical, thermal, mechanical, and vibrational evidence maintains a probabilistic health belief that constrains both supervisory maintenance decisions and torque redistribution. The framework formalizes observability, uncertainty-aware health factors, deterministic safety shielding, multi-rate fallback logic, and agriculture-specific traction constraints. Reproducible low-fidelity numerical studies provide preliminary support for context-conditioned residual diagnosis and the revised thermal-continuity trade-off underlying health-aware derating, including robustness and sensitivity analyses. They do not validate sim-to-real transfer or the reinforcement-learning policy itself; those hypotheses remain open for dynamometer and hardware-in-the-loop testing. The results are therefore interpreted as mechanism-level evidence rather than field-performance validation."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Additive Manufacturing Yields Crack-Free Aluminum Composites With High Strength and Ductility - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEhaVG9ULXhLT1lHNlBLUW5MaWFsOTczdGpKcDk4VTg4QXloMkcwN2RLa0JDNVpDeFA0N0lwU083QmgwN09fZ3RKeVFVYU1sZFpTTy1ISUtFcUozRUl0Ny1YVDJlZzZDRDQ4cnNUSGxUQU9LYmRyNHJHZUNadFo1QVpwZW9MOTg3ZkhieEhOa2pNRllwVXFjSlpUdG9tYV9lWFNXMUdnejlVZE5fSkJNRHNueUNSelRFS1E?oc=5",
+      "date": "Mon, 30 Nov 2026 06:10:06 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Additive Manufacturing Yields Crack-Free Aluminum Composites With High Strength and Ductility    Bioengineer.org"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "AM PravaH 3.0 expands process simulation for metal 3D printing - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVVOeDNISnNndEVVTG5kdmdSTUFpbWtrcGpYNU43OHN2ZmpNcFhTLTJ0eHJRWEhOTTJraGQ1ODdyU1d3NS0xSk9zRnd1Q2ljZ1dKU2dmLWVLZzE5Wk9qUnVNVzdjTi1QUDMtRDBES2g3dEp4UTk1YlpoRkRKQVcwa21IZ0pmUk53YVdkZng0dmxtdFpSeXhPZ3J4VEsxbk1rNHBPOTd3?oc=5",
+      "date": "Mon, 30 Nov 2026 10:28:22 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "AM PravaH 3.0 expands process simulation for metal 3D printing    3Druck.com"
+    },
+    {
+      "category": "BAAM",
+      "title": "Rapid Fusion & LEAM collaborate on Prometheus large-format additive manufacturing cell - TCT Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObDBWcDNUWFBrOGNyMi10NzNYNm16a3JpNk1SYWRnTk1zYkEzc1MwUHVGQi1hZjlvLWNuYXh6bTJZVjJHakpzY05DdlVTTU1KYUlsQk9neWRGOEduTVdOcFZyZ2stOUs4S0dGZHV3QXNvemJTQUtuREl1VWItckkyZEVjRVlsa0FFOGUzM3pxaDhTc0xQNmRXYWZQeFU0NmhQUVdabWt6Y1Vkd2luRVptR3lQaw?oc=5",
+      "date": "Mon, 30 Nov 2026 11:09:07 GMT",
+      "source": "TCT Magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Rapid Fusion & LEAM collaborate on Prometheus large-format additive manufacturing cell    TCT Magazine"
+    },
+    {
+      "category": "PBF",
+      "title": "Metal 3D Printing: ATLIX Appoints Nick Estock to Lead U.S. Operations - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd09nTm43TlNIXzRoWVc2VWNKY0tMdGJOSnhHLXJta3BKMmFSWkJlRlgwQnl5MTZDb1BwMVlST3BJYV9pb1lUaTV1dkZWZEYxNTBIdHRUU0x0bDlpMmRDeXNQNXQ3Z3pKQW52OXl6bjdEOFBibmFtbTlRRnhGdHNyQ0hKR2R2ZjZQMHd5bXNjZkpNdXNMcUYxeWVMMnRYV0xqVnJRejJ1eFRwQ3Z5bTJULQ?oc=5",
+      "date": "Thu, 03 Dec 2026 18:02:42 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal 3D Printing: ATLIX Appoints Nick Estock to Lead U.S. Operations    3Druck.com"
+    },
+    {
+      "category": "PBF",
+      "title": "New insights into LPSO phase transformation and mechanical property uniformity of Mg-Gd-Y-Zn-Zr alloy fabricated by wire-arc directed energy deposition with interlayer friction stir processing",
+      "url": "https://doi.org/10.1016/j.jma.2026.102364",
+      "date": "2026-12-05",
+      "source": "Journal of Magnesium and Alloys",
+      "kind": "논문·연구자료",
+      "evidence": "Mg-RE-Zn alloys exhibit broad application prospects in fields such as aerospace due to their high strength and good thermal stability. However, coarse grains and continuous brittle phases distributed along grain boundaries generated during conventional additive manufacturing severely constrain the balance between strength and ductility. This study proposes a hybrid manufacturing method that integrates interlayer friction stir processing (IFSP) with wire-arc directed energy deposition (WA-DED) for Mg-Gd-Y-Zn-Zr alloy, aiming to achieve a breakthrough in comprehensive performance through in-situ microstructure regulation. The results indicate that the introduction of IFSP, via intense thermomechanical coupling, refines the average grain size of the as-deposited alloy from approximately 15.9–26.3 µm to about 1.1–2.2 µm, completely fragments the network-like β-(Mg,Zn) 3 (Gd,Y) and LPSO phases along grain boundaries, and promotes the re-dissolution of RE and Zn atoms. Simultaneously, the hybrid process induces the in-situ formation of numerous nanoscale, dispersed metastable LPSO building blocks within the α-Mg matrix. This significantly enhances the thermal stability of the modified microstructure and facilitates phase transformation into stable 14H-LPSO phases during subsequent thermal cycles, thereby constructing a hybrid structure composed of a fine-grained matrix and nano-strengthening phases. Benefiting from this, the hybrid-processed samples exhibit excellent strength-ductility synergy, with yield strength, ultimate tensile strength, and elongation reaching 345 MPa, 375 MPa, and 13.4%, respectively. These values represent increases of approximately 114%, 46%, and 58% compared to those achieved with the single WA-DED process. Moreover, the mechanical properties tend to be consistent across different sampling directions, indicating a significant reduction in anisotropy. This study provides a feasible process solution and theoretical basis for the additive manufacturing of high-performance, low-anisotropy Mg-RE alloys."
+    },
+    {
+      "category": "PBF",
+      "title": "Sim-to-real transfer learning for real-time melt pool geometry prediction in directed energy deposition",
+      "url": "https://doi.org/10.1007/s00170-026-19549-6",
+      "date": "2026-12-04",
+      "source": "The International Journal of Advanced Manufacturing Technology",
+      "kind": "논문·연구자료",
+      "evidence": "In Directed Energy Deposition (DED), melt pool geometry governs part quality, but its depth lies below the surface and cannot be measured directly in real time, a long-standing barrier to closed-loop control. This paper presents a Sim-to-Real transfer learning framework that predicts melt pool width and depth in real time from infrared (IR) imagery and process parameters, bridging physics-based thermal simulation with a small set of experimental data. A multi-input hybrid CNN is pretrained on a large, simulated corpus of surface temperature maps paired with laser power, scan speed, and spot size, then fine-tuned, with all layers unfrozen, on a limited set of labeled IR frames from single-track builds. Against a baseline trained on experiments alone, the fine-tuned model is more accurate and converges faster and more stably, with the clearest gains for depth in the low-data regime (for small training sets it reaches R² > 0.7 where the baseline stays below 0.2). On six previously unseen single-track builds, frame-by-frame real-time prediction yields a mean absolute percentage error (MAPE) of 7.41% for width and 22.45% for depth, versus 29.35% and 74.66% for the baseline. An input ablation confirms that pairing thermal imagery with process parameters gives the best accuracy. Together these results show the approach is practical for sensor-driven monitoring and points toward closed-loop control in metal additive manufacturing."
+    },
+    {
+      "category": "FDM",
+      "title": "Dietary Isoflavonoids and Brain Tumors: Unlocking Neuroprotective Potential, Molecular Mechanisms, and Novel Therapeutic Avenues in Neuro-Oncology",
+      "url": "https://doi.org/10.5530/phrev.20270006",
+      "date": "2027-01-01",
+      "source": "Pharmacognosy Reviews/Bioinformatics Trends/Pharmacognosy review",
+      "kind": "논문·연구자료",
+      "evidence": "Brain tumours, particularly Glioblastoma (GBM), remain among the most aggressive malignancies because of profound molecular heterogeneity, Blood-Brain Barrier (BBB)-restricted drug delivery, therapeutic resistance, and an immunosuppressive tumour microenvironment. Naturally occurring dietary isoflavonoids, including genistein, daidzein, biochanin A, formononetin, glycitein, and the metabolite equol, have emerged as promising multitarget phytochemicals with potential applications in neuro-oncology. This review comprehensively summarises current evidence regarding the molecular mechanisms, pharmacokinetic characteristics, preclinical efficacy, translational advances, and emerging therapeutic applications of dietary isoflavonoids in brain tumour prevention and treatment, with particular emphasis on glioblastoma. A narrative literature review was conducted using PubMed, Scopus, Embase, and Web of Science to identify English-language studies published between 2000 and 2025. Experimental investigations, clinical studies, systematic reviews, and relevant regulatory reports were critically evaluated. Evidence was synthesised to examine BBB transport, epigenetic regulation, oxidative stress modulation, apoptosis, angiogenesis, immune remodeling, anti-invasive mechanisms, nanotechnology-based drug delivery, and combination therapeutic strategies. Accumulating evidence demonstrates that dietary isoflavonoids regulate multiple oncogenic pathways by inhibiting DNA methyltransferases, suppressing PI3K/Akt, NF-κB, STAT3, and VEGF signalling, promoting mitochondrial apoptosis, reversing epithelial-mesenchymal transition, reducing matrix metalloproteinase activity, and enhancing antitumor immune responses through macrophage polarisation and PD-L1 modulation. Nanocarrier formulations substantially improve BBB penetration, bioavailability, and therapeutic efficacy while enhancing sensitivity to temozolomide and radiotherapy. Nevertheless, clinical translation remains constrained by metabolic variability, limited oral bioavailability, gut microbiota-dependent equol production, and sex-related pharmacokinetic differences. Dietary isoflavonoids represent promising multitarget adjunctive agents for precision neuro-oncology by simultaneously targeting tumour cells, the BBB, and the tumour microenvironment. Future well-designed clinical trials integrating biomarker-guided patient selection, nanomedicine platforms, microbiome-based interventions, and personalized pharmacokinetic optimisation are essential to establish their clinical value in brain tumour management."
+    },
+    {
+      "category": "SLA",
+      "title": "3D Systems Wins $9m Aerospace & Defence Order for SLA 825 Dual 3D Printers - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMEg3UXM2Z2JvQzMyT1UwekdzdmlETlJvSmhIQkZHT1BGYTkxbEp0SzR2TEtTWFdtTDJNT3JEcUduTGMyQkptN2ZVQ2I0dFY1RlczQXNWc0JfQ1dxZnc4YmdscV9ZSmNGaE8zRC1rTVhzWVlYaFNTUDJGeWZpWHdBUnE1dTkwcFM0SEZQNDlaQlRWdFRJVVFkRThOY0h1YV9wR1Z0SEE0eS1IUVR2NXAxMEhDME96dzQyU2huWVdR?oc=5",
+      "date": "Tue, 01 Dec 2026 17:32:53 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "3D Systems Wins $9m Aerospace & Defence Order for SLA 825 Dual 3D Printers - News and Statistics    IndexBox"
+    },
+    {
+      "category": "SLA",
+      "title": "DWS Systems introduces HYBRID SLA for multi-material 3D printing - 3D Printing Industry",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYmE1M3FRZFJnZkN6cHVWTDl0WUhLWkdYbFctLU9xRnNDay1fZnhMNy0tNDJ2ZmY5U3dOT0tSWGFGbjhNT2kzbTJucTZyNHdfZjdONzM4OWRaQVluUlMyQ2hhUHY4SHA5a2VDNmowSnRiakdKY2haeEN4ZVBUd09mZS1hUnp0Y2VINUdIODA4RDhKLW1Ia1VibDNDVXBuLWFZTEZiek9QdWJ1Z2dV?oc=5",
+      "date": "Mon, 30 Nov 2026 11:26:24 GMT",
+      "source": "3D Printing Industry",
+      "kind": "뉴스·기관 발표",
+      "evidence": "DWS Systems introduces HYBRID SLA for multi-material 3D printing    3D Printing Industry"
+    },
+    {
+      "category": "SLA",
+      "title": "3D Systems Wins $9 Million Order for SLA 825 Dual - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h6cEMtWElRa3owMTJ1enB2MFBscjJ6RHlENk5wWFMxMGlUMTZoYkFfVjhITi1YYWNQejFRd2dFajBVbXBxWlpGZ2J0VGtFN19EbHNNT3dUX251bkJfQ3YzN3ktb2tQVnlST2VTdFoyRG85VUQzMVFLS3VYcURkVUFpRnp2THBtdVktQ3VsUGM2S21YdjJxUnNn?oc=5",
+      "date": "Fri, 04 Dec 2026 13:04:41 GMT",
+      "source": "Wisevoter",
+      "kind": "뉴스·기관 발표",
+      "evidence": "3D Systems Wins $9 Million Order for SLA 825 Dual    Wisevoter"
+    },
+    {
+      "category": "SLA",
+      "title": "3DCERAM changes hands with a management buy-out backed by its founders - Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkRNSWk2RDY5aGhVVEE3bUZmN0kwMWd5MjZMWnZpWlFQN3ZwTkpKcHlCQjFWcndFN3g2em1yb0ZSQUIweVBWTEM5VjEzVkhOeUd0SzI2M3N6V1BHS1Bnb1pLZFo3VEpWMi1pRWhMcjZCREVuMGVZa204ZHlMM3FhdjJVc2ZUd0JucWhiclRuV3VLMTNibEVINlZEbjd6T2w0ejcyaVFlMjZzRFlqX0JuWF9R?oc=5",
+      "date": "Mon, 30 Nov 2026 13:43:02 GMT",
+      "source": "Foro3D",
+      "kind": "뉴스·기관 발표",
+      "evidence": "3DCERAM changes hands with a management buy-out backed by its founders    Foro3D"
+    },
+    {
+      "category": "SLA",
+      "title": "On the Mechanism of Catalytic Chain Transfer Photopolymerization (CCTP2): the Good, the Bad, and the Ugly",
+      "url": "https://doi.org/10.1021/acscatal.6c08369",
+      "date": "2026-12-05",
+      "source": "ACS Catalysis",
+      "kind": "논문·연구자료",
+      "evidence": "Previously, the addition of catalytic quantities of cobalt(II) complexes to standard methacrylate-based formulations was found to reduce the crosslinking density, glass transition temperature, modulus, and stiffness of the resultant photopolymeric materials proportional to catalyst loading. We have dubbed this technique catalytic chain transfer photopolymerization (CCTP2), which is conceptually and mechanistically linked to its predecessor catalytic chain transfer polymerization (CCTP), but uses photoinitiation, multifunctional methacrylate monomers, and creates crosslinked materials. Expansion of this technology has been met with issues related to nonlinear catalyst performance, limited methacrylate conversion, and long exposure times. These roadblocks prompted us to develop a working mechanistic model for CCTP2 using a combined experimental and computational approach, which is presented here. We anticipate that understanding the good, the bad, and the ugly of this catalytic process will inform future catalyst development, formulation chemistry, and broader applications of this technique toward the synthesis of functional materials and stereolithography."
+    },
+    {
+      "category": "SLA",
+      "title": "Experimental study of the Reynolds number effect on the mean flow and coherent structures in a 180° bent pipe flow using PIV",
+      "url": "https://doi.org/10.21203/rs.3.rs-11825163/v1",
+      "date": "2026-12-05",
+      "source": "Research Square",
+      "kind": "논문·연구자료",
+      "evidence": "In this work, we study the effect of Reynolds number on the flow in a 180° pipe bend with a curvature of γ = 0.2. We perform planar particle image velocimetry (PIV) in the symmetry plane of the pipe for bulk Reynolds numbers ReD from 10 000 to 60 000 with water as the working fluid. To remove the refraction at the pipe wall, a hybrid method is employed. A mixture of water, glycerol and sodium iodide is used to match the refractive index of the pipe at its outer interface. The refraction at the inner interface is corrected using reverse ray tracing. The measurements are validated against direct numerical simulations at ReD = 10 000 and 20 000 and against hot-wire data from the literature at 60 000. As the Reynolds number increases, the mean velocity profiles in and downstream of the bend become flatter. Furthermore, a second vortex pair, with the opposite direction of rotation to the Dean vortices, forms further downstream, between bend angles of 116° and 126°. A modal decomposition of the planar velocity fields shows that the coherent structures keep their spatial features at all Reynolds numbers. Their Strouhal numbers remain nearly unchanged and show no monotonic trend."
     },
     {
       "category": "DED·WAAM",
