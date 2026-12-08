@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:55:09.903751+00:00",
+  "updated": "2026-12-08T23:56:59.192308+00:00",
   "errors": [],
   "items": [
     {
@@ -19,15 +19,6 @@
       "source": "Mobility Engineering Technology",
       "kind": "뉴스·기관 발표",
       "evidence": "Australian Team Targets Certified Additive Repairs for Aerospace Alloys    Mobility Engineering Technology"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "Africa’s richest country takes the lead in advanced manufacturing as an aerospace company installs Africa's first robotic metal-printing system - Business Insider Africa",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORnItUF9jN2MwX2JpVXQ0RVVpczVmMXViNE1QcjQ5dGFQSFJicHI3OUFVQTFBMWFqYVVlVEQzNmFHdTRYV18xcXVmWHctWmZRNEE0bEhUYXJJUEJ3UkpEQWJqczZDTGdpcEx6Z0pmS3BiNVFwUllmWVZ6cWx3ajMwWi1qcFluNUZhNkRERjNvQ3N0bVF1N0NaNmhBT3ZhcXJqTG9MNms5Y1dlN2MwUmNMNVRfUkY4WVliMnAxb0VFdHpRbTFhQ050eFRfR19xNUd3MXc5V09tTnh1UQ?oc=5",
-      "date": "Tue, 01 Dec 2026 15:35:39 GMT",
-      "source": "Business Insider Africa",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Africa’s richest country takes the lead in advanced manufacturing as an aerospace company installs Africa's first robotic metal-printing system    Business Insider Africa"
     },
     {
       "category": "DED·WAAM",
@@ -230,11 +221,29 @@
     {
       "category": "PBF",
       "title": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zX0dGNmNDeG1HM0NybUpGTnpOY1lZdmxucURBaGRHVkcwTmpPTmRaVnZnTHBkTm9hQUVpbndYNU1JZUprOWxQcHY5RGpaNllINTVMUkdwTEdKVDFCUUtR?oc=5",
-      "date": "Mon, 07 Dec 2026 17:18:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DdE1pUWNLWWNLQTQ0aDZZODhuWXVySVc0X3JYRnU0T1haWVZQc2xrOUFxRElRbDdvNlA5VXU0Tk5NMUtzSkFIVjJrZWh3a1dOS2ZGY0pQRUFkUnNzUkRYWE5ONEI?oc=5",
+      "date": "Tue, 08 Dec 2026 00:42:11 GMT",
       "source": "Nature",
       "kind": "뉴스·기관 발표",
       "evidence": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion    Nature"
+    },
+    {
+      "category": "PBF",
+      "title": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar - All3DP",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2FqQjhrRW9HYm1FdGdxVWZwQmplaEdNVFBfNWR6RXVUVUtxcWpTV1NzR1kyYXFUUGhQa2tBWGEwazctdTRkb3BYWms2dkk5UEs5TjhGWTNzOXZxakpGVHhjbFVqZmYyS3ZFYnBDXzBWZ2w4ZWhNTWxsSk9oVVpRbFlub2RTcmx6VmhPbF9sbHNjY2xfdzJMTktydnFaTmNDeVVIZDJmOG9uQThRTHNORUNiRVl5VTZQeWthWFNwU0Y4OU9NNVE?oc=5",
+      "date": "Tue, 08 Dec 2026 16:25:29 GMT",
+      "source": "All3DP",
+      "kind": "뉴스·기관 발표",
+      "evidence": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar    All3DP"
+    },
+    {
+      "category": "PBF",
+      "title": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83% - Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGxnS2phLUdFYS1qakZaRFJjZ2lxSGVrZVk0b2t5TjBUdEJoMTZ3bWRidXA2WnlTS1pIQURsNkV0dElpWmtkNTBNU2JteExudFlLX1MwQ0FGM3Y1N2h6S1loY0lFX0gyZWxrY2lSTXNqMVVsRlpFc1VWZGp0YzJRWEZGUGZfZURpaVRkT1d3?oc=5",
+      "date": "Tue, 08 Dec 2026 16:15:01 GMT",
+      "source": "Fidelity Investments",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83%    Fidelity Investments"
     },
     {
       "category": "PBF",
@@ -265,15 +274,6 @@
     },
     {
       "category": "PBF",
-      "title": "Analytical Model Predicts Radial and Bending Stiffness of 3D-Printed Heart Valve Stents - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDMzaVV2VDloYU15RHpNTWZHYlNlRkZMbDE5X3Y0b3lUUnVaeFVrYmZGMlo2OFlQM1pyTzhoa2tPWWlFcE9DRFUtQVo2bDB3OG5tS2EzYm1md2ZKOUhCZlFJTlpnMlV0NENzRGlJRUNMUzlRZjBqZVVwX0xWNE93eTFVVGFnaEtIZm9HZUtnSEplQU5DLTl2eEt4SDczWUpQQ21taDZfTUdqQ0Y1dkM5TXB3?oc=5",
-      "date": "Wed, 02 Dec 2026 01:14:36 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Analytical Model Predicts Radial and Bending Stiffness of 3D-Printed Heart Valve Stents    Bioengineer.org"
-    },
-    {
-      "category": "PBF",
       "title": "Tekna and Safran secure metal powders for series additive manufacturing - Foro3D",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEdpSFpjWXE3ZkhYQXRES0lGUWczX01kSzZuQWxwbzQzZ0hRaW5ncHlOczcwZkVuVGUzRHduQmN2OWVoRk9LaVBaQlc5eDRWMVBWTXhfbnlWNTJveXVIS0J6b2FWUGpOSkFzNTVVNW53UEJLcURRdU1LdFRGaHdkQTBLbDZWZ2dVVmF5OFllNWxacFZVS1ZyYU5vMlEtdlcwbEMwLXJWN2lWcWVyOVoyZ1Nn?oc=5",
       "date": "Mon, 07 Dec 2026 16:15:12 GMT",
@@ -283,12 +283,12 @@
     },
     {
       "category": "PBF",
-      "title": "UnionTech Unveils Quad-Laser Metal AM Machine - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWjB3cWJDdFZRRlVqZWNYem5BTlduVjZ4LW40MThNcUg4TEtURl9PNURIcXlONkN1Z0tjTHNWSUQ4UVp1c2lZVF9WVWtvYTBRNERKUjIyclA0aURzLVdnSVcyeXNodHB3c1VDQVhSNWRORnZ6UDROdmI0Z3ZZbWxSZWhKU1p3V2lnRmc?oc=5",
-      "date": "Tue, 01 Dec 2026 16:41:01 GMT",
-      "source": "Wisevoter",
+      "title": "iPhone 20 Pro may get 30% more rigidity with 3D-printed titanium - PCQuest",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0oyYkR2ejZnTExKVFluYk9KNV9VUzUtd2tMTHZSdVdtUTFWYzdHd0oya0tPRnk5NDRWOEl0ZGRxdTE5LXFHX3hWRW9NYWhCSWk5dG96UFJYX2hCbmptRGVKRVpQVDVQaHZLOV9VOTMwaEQ1ZVFIOTROWXZlS05fbGNnbDh0MlZTVnBwMjJRSml1SFIteHlUctIBmAFBVV95cUxOY0oyYkR2ejZnTExKVFluYk9KNV9VUzUtd2tMTHZSdVdtUTFWYzdHd0oya0tPRnk5NDRWOEl0ZGRxdTE5LXFHX3hWRW9NYWhCSWk5dG96UFJYX2hCbmptRGVKRVpQVDVQaHZLOV9VOTMwaEQ1ZVFIOTROWXZlS05fbGNnbDh0MlZTVnBwMjJRSml1SFIteHlUcg?oc=5",
+      "date": "Tue, 08 Dec 2026 10:08:17 GMT",
+      "source": "PCQuest",
       "kind": "뉴스·기관 발표",
-      "evidence": "UnionTech Unveils Quad-Laser Metal AM Machine    Wisevoter"
+      "evidence": "iPhone 20 Pro may get 30% more rigidity with 3D-printed titanium    PCQuest"
     },
     {
       "category": "PBF",
@@ -355,21 +355,21 @@
     },
     {
       "category": "PBF",
-      "title": "Correction: Laser powder-bed fusion of CuCr1Zr: parameter study, properties and microstructure",
-      "url": "https://doi.org/10.1007/s40964-026-02120-w",
+      "title": "Control of cell division by an Acinetobacter baumannii protein with a nucleotidyl cyclase-like domain",
+      "url": "https://doi.org/10.1128/jb.00443-26",
       "date": "2026-12-07",
-      "source": "Progress in Additive Manufacturing",
+      "source": "Journal of Bacteriology",
       "kind": "논문·연구자료",
-      "evidence": ""
+      "evidence": "Acinetobacter baumannii has diverged substantially from model γ-proteobacteria, complicating our understanding of the antibiotic-resistant pathogen. A major area of divergence is cell division. A. baumannii lacks widely conserved division enzymes such as FtsEX and relies on gene products with no similarity to well-characterized proteins. Key among these is AdvA, which we previously identified by transposon-sequencing (Tn-seq) as essential for division. AdvA comprises an N-terminal membrane/periplasmic region linked to an unannotated cytoplasmic domain, and most advA transposon insertions were lethal except within the linker. How AdvA functions and why insertions showed this positional bias were unclear. Here, we combine genetic, localization, two-hybrid, and structural analyses to define roles for AdvA domains in cell division. Removing the N-terminal region or partially truncating the cytoplasmic domain caused lethal division defects. The lethal division block in AdvA-deficient bacteria was associated with failure to recruit early and late divisome proteins to Z-rings but was suppressed by mutations in late septal synthesis genes (ftsB and ftsW). The cytoplasmic domain bound the early Z-ring protein ZipA, while the N-terminal region mediated dimerization, and both contributed to Z-ring localization. Finally, the crystal structure of the cytoplasmic domain revealed a highly divergent adenylyl/guanylyl cyclase-like fold lacking canonical catalytic and dimerization sites and possessing unusual features, including a positively charged tip and extra C-terminal helix, critical for ZipA binding and division. The essential C-terminal addition helps explain the transposon and truncation effects and facilitated identification of a distant homolog in Pseudomonas aeruginosa. These results reveal an atypical cyclase-like protein governing bacterial division. IMPORTANCE: The multidrug-resistant sepsis pathogen Acinetobacter baumannii poses an urgent threat to public health. How A. baumannii accomplishes cell division without key conserved factors is not well understood, but this information could lead to improved antimicrobial strategies. We demonstrate that a protein (AdvA) bearing a previously unrecognized structure has a critical role in cell division in the pathogen. The structure resembles nucleotide cyclase enzymes, but it has lost their typical catalytic properties and instead uses noncanonical sites and structural additions to enable assembly of the cell division machine. This atypical domain is found in other pathogens such as Pseudomonas aeruginosa, in which it is also connected to cell division. This work opens new avenues to understand division in multidrug-resistant hospital-acquired bacteria."
     },
     {
       "category": "PBF",
-      "title": "TWO-PHASE MICROCHANNEL COOLING WITH LOW-GWP REFRIGERANTS FOR HIGH-DENSITY AI DATA CENTERS: SIMULATION, FABRICATION, AND APPLICATION",
-      "url": "https://doi.org/10.30574/wjarr.2026.32.3.3085",
-      "date": "2026-12-06",
-      "source": "World Journal of Advanced Research and Reviews",
+      "title": "Feedback loop control in AM by a leader-follower process",
+      "url": "https://doi.org/10.1007/s00170-026-19665-3",
+      "date": "2026-12-07",
+      "source": "The International Journal of Advanced Manufacturing Technology",
       "kind": "논문·연구자료",
-      "evidence": "Rising chip power in artificial intelligence (AI) servers is pushing air cooling and single-phase liquid cooling toward their practical limits, while regulations are phasing down the high global warming potential (GWP) refrigerants on which most two-phase cooling research has relied. This chapter reviews two-phase cooling in microchannels with low-GWP refrigerants as a microfluidic technology for data-center thermal management. It first summarizes the physics of confined flow boiling: flow patterns, heat transfer mechanisms, pressure drop, critical heat flux, and flow instabilities. It then compares candidate working fluids, including R-1234ze(E), R-1233zd(E) and R-515B, in terms of GWP, safety class and operating pressure. Simulation approaches are reviewed as a hierarchy, from empirical correlations and one-dimensional loop models to interface-resolving computational fluid dynamics and data-driven models, with attention to their validation limits. Fabrication methods for microchannel cold plates are discussed together with the surface and channel structures that stabilize boiling. Application is examined at rack scale, where pumped two-phase direct-to-chip systems have been demonstrated at heat fluxes of about 100 W/cm². The chapter closes with open research questions, chiefly the need for experimental data and validated models for the regulated fluids at AI-relevant conditions."
+      "evidence": "Feedback loop controls are being integrated into Laser Powder Bed Fusion (LPBF) systems to mitigate costly build failures and ensure first-time right prints. Integrating a feedback loop control with unique laser configurations allows for tighter thermal input by manipulating the process variables. However, the ability to change parameters during a print makes part qualification difficult. Further, unique laser configurations such as Leader-Follower mode complicate qualification by introducing more variability to the printing process. This experimental study investigates the material response from controlling different laser configurations. The outcome of this study is an understanding of dual leader-follower improvements over utilization of a single laser. Results include the feasibility of integrating a commercial feedback loop to the LPBF process, up and downskin deviation response, density analysis, and an evaluation of potential acicular α’ propagation in Ti-64."
     },
     {
       "category": "FDM",
@@ -379,6 +379,15 @@
       "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
       "evidence": "Exploratory Ultrasonic Treatment Shows Smaller Subsurface Impact Damage in 3D-Printed PLA    Bioengineer.org"
+    },
+    {
+      "category": "FDM",
+      "title": "Nitride Fillers Increased 3D-Printed PEEK Wear in Multidirectional Bearing Tests - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemM4MURhekNScW1GOExqODYxUUVzNVdPamRqTzQ2LUhLdEpzbWY0Z2tnWENMcE1abVZsN0ExY1lDY2I4bV9oNDhwTFdZd25velloR2RsM2M1T05nankwZGVncVd4LUx2eWYzTWhxYW82RnpidGxLZWlGcFBPM1Z2UHVSRVVIYmgyMHNnVXJVZzNCa1NOWE5HTGkyMHAzRFFwMDN1SU9mWFc?oc=5",
+      "date": "Tue, 08 Dec 2026 21:10:06 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Nitride Fillers Increased 3D-Printed PEEK Wear in Multidirectional Bearing Tests    Bioengineer.org"
     },
     {
       "category": "FDM",
@@ -454,24 +463,6 @@
     },
     {
       "category": "SLA",
-      "title": "Stereolithography Printers Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2pSSGJwUmlDdm9iWC05VHF0d2NaQUdPSlYyQ1o5a2V2NnZMcTVGZlk5dTNKQzNBRkF1MTVuTmdxQlNCbGY5Vkw2N1Z5Z2stRi1jSmVuMXNlZmE3R29BODdYOExKa0dfSER4VklwSWQyTHhybGNJNk1iMXB5b0JoLXF0UVJ3WmR5SE5ybHpJMjN5dzBNSHRYYVViR1JoX2IxY3VpMDZpQWxHWG9OMHprczNqbElzNVFZRHBV?oc=5",
-      "date": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "IndexBox",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Stereolithography Printers Market in South Korea: Size, Trends and Forecast to 2035    IndexBox"
-    },
-    {
-      "category": "SLA",
-      "title": "3D Systems receives multi-unit order worth $9m for SLA 825 3D printing system - TCT Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUEyclBkYWNBcTh4eWxnbXp2dmlaZ0R5dXhfMC13Tzl3R2tlZlBRWklUZ1FLdS1zR2tYQ0RtTGxRZTc0TjJmZFhsZllTS2l6eHFzQ3JLRG1KZGNHSkFCYzM1dUFvdlFKTmpsX2owU0lJNXJFN3R4eVFZTThuX29VMzVGN0VDd2pEX3hQcE5kamhmeERVdlRZUHRqWFc1VnItSExYcUxHN2U?oc=5",
-      "date": "Tue, 01 Dec 2026 16:54:56 GMT",
-      "source": "TCT Magazine",
-      "kind": "뉴스·기관 발표",
-      "evidence": "3D Systems receives multi-unit order worth $9m for SLA 825 3D printing system    TCT Magazine"
-    },
-    {
-      "category": "SLA",
       "title": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants - Bioengineer.org",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWZXVERzRDhTdHBEaWhFMGlvTXJyV1gxSW1EVG9xXzhRSU5RUFM4WTl5eEdOeTNmSlgwd3dtaE5BWkxzZms3WHgwck9xcjJrV2JiU3FXaHZXSG9lZ0N0RUdKVTBKNHF3N2ZhZHhORi04UHFucTVlNmx1MnVlTWM2N1JvemVyRE1mQUZodDAxeTlYcks3VEh1d3YwTGo4QjRuWmlOYnZQcWw1Zw?oc=5",
       "date": "Mon, 07 Dec 2026 13:32:34 GMT",
@@ -499,6 +490,15 @@
     },
     {
       "category": "SLA",
+      "title": "Engineering 3D printed tablets of amorphous solid dispersions of irbesartan for immediate release: overcoming printability limitations and enhancing dissolution performance",
+      "url": "https://doi.org/10.1039/d6pm00356g",
+      "date": "2027-01-01",
+      "source": "RSC Pharmaceutics",
+      "kind": "논문·연구자료",
+      "evidence": "Irbesartan-loaded filaments were produced via hot-melt extrusion (HME) using Kollicoat® IR and SmartEx® QD and fabricated into immediate-release tablets through fused deposition modelling (FDM) 3D printing."
+    },
+    {
+      "category": "SLA",
       "title": "Fluid-structure Interaction Analysis of Intracranial Atherosclerosis Disease (ICAD): Moderate and Severe Stenosis Cases",
       "url": "https://doi.org/10.47176/jafm.20.1.4738",
       "date": "2027-01-01",
@@ -508,12 +508,30 @@
     },
     {
       "category": "SLA",
+      "title": "Thiol–yne click-derived covalent adaptable networks for 3D printing and reprocessing",
+      "url": "https://doi.org/10.1039/d6ma00208k",
+      "date": "2027-01-01",
+      "source": "Materials Advances",
+      "kind": "논문·연구자료",
+      "evidence": "Dynamic thiol–yne photopolymers based on thioester monomers combine rapid photopolymerization and efficient thiol-thioester exchange, enabling the additive manufacturing of reprocessable materials with retained thermomechanical performance."
+    },
+    {
+      "category": "SLA",
       "title": "Development of rice husk ash-filled photopolymer resin for 3D printing",
       "url": "https://doi.org/10.1590/0104-1428.20260043",
       "date": "2027-01-01",
       "source": "Polímeros",
       "kind": "논문·연구자료",
       "evidence": "This study focuses on evaluating the dispersion of rice husk ash (RHA) in a photocurable epoxy acrylate resin. Additionally, aims to evaluate the mechanical properties of the composite produced by dual-curing in a silicone mold, targeting potential applications in 3D printing. RHA, used as an inorganic filler (SiO2 - 95%), was incorporated at varying concentrations (1%, 5%, 10%, 15%, and 20% by weight) to assess dispersion quality and suspension stability. Homogenization and stabilization tests were performed to monitor stability overtime. RHA was successfully dispersed in the 3D printing resin at concentrations of up to 1 wt% without the need for surfactant addition. The results contribute to understanding the interaction between inorganic fillers and photocurable polymer matrices. They also support the development of functional resin-based composites for additive manufacturing."
+    },
+    {
+      "category": "SLA",
+      "title": "A geometric printability criterion for dense conical pin arrays fabricated by material extrusion",
+      "url": "https://doi.org/10.1039/d6ma01331g",
+      "date": "2027-01-01",
+      "source": "Materials Advances",
+      "kind": "논문·연구자료",
+      "evidence": "A spacing ratio SR = P /2 R, corrected by a printer-specific tolerance δ, predicts from CAD geometry alone whether dense conical pin arrays can be printed by material extrusion."
     },
     {
       "category": "SLA",
@@ -541,33 +559,6 @@
       "source": "Bioinformation",
       "kind": "논문·연구자료",
       "evidence": "The implant-abutment connection influences stress distribution in All-on-six implant-supported rehabilitation. Two three-dimensional finite element models compared monoblock single-piece implants (M1) and two-piece implants with multiunit abutments (M2) under axial and 30° oblique loading. Both models showed comparable global deformation and von Mises stress. Under oblique loading, M2 exhibited lower cortical bone, cancellous bone and anterior implant stress. Thus, multiunit abutment connections showed more favourable biomechanical stress distribution, particularly under oblique loading."
-    },
-    {
-      "category": "SLA",
-      "title": "Exploring the Ar-plasma treatment capabilities for enhancing PLA filament 3D printability",
-      "url": "https://doi.org/10.59277/romrepphys.2026.78.407",
-      "date": "2026-12-15",
-      "source": "Romanian Reports in Physics",
-      "kind": "논문·연구자료",
-      "evidence": "Investigations into atmospheric pressure plasma jet sources have been conducted using electrical, optical, and spectroscopic diagnostic methodologies. Polymers play an indispensable role across a diverse array of industrial sectors; nevertheless, their surface modification is essential for numerous applications. This study investigates how an atmospheric pressure plasma generated in argon facilitates the modification of polylactic acid surfaces, leading to alterations in wettability characteristics and modifications in chemical composition with respect to surface oxidation. The study findings indicated that plasma exposure improved the surface wettability of the polymer by as much as 38%, along with an increase of 45% in adhesion work. The mechanical properties of the material exhibited a subtle transformation, indicating that the polymer samples were not thermally damaged by plasma treatment. Exposure of PLA to plasma led to significant modifications in the oxygen-containing functional groups of the polymer, corroborated by both XPS measurements, where Pindex increased by 20%, and FTIR analysis, which showed an increase in HI of more than 200%. Moreover, our results emphasize the applicability of plasma technologies for the non-chemical treatment of polymeric materials in 3D printing applications."
-    },
-    {
-      "category": "SLA",
-      "title": "Elemental and microstructural characterization of strontium-aluminate-based phosphorescent emergency markers fabricated by additive and subtractive manufacturing",
-      "url": "https://doi.org/10.1108/rpj-03-2026-0181",
-      "date": "2026-12-07",
-      "source": "Rapid Prototyping Journal",
-      "kind": "논문·연구자료",
-      "evidence": "Purpose This study aims to compare camera-based afterglow response and the ability of phosphorescent quick response (QR) markers to remain readable after abrasion, supporting material selection for emergency-wayfinding prototypes. Design/methodology/approach Glow polylactic acid was printed by fused deposition modelling (FDM), glow photopolymer by liquid crystal display-based resin printing (stereolithography [SLA]-resin) and tape was laser-etched and mechanically separated. Printed specimens had matched nominal thicknesses. Afterglow was assessed using average green-channel image intensity (Mean G, 0–255), a relative brightness proxy. Microstructure and spectroscopy provided descriptive context; QR-contrast and load–extension measurements supported the comparison. Abrasion endurance was evaluated for each construction (n = 3), with failure defined as loss of QR decoding in darkness. Findings Across the exported image sequences, SLA-resin/FDM normalized camera-response integrals were 2.85 and 2.11 at 0.20 and 0.30 mm, respectively. Physical timing was unverified; these are not equal-time brightness ratios. Tape gave the largest recorded integral but lost QR readability after a mean of 260 abrasion cycles, compared with 1,100 for SLA-resin and 3,300 for FDM. These laboratory counts do not establish field service life. Originality/value The comparison supports selection according to optical response, wear exposure and geometry. SLA-resin provides higher recorded Mean G among the printed specimens and intermediate abrasion endurance across the three constructions. FDM offers greater tested wear resistance, while tape warrants evaluation in protected planar assemblies."
-    },
-    {
-      "category": "SLA",
-      "title": "Simulation in Congenital Cardiac Surgery: A Scoping Review of Modalities, Applications, and Educational Outcomes",
-      "url": "https://doi.org/10.83942/thj.2026.1",
-      "date": "2026-12-06",
-      "source": "OpenAlex",
-      "kind": "논문·연구자료",
-      "evidence": "Background: Congenital cardiac surgical training is constrained by low procedural volumes, anatomical heterogeneity, and limited opportunities for repeated practice. Simulation may supplement operative experience, but its applications and educational outcomes remain incompletely characterized. This scoping review mapped simulation modalities, training and clinical applications, assessment approaches, outcomes, and implementation requirements in congenital cardiac surgery. Methods: A scoping review was conducted according to Joanna Briggs Institute guidance and reported following PRISMA-ScR. PubMed/MEDLINE, Scopus, and Web of Science Core Collection were searched for English-language original studies published between 2010 and 2026. Data were charted across simulation technologies, procedures, learner groups, instructional design, assessment, educational outcomes, and implementation characteristics. Outcomes were classified using a modified Kirkpatrick framework and synthesized descriptively. Results: Of 3,553 records identified, 16 studies published between 2015 and 2024 met the inclusion criteria; 12 (75.0%) were published from 2020 onward. Studies were predominantly small and non-randomized, with no randomized controlled trials identified. Physical simulation predominated, particularly three-dimensional printed models, alongside silicone-molded, biological, and hybrid platforms. Applications included technical skills training, procedure-specific assessment, operative rehearsal, and patient-specific planning. Repeated practice was associated with improved simulator-based technical performance, while satisfaction and confidence were commonly reported. Retention was infrequently assessed and varied across procedures. Only one study systematically evaluated transfer to clinical practice, reporting improvements in operative performance and selected clinical-process outcomes. Resource requirements varied substantially, economic reporting was incomplete, and evidence remained concentrated in specialist centers. Conclusions: Simulation supports technical practice, assessment, and operative preparation in congenital cardiac surgery. Evidence is strongest for simulator-based skill acquisition, whereas sustained retention, clinical transfer, and patient benefit remain insufficiently established. Multicenter studies, validated proficiency standards, longitudinal assessment, and comprehensive economic evaluation are needed to guide curriculum integration and wider implementation."
     },
     {
       "category": "기타 소식",
@@ -640,6 +631,105 @@
       "source": "PhilPapers (PhilPapers Foundation)",
       "kind": "논문·연구자료",
       "evidence": "Electrified agricultural machinery increasingly relies on permanent-magnet synchronous motor drives that must remain dependable under variable traction, terrain-induced vibration, thermal cycling, contamination, and intermittent duty. Existing work offers mature methods for motor fault diagnosis, digital twins, predictive maintenance, and distributed-drive fault-tolerant control, but their health information is often not shared across diagnosis, maintenance, and control. This article develops a multiphysics digital-twin framework in which electrical, thermal, mechanical, and vibrational evidence maintains a probabilistic health belief that constrains both supervisory maintenance decisions and torque redistribution. The framework formalizes observability, uncertainty-aware health factors, deterministic safety shielding, multi-rate fallback logic, and agriculture-specific traction constraints. Reproducible low-fidelity numerical studies provide preliminary support for context-conditioned residual diagnosis and the revised thermal-continuity trade-off underlying health-aware derating, including robustness and sensitivity analyses. They do not validate sim-to-real transfer or the reinforcement-learning policy itself; those hypotheses remain open for dynamometer and hardware-in-the-loop testing. The results are therefore interpreted as mechanism-level evidence rather than field-performance validation."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Africa’s richest country takes the lead in advanced manufacturing as an aerospace company installs Africa's first robotic metal-printing system - Business Insider Africa",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORnItUF9jN2MwX2JpVXQ0RVVpczVmMXViNE1QcjQ5dGFQSFJicHI3OUFVQTFBMWFqYVVlVEQzNmFHdTRYV18xcXVmWHctWmZRNEE0bEhUYXJJUEJ3UkpEQWJqczZDTGdpcEx6Z0pmS3BiNVFwUllmWVZ6cWx3ajMwWi1qcFluNUZhNkRERjNvQ3N0bVF1N0NaNmhBT3ZhcXJqTG9MNms5Y1dlN2MwUmNMNVRfUkY4WVliMnAxb0VFdHpRbTFhQ050eFRfR19xNUd3MXc5V09tTnh1UQ?oc=5",
+      "date": "Tue, 01 Dec 2026 15:35:39 GMT",
+      "source": "Business Insider Africa",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Africa’s richest country takes the lead in advanced manufacturing as an aerospace company installs Africa's first robotic metal-printing system    Business Insider Africa"
+    },
+    {
+      "category": "PBF",
+      "title": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zX0dGNmNDeG1HM0NybUpGTnpOY1lZdmxucURBaGRHVkcwTmpPTmRaVnZnTHBkTm9hQUVpbndYNU1JZUprOWxQcHY5RGpaNllINTVMUkdwTEdKVDFCUUtR?oc=5",
+      "date": "Mon, 07 Dec 2026 17:18:12 GMT",
+      "source": "Nature",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion    Nature"
+    },
+    {
+      "category": "PBF",
+      "title": "Analytical Model Predicts Radial and Bending Stiffness of 3D-Printed Heart Valve Stents - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDMzaVV2VDloYU15RHpNTWZHYlNlRkZMbDE5X3Y0b3lUUnVaeFVrYmZGMlo2OFlQM1pyTzhoa2tPWWlFcE9DRFUtQVo2bDB3OG5tS2EzYm1md2ZKOUhCZlFJTlpnMlV0NENzRGlJRUNMUzlRZjBqZVVwX0xWNE93eTFVVGFnaEtIZm9HZUtnSEplQU5DLTl2eEt4SDczWUpQQ21taDZfTUdqQ0Y1dkM5TXB3?oc=5",
+      "date": "Wed, 02 Dec 2026 01:14:36 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Analytical Model Predicts Radial and Bending Stiffness of 3D-Printed Heart Valve Stents    Bioengineer.org"
+    },
+    {
+      "category": "PBF",
+      "title": "UnionTech Unveils Quad-Laser Metal AM Machine - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWjB3cWJDdFZRRlVqZWNYem5BTlduVjZ4LW40MThNcUg4TEtURl9PNURIcXlONkN1Z0tjTHNWSUQ4UVp1c2lZVF9WVWtvYTBRNERKUjIyclA0aURzLVdnSVcyeXNodHB3c1VDQVhSNWRORnZ6UDROdmI0Z3ZZbWxSZWhKU1p3V2lnRmc?oc=5",
+      "date": "Tue, 01 Dec 2026 16:41:01 GMT",
+      "source": "Wisevoter",
+      "kind": "뉴스·기관 발표",
+      "evidence": "UnionTech Unveils Quad-Laser Metal AM Machine    Wisevoter"
+    },
+    {
+      "category": "PBF",
+      "title": "Correction: Laser powder-bed fusion of CuCr1Zr: parameter study, properties and microstructure",
+      "url": "https://doi.org/10.1007/s40964-026-02120-w",
+      "date": "2026-12-07",
+      "source": "Progress in Additive Manufacturing",
+      "kind": "논문·연구자료",
+      "evidence": ""
+    },
+    {
+      "category": "PBF",
+      "title": "TWO-PHASE MICROCHANNEL COOLING WITH LOW-GWP REFRIGERANTS FOR HIGH-DENSITY AI DATA CENTERS: SIMULATION, FABRICATION, AND APPLICATION",
+      "url": "https://doi.org/10.30574/wjarr.2026.32.3.3085",
+      "date": "2026-12-06",
+      "source": "World Journal of Advanced Research and Reviews",
+      "kind": "논문·연구자료",
+      "evidence": "Rising chip power in artificial intelligence (AI) servers is pushing air cooling and single-phase liquid cooling toward their practical limits, while regulations are phasing down the high global warming potential (GWP) refrigerants on which most two-phase cooling research has relied. This chapter reviews two-phase cooling in microchannels with low-GWP refrigerants as a microfluidic technology for data-center thermal management. It first summarizes the physics of confined flow boiling: flow patterns, heat transfer mechanisms, pressure drop, critical heat flux, and flow instabilities. It then compares candidate working fluids, including R-1234ze(E), R-1233zd(E) and R-515B, in terms of GWP, safety class and operating pressure. Simulation approaches are reviewed as a hierarchy, from empirical correlations and one-dimensional loop models to interface-resolving computational fluid dynamics and data-driven models, with attention to their validation limits. Fabrication methods for microchannel cold plates are discussed together with the surface and channel structures that stabilize boiling. Application is examined at rack scale, where pumped two-phase direct-to-chip systems have been demonstrated at heat fluxes of about 100 W/cm². The chapter closes with open research questions, chiefly the need for experimental data and validated models for the regulated fluids at AI-relevant conditions."
+    },
+    {
+      "category": "SLA",
+      "title": "Stereolithography Printers Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2pSSGJwUmlDdm9iWC05VHF0d2NaQUdPSlYyQ1o5a2V2NnZMcTVGZlk5dTNKQzNBRkF1MTVuTmdxQlNCbGY5Vkw2N1Z5Z2stRi1jSmVuMXNlZmE3R29BODdYOExKa0dfSER4VklwSWQyTHhybGNJNk1iMXB5b0JoLXF0UVJ3WmR5SE5ybHpJMjN5dzBNSHRYYVViR1JoX2IxY3VpMDZpQWxHWG9OMHprczNqbElzNVFZRHBV?oc=5",
+      "date": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Stereolithography Printers Market in South Korea: Size, Trends and Forecast to 2035    IndexBox"
+    },
+    {
+      "category": "SLA",
+      "title": "3D Systems receives multi-unit order worth $9m for SLA 825 3D printing system - TCT Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUEyclBkYWNBcTh4eWxnbXp2dmlaZ0R5dXhfMC13Tzl3R2tlZlBRWklUZ1FLdS1zR2tYQ0RtTGxRZTc0TjJmZFhsZllTS2l6eHFzQ3JLRG1KZGNHSkFCYzM1dUFvdlFKTmpsX2owU0lJNXJFN3R4eVFZTThuX29VMzVGN0VDd2pEX3hQcE5kamhmeERVdlRZUHRqWFc1VnItSExYcUxHN2U?oc=5",
+      "date": "Tue, 01 Dec 2026 16:54:56 GMT",
+      "source": "TCT Magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "3D Systems receives multi-unit order worth $9m for SLA 825 3D printing system    TCT Magazine"
+    },
+    {
+      "category": "SLA",
+      "title": "Exploring the Ar-plasma treatment capabilities for enhancing PLA filament 3D printability",
+      "url": "https://doi.org/10.59277/romrepphys.2026.78.407",
+      "date": "2026-12-15",
+      "source": "Romanian Reports in Physics",
+      "kind": "논문·연구자료",
+      "evidence": "Investigations into atmospheric pressure plasma jet sources have been conducted using electrical, optical, and spectroscopic diagnostic methodologies. Polymers play an indispensable role across a diverse array of industrial sectors; nevertheless, their surface modification is essential for numerous applications. This study investigates how an atmospheric pressure plasma generated in argon facilitates the modification of polylactic acid surfaces, leading to alterations in wettability characteristics and modifications in chemical composition with respect to surface oxidation. The study findings indicated that plasma exposure improved the surface wettability of the polymer by as much as 38%, along with an increase of 45% in adhesion work. The mechanical properties of the material exhibited a subtle transformation, indicating that the polymer samples were not thermally damaged by plasma treatment. Exposure of PLA to plasma led to significant modifications in the oxygen-containing functional groups of the polymer, corroborated by both XPS measurements, where Pindex increased by 20%, and FTIR analysis, which showed an increase in HI of more than 200%. Moreover, our results emphasize the applicability of plasma technologies for the non-chemical treatment of polymeric materials in 3D printing applications."
+    },
+    {
+      "category": "SLA",
+      "title": "Elemental and microstructural characterization of strontium-aluminate-based phosphorescent emergency markers fabricated by additive and subtractive manufacturing",
+      "url": "https://doi.org/10.1108/rpj-03-2026-0181",
+      "date": "2026-12-07",
+      "source": "Rapid Prototyping Journal",
+      "kind": "논문·연구자료",
+      "evidence": "Purpose This study aims to compare camera-based afterglow response and the ability of phosphorescent quick response (QR) markers to remain readable after abrasion, supporting material selection for emergency-wayfinding prototypes. Design/methodology/approach Glow polylactic acid was printed by fused deposition modelling (FDM), glow photopolymer by liquid crystal display-based resin printing (stereolithography [SLA]-resin) and tape was laser-etched and mechanically separated. Printed specimens had matched nominal thicknesses. Afterglow was assessed using average green-channel image intensity (Mean G, 0–255), a relative brightness proxy. Microstructure and spectroscopy provided descriptive context; QR-contrast and load–extension measurements supported the comparison. Abrasion endurance was evaluated for each construction (n = 3), with failure defined as loss of QR decoding in darkness. Findings Across the exported image sequences, SLA-resin/FDM normalized camera-response integrals were 2.85 and 2.11 at 0.20 and 0.30 mm, respectively. Physical timing was unverified; these are not equal-time brightness ratios. Tape gave the largest recorded integral but lost QR readability after a mean of 260 abrasion cycles, compared with 1,100 for SLA-resin and 3,300 for FDM. These laboratory counts do not establish field service life. Originality/value The comparison supports selection according to optical response, wear exposure and geometry. SLA-resin provides higher recorded Mean G among the printed specimens and intermediate abrasion endurance across the three constructions. FDM offers greater tested wear resistance, while tape warrants evaluation in protected planar assemblies."
+    },
+    {
+      "category": "SLA",
+      "title": "Simulation in Congenital Cardiac Surgery: A Scoping Review of Modalities, Applications, and Educational Outcomes",
+      "url": "https://doi.org/10.83942/thj.2026.1",
+      "date": "2026-12-06",
+      "source": "OpenAlex",
+      "kind": "논문·연구자료",
+      "evidence": "Background: Congenital cardiac surgical training is constrained by low procedural volumes, anatomical heterogeneity, and limited opportunities for repeated practice. Simulation may supplement operative experience, but its applications and educational outcomes remain incompletely characterized. This scoping review mapped simulation modalities, training and clinical applications, assessment approaches, outcomes, and implementation requirements in congenital cardiac surgery. Methods: A scoping review was conducted according to Joanna Briggs Institute guidance and reported following PRISMA-ScR. PubMed/MEDLINE, Scopus, and Web of Science Core Collection were searched for English-language original studies published between 2010 and 2026. Data were charted across simulation technologies, procedures, learner groups, instructional design, assessment, educational outcomes, and implementation characteristics. Outcomes were classified using a modified Kirkpatrick framework and synthesized descriptively. Results: Of 3,553 records identified, 16 studies published between 2015 and 2024 met the inclusion criteria; 12 (75.0%) were published from 2020 onward. Studies were predominantly small and non-randomized, with no randomized controlled trials identified. Physical simulation predominated, particularly three-dimensional printed models, alongside silicone-molded, biological, and hybrid platforms. Applications included technical skills training, procedure-specific assessment, operative rehearsal, and patient-specific planning. Repeated practice was associated with improved simulator-based technical performance, while satisfaction and confidence were commonly reported. Retention was infrequently assessed and varied across procedures. Only one study systematically evaluated transfer to clinical practice, reporting improvements in operative performance and selected clinical-process outcomes. Resource requirements varied substantially, economic reporting was incomplete, and evidence remained concentrated in specialist centers. Conclusions: Simulation supports technical practice, assessment, and operative preparation in congenital cardiac surgery. Evidence is strongest for simulator-based skill acquisition, whereas sustained retention, clinical transfer, and patient benefit remain insufficiently established. Multicenter studies, validated proficiency standards, longitudinal assessment, and comprehensive economic evaluation are needed to guide curriculum integration and wider implementation."
     },
     {
       "category": "DED·WAAM",
