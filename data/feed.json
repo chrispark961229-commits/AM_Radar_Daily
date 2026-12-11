@@ -1,15 +1,33 @@
 {
-  "updated": "2026-12-09T23:59:48.662850+00:00",
+  "updated": "2026-12-11T00:07:29.718800+00:00",
   "errors": [],
   "items": [
     {
       "category": "DED·WAAM",
-      "title": "Agile Drone Production Combines Print Farms, Robotics, and Hybrid Tooling - Tech Briefs",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWEZmNE1DUmRxUjVnMFhTOXJKSjlBcjAwcTFrOEdndFczcE9XdXBkeFZZTEhqdzc0QWRmZGprVWJjdDVTRVRRb3psZTZzSnpaOU5DVTVEMVpaeVRSUmExR2Rra1BlS3VvMHpqMVdsbVdVRDJFRXNmbWw1c2RPRTc1eU51LS1QRExQUHhYTUh4YWxUUHVFSlhXckgyTkU0WF9JOFVkelFicXB6cGZQajRQWjluVWRiYkxIWnYwdFdaWHl6cDBTRnlYVzd3?oc=5",
-      "date": "Wed, 09 Dec 2026 12:03:50 GMT",
-      "source": "Tech Briefs",
+      "title": "BMW becomes 2nd customer for Brembo’s Euro 7-ready brake discs - Automotive News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3pNRTFkbDFIaDl5aE5oUkFEMTBlU0dKV1B0eW55M2ZlTnlVc1g5TGFuWmxRelZMcDBVX05DM3dOUVlHakszS3lYbUNkRFVaeHJlRE9LZnk1YlVkX01iS1M0dkJFV0NWM3hHWnRLc3Q5Y19uOXI3NEZZZXNtWVhyTWVCOENTLTJrUGtDSjlTUmI2ZngzOGthRHdtdktwLUU?oc=5",
+      "date": "Thu, 10 Dec 2026 14:45:00 GMT",
+      "source": "Automotive News",
       "kind": "뉴스·기관 발표",
-      "evidence": "Agile Drone Production Combines Print Farms, Robotics, and Hybrid Tooling    Tech Briefs"
+      "evidence": "BMW becomes 2nd customer for Brembo’s Euro 7-ready brake discs    Automotive News"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "World Titanium Conference 2027 opens call for abstracts - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0pmUFJjN2R4eTY3MmpQUTJpVE5qeFJNTFF1Z2NXTVRUNUhLZVoxRjF4T0VCVldBRWRPYV9ZenYyMkJINFgxMVdyallIcW9nODl6X3RPVFRCZzh3eWR2ZnpmSVc5bExscGRWWkEzdVE1YXBPUFo1UktwampLNDFpQ2RETzA2cGhz?oc=5",
+      "date": "Thu, 10 Dec 2026 15:18:23 GMT",
+      "source": "Metal Additive Manufacturing magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "World Titanium Conference 2027 opens call for abstracts    Metal Additive Manufacturing magazine"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Review maps seven additive routes toward industrial aluminum alloy adoption - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVENhZmZndVRZVjYwQXktRk9sTmhERXZiNFREaGRiYXV0Wm9IZVNmeVgyWVpsejhxcFZYa01PN0JxazU1NVlNdmpPMUJ4MGJ1emhGNjhJQmR2ck9lWE5SdWt6SU9MLVFkMkE3cTdiYlR3b1ZSX2JXUDBVVUk3bXZwRnhybXlmSXk2SXN5TkQ0bkFQbnQ3UlQzeUhkYVdtNkwwWnc?oc=5",
+      "date": "Thu, 10 Dec 2026 00:40:26 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Review maps seven additive routes toward industrial aluminum alloy adoption    Bioengineer.org"
     },
     {
       "category": "DED·WAAM",
@@ -22,6 +40,15 @@
     },
     {
       "category": "DED·WAAM",
+      "title": "Agile Drone Production Combines Print Farms, Robotics, and Hybrid Tooling - Tech Briefs",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWEZmNE1DUmRxUjVnMFhTOXJKSjlBcjAwcTFrOEdndFczcE9XdXBkeFZZTEhqdzc0QWRmZGprVWJjdDVTRVRRb3psZTZzSnpaOU5DVTVEMVpaeVRSUmExR2Rra1BlS3VvMHpqMVdsbVdVRDJFRXNmbWw1c2RPRTc1eU51LS1QRExQUHhYTUh4YWxUUHVFSlhXckgyTkU0WF9JOFVkelFicXB6cGZQajRQWjluVWRiYkxIWnYwdFdaWHl6cDBTRnlYVzd3?oc=5",
+      "date": "Wed, 09 Dec 2026 12:03:50 GMT",
+      "source": "Tech Briefs",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Agile Drone Production Combines Print Farms, Robotics, and Hybrid Tooling    Tech Briefs"
+    },
+    {
+      "category": "DED·WAAM",
       "title": "Metal 3D printing: Eurobearings reduces material consumption in plain bearing production - 3Druck.com",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWIxdHNLREpKYUQyWmQ4cmlyQm1pVVFFY1VHSUpZN05zUFEzVVNYbV9lM2hVVHJIeU5aakNXWGZaV3RkdDVtVGRreFFISGdKbWFDa3pFSWdQLVoySmVNRjN1TmZXY1B4V0dxVVNwTGNxel9VMVFtenVzR09SNkF6RHZBdkFXQWlieDR4dFNEZmh5WGxvU2VKZlVJNm12WWkwbWJsYW5vVHhOcm5sLTZseDlfdGN0QWd4N21jSnI2Sy0teE5FYXVSWi1R?oc=5",
       "date": "Wed, 09 Dec 2026 11:10:14 GMT",
@@ -31,12 +58,30 @@
     },
     {
       "category": "DED·WAAM",
-      "title": "Meltio expands its metal 3D printing to the African market - Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSV92eUtqMUNyUThkY19oRERtaEh3Z1hOWUFlWW44Yi1Tb1pKY0czZHJfWV9pZmp2WDVneE5EaUVTVUw2QnBudzFsMWVtalJHNE9pWGRLcklla0V1bnE4ZERyNE9YV01yeGtDNm4tM0JNNW5yXzF3TXpwcDN1U3VJOWoySGItcU1rNEw2dUFYSEt3VFU0U0RkSVFRSVlwMWx2LXc?oc=5",
-      "date": "Fri, 04 Dec 2026 14:28:42 GMT",
-      "source": "Foro3D",
+      "title": "RoboDK adds robotic 3D printing and cladding tools to CAM suite - machinetools.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUHVnOGV6YkQxVDBMdkZMeWVWQ3VqbUozNVMzdkZiY1NQMFM4QTY5ZDh3aGgwcUVPV0UxYWZvdE5HLXFuYzBxRTQ1TnRDa0RQbTQwdUtyY0IzUUhqQUhDSFM1LUtJcmVaY2w0ZDFxNnZweUdfakNFbVBvYmJ1Smw3bXBUVjZrQTNoNnJRU1RXWkh6Y2F3OTFjNW5YRU14X2IzYTdyQmFYMkw4MXlGdF9PbTBTOEhMOWZsdU03UXNFc2dvY3BGeGZuQVl2ZFpIZ0FaM0ZmdWhSU2k3QQ?oc=5",
+      "date": "Thu, 10 Dec 2026 07:55:18 GMT",
+      "source": "machinetools.economictimes.indiatimes.com",
       "kind": "뉴스·기관 발표",
-      "evidence": "Meltio expands its metal 3D printing to the African market    Foro3D"
+      "evidence": "RoboDK adds robotic 3D printing and cladding tools to CAM suite    machinetools.economictimes.indiatimes.com"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Metal 3D Printing: Australian Research Team Develops Alternatives to Tungsten Carbide Coatings - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWdTTWhDU3dqa08tc2ZnMEQwQ0h5eEx2NzZyRFBCa1ZNelpDQVRKNmZwc2V6dE5QUWxsaGxROUFZT3hIb2xGOURQQmlINWUxMHh6cWtTRkQ5OFpEWW1JT2p4SDBTaFlKc3FEZHFRZjRHLXAwSl9HRU1GTjdNUnptdEIxMElWSkxFZE5QVHM2RVBzODBEa0hwamdtc0hwUnFPV296Y2hPaW9vSWZ4b3dyRTZsUnIyZzlXNUZkcXpKelUxc3JBLVBpNFM1NU5rdjA?oc=5",
+      "date": "Wed, 09 Dec 2026 11:10:18 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal 3D Printing: Australian Research Team Develops Alternatives to Tungsten Carbide Coatings    3Druck.com"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "ABB Robotics and Meltio Enable Decentralized Spare Parts Production Using Metal 3D Printing - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmJheUgxdkRTQTlNWUN6cWZUMzNlR2p3TFNUeGdkaFZqUEpKODQtbXJuWmZ6OTBtNkRkNUQ3X0JwenhNX1luZ1o5aGFtcGZZNjJodTR2ZFl4dmlmSXp3YzdraDA1M2VQMGlFWjM1b0FWSzRKdkZCc0FuWk5ob0pxdzdLMnR0WmEyQk1yaFd6MHhUZ25mTEhibW1DUUVRX3RXMlZmbkdlVFVXaWxtTXpDWGxrSExmQ3RtbG1FMjFoTG9QS2NjcWNQRy1kRHpVcnc?oc=5",
+      "date": "Thu, 10 Dec 2026 19:54:58 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "ABB Robotics and Meltio Enable Decentralized Spare Parts Production Using Metal 3D Printing    3Druck.com"
     },
     {
       "category": "DED·WAAM",
@@ -103,6 +148,24 @@
     },
     {
       "category": "DED·WAAM",
+      "title": "Characterization of Tungsten Carbide and Bismuth Tungstate Nanostructured Composites for High-Energy Photon Attenuation",
+      "url": "https://doi.org/10.22075/ppam.2026.41152.1226",
+      "date": "2027-05-01",
+      "source": "Progress in Physics of Applied Materials",
+      "kind": "논문·연구자료",
+      "evidence": ""
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Experimental and Numerical Study on Friction Stir Back Extrusion of Recycled AA7020/Al₂O₃ Composite Rods",
+      "url": "https://doi.org/10.22034/mneng.2027.743838",
+      "date": "2027-04-01",
+      "source": "Mechanics in Nano-Engineering",
+      "kind": "논문·연구자료",
+      "evidence": ""
+    },
+    {
+      "category": "DED·WAAM",
       "title": "Distribution, Levels and Characteristics of Petrogenic Plastics Particles in the Sediments of River Ngadda",
       "url": "https://doi.org/10.52293/wes.1206.1104",
       "date": "2027-03-30",
@@ -111,22 +174,13 @@
       "evidence": "Plastics can fragment into micro and nano size particles by the action of environmental drivers in the ecosystem. The study was aimed at assessing the occurrence, composition, and environmental drivers of micro- and nanoplastics (MNPs) in the sediments of River Ngadda, Borno State, Nigeria. Sediment samples were collected across six stations during dry and wet seasons for 8 months and analyzed for the physicochemical parameters at the Public Health Engineering Laboratory, Abubakar Tafawa Balewa University, Bauchi. Microplastics were isolated through density separation and characterized using FTIR for polymer identification and GC–MS for NPs detection at the Chemistry Research Laboratory, Yobe State University. Canonical correlation analysis was employed to examine the relationships between physicochemical parameters (temperature, pH, nitrate, and sulphate) of the sediment and polymer distribution. The result indicates that MPs ranges from 235±2.6 – 390±4.3 pp/kg (in station D and F respectively) during the dry season and 95±3.4 – 180±2.7 pp/kg (in station D and C respectively) during the wet season. Polyethylene (PE) dominated the polymer profile, with appreciable levels of PET, PVC, and PA across stations. Fibres and fragments were the most common morphotypes, with blue and black particles suggesting sources from textiles, fishing gear, and packaging materials. CCA indicated strong linkages between sulphate, pH, and polymer types. The study further reveal that the sediment of River Ngadda is a major sinks for MPs/NPs, with ecological and food chain implications."
     },
     {
-      "category": "DED·WAAM",
-      "title": "Hormonal control of reproduction in birds",
-      "url": "https://doi.org/10.46419/cvj.58.1.1",
-      "date": "2027-01-15",
-      "source": "Croatian veterinary journal",
+      "category": "BAAM",
+      "title": "Inside the battery box: a cross-technology assessment of PFAS uses, functions, and substitution potential",
+      "url": "https://doi.org/10.1039/d6em00349d",
+      "date": "2027-01-01",
+      "source": "Environmental Science Processes & Impacts",
       "kind": "논문·연구자료",
-      "evidence": "The development and function of the reproductive system of birds is influenced by hormones. The reproductive cycle is controlled by the action of the hypothalamic-pituitary-gonadal axis, which regulates the ovulatory-oviposition cycle. This highly coordinated sequence of endocrine and physiological events consists of follicle recruitment and development, ovulation, egg production and oviposition. The hypothalamus secretes gonadotropin-releasing hormones, while the pituitary gonadotropins are luteinizing hormone (LH) and follicle-stimulating hormone (FSH). The key roles of LH are stimulation of progesterone synthesis and induction of ovulation. In males, LH stimulates Leydig cells to differentiate and subsequently produce testosterone. In females, FSH affects follicle growth and development of the dominant preovulatory follicle. In male birds, the main role of FSH is to stimulate spermatogenesis. Prolactin influences incubation and nesting behaviour, including building and marking of the nest, and the subsequent incubation of eggs. The main ovarian hormones are oestrogen and progesterone. Oestrogen, mostly produced in theca cells, are responsible for the development and maintenance of female genital organs and secondary sexual characteristics, and they stimulate lipid mobilisation for yolk synthesis and mobilisation of calcium for the eggshell. Progesterone, produced in the granulosa cells of larger follicles, stimulates the growth of the genital organs and gonadal function, preventing the development of additional preovulatory follicles. The most important androgenic hormone is testosterone, which stimulates sperm production, the development of male sexual characteristics, bone and muscle growth, and influences reproductive behaviour in male birds. Understanding the avian photoperiodic response and nutrient requirements plays an important role in optimising reproductive cycle and egg production in controlled poultry production systems."
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "Autonomic nervous system as a key modulator in stress-related inflammatory bowel disease: Mechanisms and therapeutic implications",
-      "url": "https://doi.org/10.3748/wjg.123982",
-      "date": "2027-01-14",
-      "source": "World Journal of Gastroenterology",
-      "kind": "논문·연구자료",
-      "evidence": "Inflammatory bowel disease (IBD) is a chronic inflammatory intestinal disorder affecting more than 7 million people worldwide, with a growing global burden. Psychological stress may aggravate intestinal inflammation by disrupting autonomic nervous system (ANS) balance. This review considers the contribution of the ANS to stress-related IBD. Sympathetic and vagal pathways can exert distinct effects on intestinal barrier integrity, immune responses, and inflammatory activity through neurotransmitters and neuroimmune signaling. We also explore ANS-targeted therapies, such as β-blockers and vagus nerve stimulation, as potential precision interventions for IBD."
+      "evidence": "Understanding where and why per- and polyfluoroalkyl substances (PFASs) are used in batteries is essential for evaluating their substitution potential, yet detailed information across battery technologies is scarce. We analyzed more than 5600 submissions to the Annex XV public consultation on the proposed universal PFAS restriction in the European Union and extracted information reporting use, associated substance(s), and stated function(s) of PFASs in batteries. 341 records were compiled into a database using our structured Battery Use & Function Framework that incorporates the Functional Substitution Framework. Among these records, 78 contained sufficient information to qualify as a potential PFAS use and were organized into 36 potential PFAS uses, accounting for overlaps. Each potential PFAS use was evaluated using supporting evidence from previous use-mapping studies, input from battery stakeholders, teardown-analysis studies, and other targeted academic literature. Across all lines of evidence, two PFAS uses in batteries were contradicted, indicating already large-scale availability of PFAS-free alternatives, while 16 PFAS uses were confirmed, primarily in cathode components across several battery technologies and chemistries. PFAS-free alternatives were identified for 13 PFAS uses across battery applications, with an additional five uses showing PFAS-free options for certain applications within the broader use category. The findings indicate that few technical barriers remain for substituting PFASs in most battery components. Our mapping provides a detailed foundation for future alternatives assessments, supports essential-use evaluations, and highlights opportunities and challenges relevant to monitoring and recycling."
     },
     {
       "category": "BAAM",
@@ -201,15 +255,6 @@
       "evidence": "One of the most common illnesses that seriously reduces cognitive abilities is dementia, which impairs brain function."
     },
     {
-      "category": "BAAM",
-      "title": "Development of sodium carboxylates as organic anode materials for sodium-ion batteries",
-      "url": "https://doi.org/10.1039/d6eb00121a",
-      "date": "2027-01-01",
-      "source": "EES batteries.",
-      "kind": "논문·연구자료",
-      "evidence": "Organic anode materials for sodium-ion batteries complement the sustainability ethos, and can be tuned structurally. This Perspective summarises the well-studied aspects as well as points out the directions for future research in this domain."
-    },
-    {
       "category": "PBF",
       "title": "Nikon SLM Solutions introduces MACHX metal laser powder bed fusion systems - Today's Medical Developments",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWldIOU9Mcl9BNzRDZHJvQmxFaGQ2RTFYQmRsV09VUUthQmxtWkZpVk5UYkkzQkJ0bWI3TnJ3TXNSR0cyemFoU0Y0VHV1SkZPTXRCc2dYVm5USTFMUzIzSW0zWFlKN2oxZUVMZldlSzkyNVJvcGRTUHdueHNpd1IwTDhQcF80aW5Vc2Y5R3NwR1hocDJsdFJfWUxnRXJZY0JmWlRHdUJCTHFyemc1VmhZNFNTSFB2eFlqeHFZM1RMeXJOelE?oc=5",
@@ -238,15 +283,6 @@
     },
     {
       "category": "PBF",
-      "title": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83% - Fidelity Investments",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGxnS2phLUdFYS1qakZaRFJjZ2lxSGVrZVk0b2t5TjBUdEJoMTZ3bWRidXA2WnlTS1pIQURsNkV0dElpWmtkNTBNU2JteExudFlLX1MwQ0FGM3Y1N2h6S1loY0lFX0gyZWxrY2lSTXNqMVVsRlpFc1VWZGp0YzJRWEZGUGZfZURpaVRkT1d3?oc=5",
-      "date": "Tue, 08 Dec 2026 16:15:01 GMT",
-      "source": "Fidelity Investments",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83%    Fidelity Investments"
-    },
-    {
-      "category": "PBF",
       "title": "Fives AddUp, Dyndrite partner for additive manufacturing software integration - Today's Medical Developments",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjVGN3pSUlJrZjBKQ3FKanYwdlJnU25mQ0tSbTZKYms5bHNBT0JSTEFVXy0wbXF2Slc0aW9zeENWMnRCWFVwTUVrSnVfVFI2ODc0WExUMnZqaVR0cU9jaTRfQWZkazgwcHdDQkROQWFhMjFZbl94eG1BdDJfejZTRXdrLWF4Z0RDOXNxbTQxNzdpY0kyX3B1akJyS0V1eVBtRDlfNW5vc0RJTXdwQ1d6dWREazNYXzVRNTFGQw?oc=5",
       "date": "Fri, 04 Dec 2026 06:00:00 GMT",
@@ -256,12 +292,12 @@
     },
     {
       "category": "PBF",
-      "title": "2 DN Solutions engineers receive government awards for manufacturing innovation - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVV9UMTlyVWlxM1JDd0hzUjZ4Z0NpVktsX1BOVm1iSDdWdWNSU3IyUlFFMUFrRFdfVm5TVGloQW5KcFRYa3ZTa2NxQ3ZnTTd4LWtUanl2UWVUdk9nc01aY21KMjk3MzVqS2tyQVBROVlUXzl5U19hNlBOcDRvUk1IUmhn0gGWAUFVX3lxTE1aQS1BellQODVDblBRQkQxaDNsbjkta3otYXJRcW9ZZ3ZGWkF1T2w2MU5LOS1RLUYxTVFyazA2VS1icG15Vjh2UTBwd2RGQXQ0ZDN3ckE1aFNZZ0lFR3BzSHp3TDU2XzNFYXBNWEdzREFLM01rNEI4cnFQeHlxVGMyeS05WmJZcTVYUmpDQjBpMzB3Y0kwdw?oc=5",
-      "date": "Thu, 03 Dec 2026 04:34:00 GMT",
-      "source": "Chosunbiz",
+      "title": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUZjLTNyamhvTk44MGppQ19aUFpCUWN6amw4cVVidTVDVmlKUHNNc0RFUmR2ZDVXUEM3QzRfSzRTQjVSOEpYd1c3TGE4QnRhVThmMzJ6Z3FzRnNCWnhTWm5Cbk1JaVdqT1BDUW1JYkRJa2plazhHRGh6SVZPRklBN0pvQ3RjcGdWU2hLWkxuaUdBNEk2WlZfcEZ2S3Myd0czZGdCTVo1ekExRWx5NzN4TUNxRm5VeGdSVUZGME9VMVM0S2tXM3VvSA?oc=5",
+      "date": "Wed, 09 Dec 2026 23:06:42 GMT",
+      "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
-      "evidence": "2 DN Solutions engineers receive government awards for manufacturing innovation    Chosunbiz"
+      "evidence": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles    Bioengineer.org"
     },
     {
       "category": "PBF",
@@ -280,6 +316,15 @@
       "source": "PCQuest",
       "kind": "뉴스·기관 발표",
       "evidence": "iPhone 20 Pro may get 30% more rigidity with 3D-printed titanium    PCQuest"
+    },
+    {
+      "category": "PBF",
+      "title": "Apple’s iPhone 20 Pro Rumored to Gain a More Rigid Titanium Frame for Better Durability - Geeky Gadgets",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vX0gyYkRCYlYxWVNwQVJjbmRwTXFCRUd6YTU5X2hhQ2RtX0trSHBzelVMRzVvcFZxMGRwNmQxM3Zhb09XaUxNMXZDQnhydHRMZDVYYTBPT0RreDVjZ1VDYjRmVVppTXVDQTVIaFdn?oc=5",
+      "date": "Thu, 10 Dec 2026 14:14:12 GMT",
+      "source": "Geeky Gadgets",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Apple’s iPhone 20 Pro Rumored to Gain a More Rigid Titanium Frame for Better Durability    Geeky Gadgets"
     },
     {
       "category": "PBF",
@@ -337,6 +382,15 @@
     },
     {
       "category": "PBF",
+      "title": "MXene-based composites: synthesis strategies, structure–properties relationship and emerging applications",
+      "url": "https://doi.org/10.1039/d6ra08782e",
+      "date": "2027-01-01",
+      "source": "RSC Advances",
+      "kind": "논문·연구자료",
+      "evidence": "MXenes have been developed as a versatile family of 2D transition metal carbides and nitrides, since their discovery in 2011, that possess metallic conductivity, a large specific surface area, tunable surface terminations, and strong M-C/M-N bonding. However, the utilization of them in the pristine state is limited due to restacking, poor flexibility and oxidative deterioration. The combination of MXenes with a second phase overcomes these constraints and leads to composites with significantly superior characteristics. This review explores the synthesis of MXenes, and fabrication, characteristics and applications of MXene/polymer, MXene/carbon and MXene/metal composites. First, the top-down etching approaches used to synthesize MXenes from MAX phases have been studied in terms of their merits and limitations. Then the principal fabrication techniques for each composite family have been covered and the resulting mechanical, thermal, electrical, and electrochemical properties of the fabricated composites. Additionally, the article emphasizes the performance of composites in energy storage, sensing, EMI shielding, water purification, and catalysis applications. Challenges specific to each composite family are discussed, followed by future directions covering the compositional space beyond Ti3C2T x , green and scalable synthesis, intrinsic oxidation resistance, and safety, end-of-life, and techno-economic assessment. With ongoing advancement, MXene composites possess considerable promise for transition from experimental research to real-world implementation."
+    },
+    {
+      "category": "PBF",
       "title": "Integrated Centrifugal Pump Design Using 3D Modelling, Digital Twins, and Additive Prototyping",
       "url": "https://doi.org/10.22266/ijies2026.1231.51",
       "date": "2026-12-31",
@@ -346,21 +400,12 @@
     },
     {
       "category": "PBF",
-      "title": "Potential of Double-Gyroid-TPnS structures for SMART reactor applications",
-      "url": "https://doi.org/10.1007/s40964-026-02110-y",
-      "date": "2026-12-08",
-      "source": "Progress in Additive Manufacturing",
+      "title": "Laser sintering behaviour and processing window of Bi₂Mo₂O₉ ceramics fabricated by a hybrid direct ink writing–laser process",
+      "url": "https://doi.org/10.1016/j.mtcomm.2026.116876",
+      "date": "2026-12-09",
+      "source": "Materials Today Communications",
       "kind": "논문·연구자료",
-      "evidence": "SMART reactors aim to control flow conditions through their internal geometry rather than through external actuation. Double-Gyroid-TPnS structures consist of two interpenetrating but non-contacting Gyroid networks, one of which is fixed while the other remains movable after manufacturing. Changing the relative position of the two networks alters the internal flow paths and therefore offers a route towards in-operando manipulation of flow conditions. Realizing such nested architectures by Laser Powder Bed Fusion (PBF-LB/M) is demanding, because narrow internal gaps, curved and partially unsupported regions and the local connectivity of the protruding features limit what can be manufactured as designed. In this study, Double-Gyroid-TPnS structures made of 316​L stainless steel are systematically investigated with respect to their design limits. Structures with unit cell sizes between 5 and 20 mm and target porosities between 70 and 90% are manufactured and assessed using a dual-criterion approach based on the axial displacement of the loose structure and the structural integrity of the protruding geometry. Structures with a unit cell size of 20 mm are manufactured as designed at all investigated porosities, whereas structures with a unit cell of 15 mm remain movable but exhibit fracture-related defects, and small unit cell sizes at low porosities result in blocked or fused structures. Mobility alone is therefore shown not to be a sufficient printability criterion. The defects are traced to the minimum thickness of the loose network at the cylindrical boundary, which falls below 0.5 mm for all unit cell sizes except 20 mm and leads to features that rise out of the powder bed during manufacturing. CFD simulations of the manufacturable configurations show that the relative displacement of the two networks reduces the permeability by up to 10.86% and measurably alters pressure drop and tortuosity. Geometry-based flow control is thereby demonstrated at the level of individual structures. The study establishes a design-limit map for additively manufactured Double-Gyroid-TPnS structures and provides a basis for their future use as configurable internals."
-    },
-    {
-      "category": "PBF",
-      "title": "Fatigue Strength Estimation of PBF-LB/M AlSi10Mg Combining Confocal Measurements of As-Built Surface Defects with a area-Based Approach",
-      "url": "https://doi.org/10.3390/met16121360",
-      "date": "2026-12-08",
-      "source": "Metals",
-      "kind": "논문·연구자료",
-      "evidence": "Surface defects strongly influence the fatigue strength of AlSi10Mg produced by laser powder bed fusion of metals (PBF-LB/M). This study evaluates a nondestructive procedure for obtaining fatigue-relevant defect-size parameters from confocal measurements of as-built surfaces before fatigue testing. Surface valleys were identified from three-dimensional topographies and projected onto the plane perpendicular to the loading direction to determine A⊥, a parameter compatible with the area approach. Specimens representing six combinations of process conditions, build orientation, and heat treatment, including T6-treated and non-heat-treated conditions, were investigated. The maximum defect-size parameters from the inspected regions were compared with those obtained from crack-initiating defects identified by fractography after fully reversed axial fatigue testing. The two methods yielded defect-size parameters of comparable magnitude and similar fatigue-strength estimates when used with the same modified Murakami formulation and material parameters. This comparison evaluates defect-size determination and does not independently validate the fatigue-strength model. The procedure translates accessible surface topography into a fatigue-relevant model input while preserving the component for subsequent use or investigation. Potential applications include automated surface-defect characterization, fatigue-oriented quality assessment, and identification of critical surface regions. Industrial application requires further validation of measurement accessibility, inspected surface coverage, and reliable detection of the governing surface defects."
+      "evidence": "Achieving through-thickness consolidation of ceramic layers by localised laser processing remains a major challenge. This study investigates the laser-sintering behaviour of single direct ink writing (DIW)-deposited Bi₂Mo₂O₉ (BMO) layers under different laser processing conditions. Microstructural evolution, consolidation behaviour, phase composition and penetration depth were evaluated using scanning electron microscopy and X-ray diffraction. Four processing regimes were identified from the observed microstructures: insufficient sintering, solid-state sintering, liquid-phase sintering and full melting. Within the investigated parameter range, energy densities of 0.5–0.66 J/mm² produced the most continuous and relatively homogeneous surface consolidation, with comparatively limited surface damage and BMO remaining the dominant crystalline phase. The maximum observed consolidation depth increased to approximately 42 μm through a laser preheating strategy. However, this depth remained below the nominal deposited-layer thickness of 50 μm. These findings establish a processing window for improving surface consolidation of individual BMO layers and identify obstacles to future multilayer processing."
     },
     {
       "category": "FDM",
@@ -453,6 +498,33 @@
       "evidence": "Early and accurate diagnosis of Alzheimer’s disease (AD) is crucial for timely clinical intervention and treatment planning. Recent advances in deep learning have facilitated the automatic extraction of informative biomarkers from neuroimaging data. In this study, we proposed a multimodal framework that integrates structural magnetic resonance imaging (MRI) and functional positron emission tomography (PET) using three-dimensional convolutional neural networks (3D-CNNs) with wavelet-domain feature extraction (CO.2). First, MRI and PET volumes are decomposed into multiple sub-bands via discrete wavelet transform (DWT) to capture complementary frequency-domain patterns. Next, a custom 3D-CNN extracts multi-scale hierarchical features from each modality (CO.3,4). The resulting modality-specific embeddings are fused at the decision level through a stacked one-dimensional CNN (1D-CNN) ensemble to classify subjects into AD, mild cognitive impairment (MCI), and normal control (NC) groups. Experiments on the ADNI dataset show strong performance across three binary tasks, achieving 97.9% (AD vs. NC), 97.5% (MCI vs. NC), and 99.6% (AD vs. MCI, AUC ≈ 0.997). These results demonstrate that the proposed wavelet-enhanced stacked multimodal model provides a robust and generalizable tool for early-stage AD detection, particularly in distinguishing subtle transitions between MCI and AD (CO.2)."
     },
     {
+      "category": "FDM",
+      "title": "Molecular substitution controls film connectivity and charge transport in pyrene-based organic field-effect transistors",
+      "url": "https://doi.org/10.1039/d6cp04381j",
+      "date": "2027-01-01",
+      "source": "Physical Chemistry Chemical Physics",
+      "kind": "논문·연구자료",
+      "evidence": "Molecular substitution changes both the intrinsic energetics and solid-state organization of organic semiconductors, although these effects do not necessarily lead to the same transistor-performance trends. Here, four pyrene derivatives (Py-1-Py-4) are compared in a common top-gate/bottom-contact organic field-effect transistor architecture to identify how molecular energetics, film connectivity, and device resistance jointly influence hole transport. Density functional theory reveals that Py-3 has the lowest adiabatic ionization potential (6.447 eV), whereas Py-2 has the lowest internal hole reorganization energy (0.178 eV), demonstrating that the molecular relaxation-energy ranking does not predict the mobility ranking. X-ray diffraction and electron/atomic-force microscopy show substituent-dependent structural organization, including interconnected fibrillar domains in Py-3 and heterogeneous aggregation in Py-4. Py-3 exhibits the highest mean field-effect mobility of (7.84 ± 0.48) × 10-1 cm2 V-1 s-1, an on/off ratio of (8.00 ± 0.65) × 104, a subthreshold swing of 1.7 ± 0.1 V dec-1, and a threshold-voltage hysteresis of 1.2 ± 0.1 V (n = 3). Channel-length-dependent analysis further identifies the lowest contact and sheet resistances for Py-3, while measurements of three devices per derivative support the reproducibility of the performance hierarchy. The results indicate that effective long-range transport depends on the connected film morphology, device interfaces, and favorable molecular energetics."
+    },
+    {
+      "category": "SLA",
+      "title": "When additive manufacturing focuses on the tool, and not the finished part - Design World",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVUNGX05fa0xMcW1GZlRxejBidmtaOFQ3eTNoeTZwV2RwQnR6RmZsaTVlR2Ixb1hTaU15RDBHWUFLM2x5a2dvLXd2YUw3SnVaQ3RKTGVxbURTbmFVSzZ6WGJFU1J0RTZxeVFMU2l2bEl4bnFxNmN3UjY5dVEtbjJDcm5vc0R0LWVFWDJnMWJ6WC1hNHFTRm5RLVNPUWU0SjVLQWRxa3ZkUno1OEFB?oc=5",
+      "date": "Thu, 10 Dec 2026 20:14:58 GMT",
+      "source": "Design World",
+      "kind": "뉴스·기관 발표",
+      "evidence": "When additive manufacturing focuses on the tool, and not the finished part    Design World"
+    },
+    {
+      "category": "SLA",
+      "title": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWZXVERzRDhTdHBEaWhFMGlvTXJyV1gxSW1EVG9xXzhRSU5RUFM4WTl5eEdOeTNmSlgwd3dtaE5BWkxzZms3WHgwck9xcjJrV2JiU3FXaHZXSG9lZ0N0RUdKVTBKNHF3N2ZhZHhORi04UHFucTVlNmx1MnVlTWM2N1JvemVyRE1mQUZodDAxeTlYcks3VEh1d3YwTGo4QjRuWmlOYnZQcWw1Zw?oc=5",
+      "date": "Mon, 07 Dec 2026 13:32:34 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants    Bioengineer.org"
+    },
+    {
       "category": "SLA",
       "title": "Optimization of Process Parameters in a Newly Developed UV-Curing 3D Printing System for Printed (UV Resin/HA Particle) Composites",
       "url": "https://doi.org/10.5829/ije.2027.40.01a.16",
@@ -535,12 +607,12 @@
     },
     {
       "category": "SLA",
-      "title": "Stress distribution in monoblock and conventional tilted implants: A comparative three-dimensional finite element analysis",
-      "url": "https://doi.org/10.6026/973206300229103",
-      "date": "2026-12-30",
-      "source": "Bioinformation",
+      "title": "VERIFICATION OF THE ROLE OF IMPLANT MACRO-MORPHOLOGY ON \"FREE-HAND\" INSERTION FOLLOWING SURGICAL GUIDE PREPARATION OF THE RECIPIENT SITE",
+      "url": "https://doi.org/10.69129/stomatol/2026v6iss3_8",
+      "date": "2026-12-31",
+      "source": "OpenAlex",
       "kind": "논문·연구자료",
-      "evidence": "The implant-abutment connection influences stress distribution in All-on-six implant-supported rehabilitation. Two three-dimensional finite element models compared monoblock single-piece implants (M1) and two-piece implants with multiunit abutments (M2) under axial and 30° oblique loading. Both models showed comparable global deformation and von Mises stress. Under oblique loading, M2 exhibited lower cortical bone, cancellous bone and anterior implant stress. Thus, multiunit abutment connections showed more favourable biomechanical stress distribution, particularly under oblique loading."
+      "evidence": "Computer-assisted implant surgery is rooted in the need for an accurate transfer of the virtual three-dimensional plan to the actual surgical site, which is a fundamental prerequisite for prosthetically guided success. In partially guided surgery protocols, the surgical guide is employed exclusively for the initial osteotomy, leaving the final stage of fixture insertion to be completed freehand. This in vitro experimental study evaluates and compares the influence of three different implant macro-morphologies on the accuracy of the final spatial positioning. The intent of the research is to investigate whether fixture geometric variables can act as an active determinant that conditions the planned trajectory, thereby isolating the design from intraoral clinical and biological confounding factors. The experimentation was conducted on a 3D-printed mandibular resin model utilizing stereolithography (SLA) technology. At the edentulous site of element 3.6, a geometric slot was designed to accommodate 30 interchangeable polystyrene blocks, a substrate biomechanically comparable to poorly mineralized D4 bone (Misch classification). Following virtual planning and manufacturing of a surgical guide using Blue Sky Plan software (Blue Sky Bio, LLC), 30 implants (FMD, diameter 3.8 mm, length 10.0 mm) were inserted and divided into three homogenous groups (N=10): Group 1 (UNIQ Pro-Cylindrical, parallel cylindrical with a cervical microthread), Group 2 (UNIQ Kreo TI, tapered root-form with a smooth convergent collar), and Group 3 (UNIQ AdaptA, tapered root-form with high-efficiency cutting threads). The protocol involved guide-mediated site preparation using three drills of increasing diameter, followed by the removal of the surgical guide and manual insertion completed with a torque wrench. The final position of each implant was recorded using a Carestream CS 3600 intraoral scanner, and the STL files were exported into Ceramill 3D View software (Amann Girrbach, Koblach, Austria) to quantify mesio-distal discrepancies relative to the fixed reference points of the slot. Finally, the data were subjected to statistical analysis. Descriptive analysis revealed that Group 1 (PRO-Cylindrical) achieved the highest precision and repeatability, displaying the lowest standard deviation (SD) indices (0.2508 mm at the mesial site). Direct inferential comparison between the cylindrical design (Group 1) and the standard tapered design (Group 2) revealed statistically significant systematic discrepancies, with values of P=0.047 on the mesial aspect and P=0.031 on the distal aspect. This divergence was confirmed by a large effect size in the distal sector (Cohen's d = 0.806; Hedges' g correction = 0.737), proving that the alteration in morphology generates a constant positional shift. Conversely, comparisons involving Group 3 (AdaptA) did not reach statistical significance (P > 0.05), showing an effect size close to zero due to extremely high standard deviation indices (SD up to 0.5641 mm). This high dispersion resulted in statistical masking, reflecting a highly erratic dynamic behavior of the device. Implant macro-morphology plays a critical role in conditioning the accuracy of three-dimensional implant positioning. The parallel-walled cylindrical design offers superior directional stability within the osteotomy tunnel. Conversely, tapered profiles introduce a marked instability during manual seating."
     },
     {
       "category": "기타 소식",
@@ -589,12 +661,111 @@
     },
     {
       "category": "기타 소식",
+      "title": "Critical factors influencing the photodegradation of polyethylene: a comprehensive review",
+      "url": "https://doi.org/10.1039/d6em00343e",
+      "date": "2027-01-01",
+      "source": "Environmental Science Processes & Impacts",
+      "kind": "논문·연구자료",
+      "evidence": "Photodegradation plays a critical role in the environmental breakdown of polyethylene (PE), which is a plastic known for its large-scale production and long-lasting nature. This review provides a comprehensive overview of the mechanisms and key factors influencing the photodegradation of PE, including polymer structure, the presence of additives, temperature, and environmental factors such as humidity. Photodegradation of PE is primarily driven by photooxidation; hence, oxygen availability and proper photon energy can enhance the degradation rate. PE with more amorphous regions and lower molecular weight is more prone to chain scission, accelerating degradation. The interaction among these variables shapes the degradation behavior, mechanism, and the formation of oxidation products. This review highlights the role of additives, particularly photocatalysts, in modulating PE's susceptibility to UV-induced degradation. Analytical techniques such as Fourier-transform infrared spectroscopy, scanning electron microscopy, thermal, and mechanical analysis are discussed as key analytical tools for assessing polymer changes in PE during photodegradation. Despite numerous publications, many details remain poorly understood regarding the controlling factors and mechanisms of PE photodegradation under environmental conditions."
+    },
+    {
+      "category": "기타 소식",
       "title": "Safe and Sustainable by Design (SSbD): a literature landscape and descriptive mapping",
       "url": "https://doi.org/10.1039/d6su00520a",
       "date": "2027-01-01",
       "source": "RSC Sustainability",
       "kind": "논문·연구자료",
       "evidence": "SSbD literature shows uneven coverage across safety, environmental and socio-economic dimensions, with evidence concentrated in advanced material contexts."
+    },
+    {
+      "category": "기타 소식",
+      "title": "Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards",
+      "url": "https://doi.org/10.1039/d6ee05975a",
+      "date": "2027-01-01",
+      "source": "Energy & Environmental Science",
+      "kind": "논문·연구자료",
+      "evidence": "Sodium-inventory accounting links electrolyte chemistry, electrode design and cycling protocols, establishing consistent benchmarks and minimum reporting standards for anode-free sodium metal batteries."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Meltio expands its metal 3D printing to the African market - Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSV92eUtqMUNyUThkY19oRERtaEh3Z1hOWUFlWW44Yi1Tb1pKY0czZHJfWV9pZmp2WDVneE5EaUVTVUw2QnBudzFsMWVtalJHNE9pWGRLcklla0V1bnE4ZERyNE9YV01yeGtDNm4tM0JNNW5yXzF3TXpwcDN1U3VJOWoySGItcU1rNEw2dUFYSEt3VFU0U0RkSVFRSVlwMWx2LXc?oc=5",
+      "date": "Fri, 04 Dec 2026 14:28:42 GMT",
+      "source": "Foro3D",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Meltio expands its metal 3D printing to the African market    Foro3D"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Hormonal control of reproduction in birds",
+      "url": "https://doi.org/10.46419/cvj.58.1.1",
+      "date": "2027-01-15",
+      "source": "Croatian veterinary journal",
+      "kind": "논문·연구자료",
+      "evidence": "The development and function of the reproductive system of birds is influenced by hormones. The reproductive cycle is controlled by the action of the hypothalamic-pituitary-gonadal axis, which regulates the ovulatory-oviposition cycle. This highly coordinated sequence of endocrine and physiological events consists of follicle recruitment and development, ovulation, egg production and oviposition. The hypothalamus secretes gonadotropin-releasing hormones, while the pituitary gonadotropins are luteinizing hormone (LH) and follicle-stimulating hormone (FSH). The key roles of LH are stimulation of progesterone synthesis and induction of ovulation. In males, LH stimulates Leydig cells to differentiate and subsequently produce testosterone. In females, FSH affects follicle growth and development of the dominant preovulatory follicle. In male birds, the main role of FSH is to stimulate spermatogenesis. Prolactin influences incubation and nesting behaviour, including building and marking of the nest, and the subsequent incubation of eggs. The main ovarian hormones are oestrogen and progesterone. Oestrogen, mostly produced in theca cells, are responsible for the development and maintenance of female genital organs and secondary sexual characteristics, and they stimulate lipid mobilisation for yolk synthesis and mobilisation of calcium for the eggshell. Progesterone, produced in the granulosa cells of larger follicles, stimulates the growth of the genital organs and gonadal function, preventing the development of additional preovulatory follicles. The most important androgenic hormone is testosterone, which stimulates sperm production, the development of male sexual characteristics, bone and muscle growth, and influences reproductive behaviour in male birds. Understanding the avian photoperiodic response and nutrient requirements plays an important role in optimising reproductive cycle and egg production in controlled poultry production systems."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Autonomic nervous system as a key modulator in stress-related inflammatory bowel disease: Mechanisms and therapeutic implications",
+      "url": "https://doi.org/10.3748/wjg.123982",
+      "date": "2027-01-14",
+      "source": "World Journal of Gastroenterology",
+      "kind": "논문·연구자료",
+      "evidence": "Inflammatory bowel disease (IBD) is a chronic inflammatory intestinal disorder affecting more than 7 million people worldwide, with a growing global burden. Psychological stress may aggravate intestinal inflammation by disrupting autonomic nervous system (ANS) balance. This review considers the contribution of the ANS to stress-related IBD. Sympathetic and vagal pathways can exert distinct effects on intestinal barrier integrity, immune responses, and inflammatory activity through neurotransmitters and neuroimmune signaling. We also explore ANS-targeted therapies, such as β-blockers and vagus nerve stimulation, as potential precision interventions for IBD."
+    },
+    {
+      "category": "BAAM",
+      "title": "Development of sodium carboxylates as organic anode materials for sodium-ion batteries",
+      "url": "https://doi.org/10.1039/d6eb00121a",
+      "date": "2027-01-01",
+      "source": "EES batteries.",
+      "kind": "논문·연구자료",
+      "evidence": "Organic anode materials for sodium-ion batteries complement the sustainability ethos, and can be tuned structurally. This Perspective summarises the well-studied aspects as well as points out the directions for future research in this domain."
+    },
+    {
+      "category": "PBF",
+      "title": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83% - Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGxnS2phLUdFYS1qakZaRFJjZ2lxSGVrZVk0b2t5TjBUdEJoMTZ3bWRidXA2WnlTS1pIQURsNkV0dElpWmtkNTBNU2JteExudFlLX1MwQ0FGM3Y1N2h6S1loY0lFX0gyZWxrY2lSTXNqMVVsRlpFc1VWZGp0YzJRWEZGUGZfZURpaVRkT1d3?oc=5",
+      "date": "Tue, 08 Dec 2026 16:15:01 GMT",
+      "source": "Fidelity Investments",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83%    Fidelity Investments"
+    },
+    {
+      "category": "PBF",
+      "title": "2 DN Solutions engineers receive government awards for manufacturing innovation - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVV9UMTlyVWlxM1JDd0hzUjZ4Z0NpVktsX1BOVm1iSDdWdWNSU3IyUlFFMUFrRFdfVm5TVGloQW5KcFRYa3ZTa2NxQ3ZnTTd4LWtUanl2UWVUdk9nc01aY21KMjk3MzVqS2tyQVBROVlUXzl5U19hNlBOcDRvUk1IUmhn0gGWAUFVX3lxTE1aQS1BellQODVDblBRQkQxaDNsbjkta3otYXJRcW9ZZ3ZGWkF1T2w2MU5LOS1RLUYxTVFyazA2VS1icG15Vjh2UTBwd2RGQXQ0ZDN3ckE1aFNZZ0lFR3BzSHp3TDU2XzNFYXBNWEdzREFLM01rNEI4cnFQeHlxVGMyeS05WmJZcTVYUmpDQjBpMzB3Y0kwdw?oc=5",
+      "date": "Thu, 03 Dec 2026 04:34:00 GMT",
+      "source": "Chosunbiz",
+      "kind": "뉴스·기관 발표",
+      "evidence": "2 DN Solutions engineers receive government awards for manufacturing innovation    Chosunbiz"
+    },
+    {
+      "category": "PBF",
+      "title": "Potential of Double-Gyroid-TPnS structures for SMART reactor applications",
+      "url": "https://doi.org/10.1007/s40964-026-02110-y",
+      "date": "2026-12-08",
+      "source": "Progress in Additive Manufacturing",
+      "kind": "논문·연구자료",
+      "evidence": "SMART reactors aim to control flow conditions through their internal geometry rather than through external actuation. Double-Gyroid-TPnS structures consist of two interpenetrating but non-contacting Gyroid networks, one of which is fixed while the other remains movable after manufacturing. Changing the relative position of the two networks alters the internal flow paths and therefore offers a route towards in-operando manipulation of flow conditions. Realizing such nested architectures by Laser Powder Bed Fusion (PBF-LB/M) is demanding, because narrow internal gaps, curved and partially unsupported regions and the local connectivity of the protruding features limit what can be manufactured as designed. In this study, Double-Gyroid-TPnS structures made of 316​L stainless steel are systematically investigated with respect to their design limits. Structures with unit cell sizes between 5 and 20 mm and target porosities between 70 and 90% are manufactured and assessed using a dual-criterion approach based on the axial displacement of the loose structure and the structural integrity of the protruding geometry. Structures with a unit cell size of 20 mm are manufactured as designed at all investigated porosities, whereas structures with a unit cell of 15 mm remain movable but exhibit fracture-related defects, and small unit cell sizes at low porosities result in blocked or fused structures. Mobility alone is therefore shown not to be a sufficient printability criterion. The defects are traced to the minimum thickness of the loose network at the cylindrical boundary, which falls below 0.5 mm for all unit cell sizes except 20 mm and leads to features that rise out of the powder bed during manufacturing. CFD simulations of the manufacturable configurations show that the relative displacement of the two networks reduces the permeability by up to 10.86% and measurably alters pressure drop and tortuosity. Geometry-based flow control is thereby demonstrated at the level of individual structures. The study establishes a design-limit map for additively manufactured Double-Gyroid-TPnS structures and provides a basis for their future use as configurable internals."
+    },
+    {
+      "category": "PBF",
+      "title": "Fatigue Strength Estimation of PBF-LB/M AlSi10Mg Combining Confocal Measurements of As-Built Surface Defects with a area-Based Approach",
+      "url": "https://doi.org/10.3390/met16121360",
+      "date": "2026-12-08",
+      "source": "Metals",
+      "kind": "논문·연구자료",
+      "evidence": "Surface defects strongly influence the fatigue strength of AlSi10Mg produced by laser powder bed fusion of metals (PBF-LB/M). This study evaluates a nondestructive procedure for obtaining fatigue-relevant defect-size parameters from confocal measurements of as-built surfaces before fatigue testing. Surface valleys were identified from three-dimensional topographies and projected onto the plane perpendicular to the loading direction to determine A⊥, a parameter compatible with the area approach. Specimens representing six combinations of process conditions, build orientation, and heat treatment, including T6-treated and non-heat-treated conditions, were investigated. The maximum defect-size parameters from the inspected regions were compared with those obtained from crack-initiating defects identified by fractography after fully reversed axial fatigue testing. The two methods yielded defect-size parameters of comparable magnitude and similar fatigue-strength estimates when used with the same modified Murakami formulation and material parameters. This comparison evaluates defect-size determination and does not independently validate the fatigue-strength model. The procedure translates accessible surface topography into a fatigue-relevant model input while preserving the component for subsequent use or investigation. Potential applications include automated surface-defect characterization, fatigue-oriented quality assessment, and identification of critical surface regions. Industrial application requires further validation of measurement accessibility, inspected surface coverage, and reliable detection of the governing surface defects."
+    },
+    {
+      "category": "SLA",
+      "title": "Stress distribution in monoblock and conventional tilted implants: A comparative three-dimensional finite element analysis",
+      "url": "https://doi.org/10.6026/973206300229103",
+      "date": "2026-12-30",
+      "source": "Bioinformation",
+      "kind": "논문·연구자료",
+      "evidence": "The implant-abutment connection influences stress distribution in All-on-six implant-supported rehabilitation. Two three-dimensional finite element models compared monoblock single-piece implants (M1) and two-piece implants with multiunit abutments (M2) under axial and 30° oblique loading. Both models showed comparable global deformation and von Mises stress. Under oblique loading, M2 exhibited lower cortical bone, cancellous bone and anterior implant stress. Thus, multiunit abutment connections showed more favourable biomechanical stress distribution, particularly under oblique loading."
     },
     {
       "category": "기타 소식",
@@ -685,15 +856,6 @@
       "source": "VoxelMatters",
       "kind": "뉴스·기관 발표",
       "evidence": "Orange Maker now licensing rotational SLA 3D printing    VoxelMatters"
-    },
-    {
-      "category": "SLA",
-      "title": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWZXVERzRDhTdHBEaWhFMGlvTXJyV1gxSW1EVG9xXzhRSU5RUFM4WTl5eEdOeTNmSlgwd3dtaE5BWkxzZms3WHgwck9xcjJrV2JiU3FXaHZXSG9lZ0N0RUdKVTBKNHF3N2ZhZHhORi04UHFucTVlNmx1MnVlTWM2N1JvemVyRE1mQUZodDAxeTlYcks3VEh1d3YwTGo4QjRuWmlOYnZQcWw1Zw?oc=5",
-      "date": "Mon, 07 Dec 2026 13:32:34 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants    Bioengineer.org"
     },
     {
       "category": "DED·WAAM",
