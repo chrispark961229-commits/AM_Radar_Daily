@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-11T00:07:29.718800+00:00",
+  "updated": "2026-12-12T00:00:21.923843+00:00",
   "errors": [],
   "items": [
+    {
+      "category": "DED·WAAM",
+      "title": "WAAM3D installs MiniWAAM metal AM machine at Malaysian university - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZlVfTjV3djEyMVhxYlAtWnEtSTc4SjNiamUxbHNKT3N3LWFKQ2plbzY3bzluMnNyRDk4cE82WXFqZUt6R3M3U21EQmFJQjJqOGNFejg4WVkzSWhaSXpoRTVmcHJiNVhGTmpENnlYbW9HMmxSTHpBeDdHZHpNWG1Vd1Y3dmJKYjZWczNrWHlGVTRKWnh0S3c?oc=5",
+      "date": "Thu, 10 Dec 2026 14:28:20 GMT",
+      "source": "Metal Additive Manufacturing magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "WAAM3D installs MiniWAAM metal AM machine at Malaysian university    Metal Additive Manufacturing magazine"
+    },
     {
       "category": "DED·WAAM",
       "title": "BMW becomes 2nd customer for Brembo’s Euro 7-ready brake discs - Automotive News",
@@ -10,15 +19,6 @@
       "source": "Automotive News",
       "kind": "뉴스·기관 발표",
       "evidence": "BMW becomes 2nd customer for Brembo’s Euro 7-ready brake discs    Automotive News"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "World Titanium Conference 2027 opens call for abstracts - Metal Additive Manufacturing magazine",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0pmUFJjN2R4eTY3MmpQUTJpVE5qeFJNTFF1Z2NXTVRUNUhLZVoxRjF4T0VCVldBRWRPYV9ZenYyMkJINFgxMVdyallIcW9nODl6X3RPVFRCZzh3eWR2ZnpmSVc5bExscGRWWkEzdVE1YXBPUFo1UktwampLNDFpQ2RETzA2cGhz?oc=5",
-      "date": "Thu, 10 Dec 2026 15:18:23 GMT",
-      "source": "Metal Additive Manufacturing magazine",
-      "kind": "뉴스·기관 발표",
-      "evidence": "World Titanium Conference 2027 opens call for abstracts    Metal Additive Manufacturing magazine"
     },
     {
       "category": "DED·WAAM",
@@ -49,21 +49,21 @@
     },
     {
       "category": "DED·WAAM",
-      "title": "Metal 3D printing: Eurobearings reduces material consumption in plain bearing production - 3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWIxdHNLREpKYUQyWmQ4cmlyQm1pVVFFY1VHSUpZN05zUFEzVVNYbV9lM2hVVHJIeU5aakNXWGZaV3RkdDVtVGRreFFISGdKbWFDa3pFSWdQLVoySmVNRjN1TmZXY1B4V0dxVVNwTGNxel9VMVFtenVzR09SNkF6RHZBdkFXQWlieDR4dFNEZmh5WGxvU2VKZlVJNm12WWkwbWJsYW5vVHhOcm5sLTZseDlfdGN0QWd4N21jSnI2Sy0teE5FYXVSWi1R?oc=5",
-      "date": "Wed, 09 Dec 2026 11:10:14 GMT",
-      "source": "3Druck.com",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Metal 3D printing: Eurobearings reduces material consumption in plain bearing production    3Druck.com"
-    },
-    {
-      "category": "DED·WAAM",
       "title": "RoboDK adds robotic 3D printing and cladding tools to CAM suite - machinetools.economictimes.indiatimes.com",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUHVnOGV6YkQxVDBMdkZMeWVWQ3VqbUozNVMzdkZiY1NQMFM4QTY5ZDh3aGgwcUVPV0UxYWZvdE5HLXFuYzBxRTQ1TnRDa0RQbTQwdUtyY0IzUUhqQUhDSFM1LUtJcmVaY2w0ZDFxNnZweUdfakNFbVBvYmJ1Smw3bXBUVjZrQTNoNnJRU1RXWkh6Y2F3OTFjNW5YRU14X2IzYTdyQmFYMkw4MXlGdF9PbTBTOEhMOWZsdU03UXNFc2dvY3BGeGZuQVl2ZFpIZ0FaM0ZmdWhSU2k3QQ?oc=5",
       "date": "Thu, 10 Dec 2026 07:55:18 GMT",
       "source": "machinetools.economictimes.indiatimes.com",
       "kind": "뉴스·기관 발표",
       "evidence": "RoboDK adds robotic 3D printing and cladding tools to CAM suite    machinetools.economictimes.indiatimes.com"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Metal 3D printing: Eurobearings reduces material consumption in plain bearing production - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWIxdHNLREpKYUQyWmQ4cmlyQm1pVVFFY1VHSUpZN05zUFEzVVNYbV9lM2hVVHJIeU5aakNXWGZaV3RkdDVtVGRreFFISGdKbWFDa3pFSWdQLVoySmVNRjN1TmZXY1B4V0dxVVNwTGNxel9VMVFtenVzR09SNkF6RHZBdkFXQWlieDR4dFNEZmh5WGxvU2VKZlVJNm12WWkwbWJsYW5vVHhOcm5sLTZseDlfdGN0QWd4N21jSnI2Sy0teE5FYXVSWi1R?oc=5",
+      "date": "Wed, 09 Dec 2026 11:10:14 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal 3D printing: Eurobearings reduces material consumption in plain bearing production    3Druck.com"
     },
     {
       "category": "DED·WAAM",
@@ -82,6 +82,15 @@
       "source": "3Druck.com",
       "kind": "뉴스·기관 발표",
       "evidence": "ABB Robotics and Meltio Enable Decentralized Spare Parts Production Using Metal 3D Printing    3Druck.com"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Metal 3D Printing: WAAM3D Adds Dual-Wire Technology to MiniWAAM - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnBIanplX25mQjdrd0VWeWhQOEpyQnVnNjZsQzUzOUgxUEdDYmxXOFc1djB1X1lWLVlqaXlUbEZoRWJOWkZVNlBQX0lHbnVFS3VnZDAwNVRFOE5KaG80UU1TbFl0LURQV0MtbmpsQ2NGdEJMRmFtZXc0b3BmTG1nZHdxNTNOME1DX1FMdmRnYXBwUFZuLTZtNHdNcHBUWXZyaVJ3NFFGdzZjUmkwV2tj?oc=5",
+      "date": "Thu, 10 Dec 2026 20:01:40 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal 3D Printing: WAAM3D Adds Dual-Wire Technology to MiniWAAM    3Druck.com"
     },
     {
       "category": "DED·WAAM",
@@ -148,8 +157,8 @@
     },
     {
       "category": "DED·WAAM",
-      "title": "Characterization of Tungsten Carbide and Bismuth Tungstate Nanostructured Composites for High-Energy Photon Attenuation",
-      "url": "https://doi.org/10.22075/ppam.2026.41152.1226",
+      "title": "An Investigation on the Corrosion and Electrical Behavior of Co-coated Crofer 22 APU Bipolar Plates for PEMFCs",
+      "url": "https://doi.org/10.22075/ppam.2026.40824.1213",
       "date": "2027-05-01",
       "source": "Progress in Physics of Applied Materials",
       "kind": "논문·연구자료",
@@ -157,21 +166,21 @@
     },
     {
       "category": "DED·WAAM",
-      "title": "Experimental and Numerical Study on Friction Stir Back Extrusion of Recycled AA7020/Al₂O₃ Composite Rods",
-      "url": "https://doi.org/10.22034/mneng.2027.743838",
-      "date": "2027-04-01",
-      "source": "Mechanics in Nano-Engineering",
+      "title": "Photocurrent Performance of Copper (II) 2, 9, 16, 23-tetra-tert-butyl Phthalocyanine/Carbon Nanotube Active Layer Deposited on Silicon/Silicon Dioxide (Si/SiO2) Substrate",
+      "url": "https://doi.org/10.22075/ppam.2026.41075.1221",
+      "date": "2027-05-01",
+      "source": "Progress in Physics of Applied Materials",
       "kind": "논문·연구자료",
       "evidence": ""
     },
     {
       "category": "DED·WAAM",
-      "title": "Distribution, Levels and Characteristics of Petrogenic Plastics Particles in the Sediments of River Ngadda",
-      "url": "https://doi.org/10.52293/wes.1206.1104",
-      "date": "2027-03-30",
-      "source": "Water and Environmental Sustainability",
+      "title": "Effect of Annealing Time on Spin-Coated ZnO Thin Film Properties",
+      "url": "https://doi.org/10.22075/ppam.2026.41142.1224",
+      "date": "2027-05-01",
+      "source": "Progress in Physics of Applied Materials",
       "kind": "논문·연구자료",
-      "evidence": "Plastics can fragment into micro and nano size particles by the action of environmental drivers in the ecosystem. The study was aimed at assessing the occurrence, composition, and environmental drivers of micro- and nanoplastics (MNPs) in the sediments of River Ngadda, Borno State, Nigeria. Sediment samples were collected across six stations during dry and wet seasons for 8 months and analyzed for the physicochemical parameters at the Public Health Engineering Laboratory, Abubakar Tafawa Balewa University, Bauchi. Microplastics were isolated through density separation and characterized using FTIR for polymer identification and GC–MS for NPs detection at the Chemistry Research Laboratory, Yobe State University. Canonical correlation analysis was employed to examine the relationships between physicochemical parameters (temperature, pH, nitrate, and sulphate) of the sediment and polymer distribution. The result indicates that MPs ranges from 235±2.6 – 390±4.3 pp/kg (in station D and F respectively) during the dry season and 95±3.4 – 180±2.7 pp/kg (in station D and C respectively) during the wet season. Polyethylene (PE) dominated the polymer profile, with appreciable levels of PET, PVC, and PA across stations. Fibres and fragments were the most common morphotypes, with blue and black particles suggesting sources from textiles, fishing gear, and packaging materials. CCA indicated strong linkages between sulphate, pH, and polymer types. The study further reveal that the sediment of River Ngadda is a major sinks for MPs/NPs, with ecological and food chain implications."
+      "evidence": ""
     },
     {
       "category": "BAAM",
@@ -202,6 +211,15 @@
     },
     {
       "category": "BAAM",
+      "title": "A snapshot of the volcanic activity during the early evolution of the Ligurian-Piedmont Ocean: Insigts from the pillow lava sequence of the Balagne Nappe (Alpine Corsica)",
+      "url": "https://doi.org/10.4454/ofioliti.v52i1.592",
+      "date": "2027-01-01",
+      "source": "Ofioliti",
+      "kind": "논문·연구자료",
+      "evidence": "In Alpine Corsica, the Upper Units consist of weakly metamorphosed Middle to Late Jurassic ophiolites and their Late Jurassic to Late Cretaceous sedimentary covers. The Navaccia Unit in the Balagne area is one of the best preserved within the Upper Units. It is characterized by a sequence of pillow lava basalts, which is at least 700-800 m thick, which occurs at the top of an oceanic basement, consisting of serpentinized peridotites and gabbros, topped by ophiolitic breccias. This sequence of pillow lavas features dolerite sills as well levels of radiolarites and continental-derived silty sandstones and siltstones. Geochemically, the Navaccia pillow lavas are mainly tholeiitic basalts with minor basaltic andesites, displaying an overall N-MORB affinity but clear enrichment in incompatible elements such as Ti, Nb, Th, Ta, Hf, and LREE relative to other Corsican ophiolites. Their chondrite- normalized REE patterns, with HREE depletion (DyN/YbN = 1.29-1.59), indicate a mantle source influenced by residual garnet. Accordingly, based on Dy/Yb vs. Ce/Yb co-variation, the Navaccia basalts can be classified as garnet-influenced basalts like those formed at the ocean-continent transition zone. They are characterized by hump-shaped LREE patterns (La/Nd)N = 0.64-0.93) indicating source heterogeneity and/or source enrichment. Petrogenetic modelling (Ce, Dy, Yb, Th, and Nb) suggests primary magmas derived from 8-12% partial melting of an enriched spinel- facies mantle, combined with 20-30% melting of a garnet-pyroxenite component. The exceptional thickness and preservation of the sequence enable a chemostratigraphic reconstruction of OCTZ volcanism, revealing uniform incompatible-element contents and Mg# (63-47) throughout the pile. This implies construction through repeated small eruptions tapping magmas with comparable partial-melting degrees and fractional-crystallization histories, likely governed by stable magma- chamber processes. Overall, its geochemistry and the occurrence of continental-derived sediments indicates that the sequence of pillow lavas originated in the initial stage of spreading of the Ligurian-Piedmont oceanic basin, close to the European continental margin."
+    },
+    {
+      "category": "BAAM",
       "title": "Automated Indentation Geometry Detection for Hardness Measurement: A Vision-Based Nondestructive Evaluation Approach",
       "url": "https://doi.org/10.5829/ije.2027.40.04a.03",
       "date": "2027-01-01",
@@ -220,6 +238,15 @@
     },
     {
       "category": "BAAM",
+      "title": "How absorber chemistry shapes sustainability, stability and end-of-life options in silicon, CdTe and perovskite photovoltaics",
+      "url": "https://doi.org/10.1039/d6sc03126a",
+      "date": "2027-01-01",
+      "source": "Chemical Science",
+      "kind": "논문·연구자료",
+      "evidence": "The sustainability of photovoltaic technologies cannot be assessed independently of their absorber chemistry. In this perspective, we compare crystalline silicon (c-Si), cadmium telluride (CdTe) and halide perovskites, tracing how their fundamental optoelectronic and chemical properties shape material demand, manufacturing, operational stability and end-of-life pathways. Silicon has an indirect bandgap and limited defect tolerance, which necessitate thick wafers, ultra-high-purity feedstocks and energy- and capital-intensive processing. Its chemically robust and insoluble structure supports long operational lifetimes but complicates material recovery. By contrast, the strong absorption and greater defect tolerance of CdTe and halide perovskites enable thin-film architectures, lower absorber-material requirements and potentially less intensive manufacturing and recovery processes. These advantages are accompanied by distinct challenges, including tellurium criticality and cadmium toxicity for CdTe, and limited stability and lead management for perovskites. No absorber choice is intrinsically sustainable: progress requires the coordinated optimisation of performance, durability, resource availability, manufacturing and circularity across the complete photovoltaic lifecycle."
+    },
+    {
+      "category": "BAAM",
       "title": "Three-Dimensional Thermomechanical Analysis of Radial Friction Welding of Dissimilar Copper-Aluminum Alloys: Finite Element Modelling and Experimental Validation",
       "url": "https://doi.org/10.5829/ije.2027.40.05b.20",
       "date": "2027-01-01",
@@ -235,33 +262,6 @@
       "source": "International Journal of Engineering",
       "kind": "논문·연구자료",
       "evidence": "Aluminum alloys are widely used in aerospace, automotive, and electronics due to their light weight, strength, and formability. Recent advances in electron microscopy and numerical simulation have deepened the understanding of how microstructure governs tensile strength. This study combines a bibliometric mapping of the literature with a metallurgical interpretation of the field: an initial 3,831 records (1990-2025) retrieved from Scopus were screened to 3,101 and refined to a final dataset of 2,916 documents analyzed with R-Studio (Bibliometrix) and VOSviewer. The most frequent keywords are aluminum alloys, microstructure, and tensile strength, and they are shown to map directly onto the core strengthening mechanisms of precipitation hardening, grain refinement, and recrystallization control. The average citation per article is 20.35 and the average number of authors per article is 4.67, indicating strong research collaboration. Although the annual growth rate of articles is -4.99%, research quality has increased significantly through advanced imaging such as scanning and transmission electron microscopy (SEM, TEM) and atom-probe tomography. Particular attention is given to coherent L12-ordered Al3RE precipitates (Al3Sc, Al3Er, Al3Yb), whose lattice misfit with the aluminum matrix controls strengthening, creep, and recrystallization resistance, with ytterbium highlighted as a low-cost alternative to scandium. International collaborations account for 16.44% of published articles. The findings confirm that coupling experimental and computational methods is essential for developing aluminum alloys with optimized mechanical properties."
-    },
-    {
-      "category": "BAAM",
-      "title": "Impact of Unauthorized Vehicles on Road Safety Using Machine Learning in Bangladesh",
-      "url": "https://doi.org/10.5829/ije.2027.40.05b.10",
-      "date": "2027-01-01",
-      "source": "International Journal of Engineering",
-      "kind": "논문·연구자료",
-      "evidence": "The rising number of unauthorized vehicles in rural Bangladesh has led to an alarming increase in road accidents, particularly on rural highways. Despite a significant body of research on road safety in developed countries, limited studies have focused on road safety in Bangladesh, especially concerning unauthorized vehicles. This study applies machine learning to analyze road traffic accidents involving unauthorized vehicles using data collected between 2018 and June 2023 from high-risk regions in Bangladesh, including Pabna and Sirajganj. A total of 72 accidents were examined and classified into head-on, rear-end, and pedestrian-related collisions. The traffic accident data was categorized into four distinct classes based on their causes: overspeeding, overtaking, reckless driving, and unknown causes. A total of 179 accidents were reported during the study period, with unauthorized vehicles contributing to 41.00% of the total incidents. Among the machine learning models tested, the CatBoost Classifier achieved the highest accuracy of 89%, with strong performance metrics, including an F1-score of 0.8457. The study also incorporated SHAP values to identify key predictors of accident severity, with vehicle type, weather conditions, and driver behavior being the most influential factors. Head-on collisions were the most frequent accident type, with auto vans accounting for 22.2% of cases. Reckless driving was the leading cause, primarily affecting individuals aged 25–44 years. Unauthorized vehicles, particularly auto vans, CNGs, and motorcycles, were involved in most incidents, with the Pabna–Natore corridor accounting for 56.5% of cases. These results highlight the critical role of unauthorized vehicles in traffic-related fatalities and underline the urgent need for stricter enforcement of regulations. This research provides valuable insights into the role of unauthorized vehicles in road safety and offers actionable recommendations for policymakers to reduce accidents and fatalities. The findings emphasize the need for improved legislative frameworks and better road infrastructure to enhance road safety in rural Bangladesh."
-    },
-    {
-      "category": "BAAM",
-      "title": "Development of a long-acting in situ phase-transition gel matrix containing ropinirole hydrochloride- and cannabidiol-loaded nanostructured lipid carriers for enhanced brain delivery",
-      "url": "https://doi.org/10.1039/d6pm00385k",
-      "date": "2027-01-01",
-      "source": "RSC Pharmaceutics",
-      "kind": "논문·연구자료",
-      "evidence": "One of the most common illnesses that seriously reduces cognitive abilities is dementia, which impairs brain function."
-    },
-    {
-      "category": "PBF",
-      "title": "Nikon SLM Solutions introduces MACHX metal laser powder bed fusion systems - Today's Medical Developments",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWldIOU9Mcl9BNzRDZHJvQmxFaGQ2RTFYQmRsV09VUUthQmxtWkZpVk5UYkkzQkJ0bWI3TnJ3TXNSR0cyemFoU0Y0VHV1SkZPTXRCc2dYVm5USTFMUzIzSW0zWFlKN2oxZUVMZldlSzkyNVJvcGRTUHdueHNpd1IwTDhQcF80aW5Vc2Y5R3NwR1hocDJsdFJfWUxnRXJZY0JmWlRHdUJCTHFyemc1VmhZNFNTSFB2eFlqeHFZM1RMeXJOelE?oc=5",
-      "date": "Fri, 04 Dec 2026 07:17:08 GMT",
-      "source": "Today's Medical Developments",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Nikon SLM Solutions introduces MACHX metal laser powder bed fusion systems    Today's Medical Developments"
     },
     {
       "category": "PBF",
@@ -283,21 +283,39 @@
     },
     {
       "category": "PBF",
-      "title": "Fives AddUp, Dyndrite partner for additive manufacturing software integration - Today's Medical Developments",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjVGN3pSUlJrZjBKQ3FKanYwdlJnU25mQ0tSbTZKYms5bHNBT0JSTEFVXy0wbXF2Slc0aW9zeENWMnRCWFVwTUVrSnVfVFI2ODc0WExUMnZqaVR0cU9jaTRfQWZkazgwcHdDQkROQWFhMjFZbl94eG1BdDJfejZTRXdrLWF4Z0RDOXNxbTQxNzdpY0kyX3B1akJyS0V1eVBtRDlfNW5vc0RJTXdwQ1d6dWREazNYXzVRNTFGQw?oc=5",
-      "date": "Fri, 04 Dec 2026 06:00:00 GMT",
-      "source": "Today's Medical Developments",
+      "title": "Atlantic XL demonstrates metal AM for digital marine spare parts - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh1M050a1JWa1UyMmFZdU1LMmJ5ZHdlckdmY2x5NTFmdkxkaXNCM3hDT0FpVnRsemxPNnZkOTZNOXNPZE91WXItRWpTbVNWTWwwd29YQUJsY1lMWkQ1d0FXbzdIaXFackIxeHdOZ3FFTnd2djVHczdXM0lDSVdzN0lLV0tHR05Yb1VkbktGeURURTZa?oc=5",
+      "date": "Thu, 10 Dec 2026 15:23:24 GMT",
+      "source": "Metal Additive Manufacturing magazine",
       "kind": "뉴스·기관 발표",
-      "evidence": "Fives AddUp, Dyndrite partner for additive manufacturing software integration    Today's Medical Developments"
+      "evidence": "Atlantic XL demonstrates metal AM for digital marine spare parts    Metal Additive Manufacturing magazine"
     },
     {
       "category": "PBF",
-      "title": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUZjLTNyamhvTk44MGppQ19aUFpCUWN6amw4cVVidTVDVmlKUHNNc0RFUmR2ZDVXUEM3QzRfSzRTQjVSOEpYd1c3TGE4QnRhVThmMzJ6Z3FzRnNCWnhTWm5Cbk1JaVdqT1BDUW1JYkRJa2plazhHRGh6SVZPRklBN0pvQ3RjcGdWU2hLWkxuaUdBNEk2WlZfcEZ2S3Myd0czZGdCTVo1ekExRWx5NzN4TUNxRm5VeGdSVUZGME9VMVM0S2tXM3VvSA?oc=5",
-      "date": "Wed, 09 Dec 2026 23:06:42 GMT",
-      "source": "Bioengineer.org",
+      "title": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83% - Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGxnS2phLUdFYS1qakZaRFJjZ2lxSGVrZVk0b2t5TjBUdEJoMTZ3bWRidXA2WnlTS1pIQURsNkV0dElpWmtkNTBNU2JteExudFlLX1MwQ0FGM3Y1N2h6S1loY0lFX0gyZWxrY2lSTXNqMVVsRlpFc1VWZGp0YzJRWEZGUGZfZURpaVRkT1d3?oc=5",
+      "date": "Tue, 08 Dec 2026 16:15:01 GMT",
+      "source": "Fidelity Investments",
       "kind": "뉴스·기관 발표",
-      "evidence": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles    Bioengineer.org"
+      "evidence": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83%    Fidelity Investments"
+    },
+    {
+      "category": "PBF",
+      "title": "Addman orders 21 EOS metal Additive Manufacturing machines to expand capacity - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXhSNTJnV2IzbEt0S0NvM2NMVFg1andka2RpODQteFlqdWRJWllvcENkblZOUGhqUm1rMkdMc2V1MVFZbjVJblRkVkRhZ0tsdUVHaW5UcG8tMnEzb2dmbVNSemhIbGdxd2V6N29JR2FfRWQzb1BwcjhyUVdLY0tlV3lQT3NQTi1ZbW00TWlJWndIMVJVSG9JR0QtRWREWXNoNTAwd2J3?oc=5",
+      "date": "Thu, 10 Dec 2026 14:23:11 GMT",
+      "source": "Metal Additive Manufacturing magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Addman orders 21 EOS metal Additive Manufacturing machines to expand capacity    Metal Additive Manufacturing magazine"
+    },
+    {
+      "category": "PBF",
+      "title": "Metal 3D Printing: ADDMAN Expands Its Machine Fleet with 21 Industrial Manufacturing Systems - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNazl3QlFzengtUHBGV2V0S1h0RjlFOGNPOWItZWdmMERNZUhxYzJGQ2pUSnNCeFpMMDFEVW9QMktRVW84ZUg0VXVLSDhveWJsQjJ5NGhoQ0pRdVNSUGV3WFRrUmp6eEJXRno2azNhUk5kRWFOaW4wT201S092MG1LUExOM25kRlZNMzJ1TWxhcmFhSm9fa0dxb3pFeDlxQ0pUM1BJZlZzbVFpVHg2bXktdzdCbzZfc1BjMGRnVTJSUWFBSmFmWlJRTDRHRG5wTEdJYTF5TzdtODQ2UQ?oc=5",
+      "date": "Thu, 10 Dec 2026 20:01:42 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal 3D Printing: ADDMAN Expands Its Machine Fleet with 21 Industrial Manufacturing Systems    3Druck.com"
     },
     {
       "category": "PBF",
@@ -399,15 +417,6 @@
       "evidence": "Centrifugal pump development still moves through separate islands of information: a one-dimensional sizing calculation, a manually built solid model, a physical prototype, and a drawing package produced after the geometry is frozen. This paper proposes and tests a design technology in which parametric 3D geometry, multi-fidelity CFD, a reduced-order digital twin, additively manufactured prototypes and machine-readable documentation are all views of one versioned design record. Thirty-four continuous variables plus one discrete blade number Z (35 optimisation variables in total) control the meridional channel and the blade loading, with manufacturability enforced inside the generator; a co-Kriging surrogate coupling coarse steady and fine transient cavitating simulations drives an NSGA-III search; a POD-Galerkin model corrected by an unscented Kalman filter forms the operational twin; and the sensitivity matrix produced by the optimiser is reused to allocate manufacturing tolerances. The framework was applied to three pumps of different duty (Case A, nq = 37.0; Case B, nq = 12.7; Case C, nq = 32.3; recalculated from Eq. ( 1) with Q in m³ s⁻¹) and validated against ISO 9906 Grade 1B tests. Three results are central. First, the two-level surrogate reached the same Pareto front quality as single-fidelity Kriging with 4.2 times fewer high-fidelity simulations, and measured best-point efficiency rose by 2.9-4.7 percentage points. Second, an equivalent-sand-roughness correction brought as-built selective laser melted prototypes to within 0.9 percentage points of cast production efficiency, against an uncorrected deficit of about 5 points, which turns a printed impeller into a quantitative performance predictor rather than a form-and-fit check. Third, in a two-unit field study over 4300 h the twin tracked head to 1.2 % mean absolute error and estimated wear-ring clearance to within 0.03 mm of the post-overhaul measurement. Design-cycle and documentation metrics from 14 releases are reported as associations rather than causal effects, since the comparison was not randomised."
     },
     {
-      "category": "PBF",
-      "title": "Laser sintering behaviour and processing window of Bi₂Mo₂O₉ ceramics fabricated by a hybrid direct ink writing–laser process",
-      "url": "https://doi.org/10.1016/j.mtcomm.2026.116876",
-      "date": "2026-12-09",
-      "source": "Materials Today Communications",
-      "kind": "논문·연구자료",
-      "evidence": "Achieving through-thickness consolidation of ceramic layers by localised laser processing remains a major challenge. This study investigates the laser-sintering behaviour of single direct ink writing (DIW)-deposited Bi₂Mo₂O₉ (BMO) layers under different laser processing conditions. Microstructural evolution, consolidation behaviour, phase composition and penetration depth were evaluated using scanning electron microscopy and X-ray diffraction. Four processing regimes were identified from the observed microstructures: insufficient sintering, solid-state sintering, liquid-phase sintering and full melting. Within the investigated parameter range, energy densities of 0.5–0.66 J/mm² produced the most continuous and relatively homogeneous surface consolidation, with comparatively limited surface damage and BMO remaining the dominant crystalline phase. The maximum observed consolidation depth increased to approximately 42 μm through a laser preheating strategy. However, this depth remained below the nominal deposited-layer thickness of 50 μm. These findings establish a processing window for improving surface consolidation of individual BMO layers and identify obstacles to future multilayer processing."
-    },
-    {
       "category": "FDM",
       "title": "Decentralized PET Bottle Recycling Averages 51.9% Filament Yield in Feasibility Study - Bioengineer.org",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTi1IX3ZEcktpaXpHNGpESVBzVTV4OWRCQWs3a2dtWUpGUWVuZ0hKYmgta1pmWFBBV3pzbExUTDl1SEpRelVTQ2UtTm80SnJtcDd3SV9RMzlBd1I0M0RJRlNXZjJUMHVIOXZ6QWJXTkVYSHJpdkVTYldfS1hLOHg1VzJsVlp0Y3dSdUNFam5oN2JzNzVtZ3VIY25ZRGhGVXBvdG0xVjhSVVA5YWpzN3c?oc=5",
@@ -415,15 +424,6 @@
       "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
       "evidence": "Decentralized PET Bottle Recycling Averages 51.9% Filament Yield in Feasibility Study    Bioengineer.org"
-    },
-    {
-      "category": "FDM",
-      "title": "Nitride Fillers Increased 3D-Printed PEEK Wear in Multidirectional Bearing Tests - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemM4MURhekNScW1GOExqODYxUUVzNVdPamRqTzQ2LUhLdEpzbWY0Z2tnWENMcE1abVZsN0ExY1lDY2I4bV9oNDhwTFdZd25velloR2RsM2M1T05nankwZGVncVd4LUx2eWYzTWhxYW82RnpidGxLZWlGcFBPM1Z2UHVSRVVIYmgyMHNnVXJVZzNCa1NOWE5HTGkyMHAzRFFwMDN1SU9mWFc?oc=5",
-      "date": "Tue, 08 Dec 2026 21:10:06 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Nitride Fillers Increased 3D-Printed PEEK Wear in Multidirectional Bearing Tests    Bioengineer.org"
     },
     {
       "category": "FDM",
@@ -451,6 +451,15 @@
       "source": "Springer eBooks",
       "kind": "논문·연구자료",
       "evidence": ""
+    },
+    {
+      "category": "FDM",
+      "title": "Physical and Mechanical Properties of Oil Palm Empty Fruit Bunch Fibre Reinforced Polylactic Acid for 3D Printing Filament Material",
+      "url": "https://doi.org/10.4028/p-veep1g",
+      "date": "2027-01-04",
+      "source": "Engineering headway",
+      "kind": "논문·연구자료",
+      "evidence": "3D printing offers numerous benefits to the manufacturing industry, such as rapid prototyping, iterative design, easier customization, reduced waste, material efficiency, lower costs, on-demand production, and more. Manufacturing companies face challenges in creating new products or modifying existing ones due to the high investment costs required. This investment involves creating different molds for each product component and the high minimum production capacity required. Furthermore, market demand for product variety continues to grow and change rapidly. However, commercially available 3D printer filaments are expensive and must be imported. Therefore, utilizing waste from empty oil palm bunches (OPEFB) into biocomposite filaments as raw materials for 3D printing machines is one solution. The increasing demand for sustainable and biodegradable materials in additive manufacturing has prompted extensive research on natural fiber-reinforced biopolymers. This study investigates the physical and mechanical properties of polylactic acid (PLA) reinforced with oil palm empty fruit bunch (OPEFB) fibers as a potential composite filament for fused deposition modeling (FDM) 3D printing. OPEFB fibers were treated, pulverized, and incorporated into PLA matrix at varying weight fractions (1%, 2%, 4%, 6%, 10%, 15%, 20%, and 30%) using melt blending and extrusion processes. The resulting filaments were characterized for diameter, hardness, tensile strength, Young’s modulus, and elongation at break. The addition of OPEFB fibers resulted in increased stiffness and biodegradability, with optimal mechanical performance observed at 15 % fiber loading. The results also show that 15% OPEFB filament provides optimum tensile strength (7.742 N). However, excessive fiber content led to poor interfacial bonding and reduced printability. The findings demonstrate that OPEFB fiber-reinforced PLA composites offer a promising route toward eco-friendly 3D printing filaments with enhanced sustainability and mechanical performance, suitable for non-structural functional prototyping applications."
     },
     {
       "category": "FDM",
@@ -498,15 +507,6 @@
       "evidence": "Early and accurate diagnosis of Alzheimer’s disease (AD) is crucial for timely clinical intervention and treatment planning. Recent advances in deep learning have facilitated the automatic extraction of informative biomarkers from neuroimaging data. In this study, we proposed a multimodal framework that integrates structural magnetic resonance imaging (MRI) and functional positron emission tomography (PET) using three-dimensional convolutional neural networks (3D-CNNs) with wavelet-domain feature extraction (CO.2). First, MRI and PET volumes are decomposed into multiple sub-bands via discrete wavelet transform (DWT) to capture complementary frequency-domain patterns. Next, a custom 3D-CNN extracts multi-scale hierarchical features from each modality (CO.3,4). The resulting modality-specific embeddings are fused at the decision level through a stacked one-dimensional CNN (1D-CNN) ensemble to classify subjects into AD, mild cognitive impairment (MCI), and normal control (NC) groups. Experiments on the ADNI dataset show strong performance across three binary tasks, achieving 97.9% (AD vs. NC), 97.5% (MCI vs. NC), and 99.6% (AD vs. MCI, AUC ≈ 0.997). These results demonstrate that the proposed wavelet-enhanced stacked multimodal model provides a robust and generalizable tool for early-stage AD detection, particularly in distinguishing subtle transitions between MCI and AD (CO.2)."
     },
     {
-      "category": "FDM",
-      "title": "Molecular substitution controls film connectivity and charge transport in pyrene-based organic field-effect transistors",
-      "url": "https://doi.org/10.1039/d6cp04381j",
-      "date": "2027-01-01",
-      "source": "Physical Chemistry Chemical Physics",
-      "kind": "논문·연구자료",
-      "evidence": "Molecular substitution changes both the intrinsic energetics and solid-state organization of organic semiconductors, although these effects do not necessarily lead to the same transistor-performance trends. Here, four pyrene derivatives (Py-1-Py-4) are compared in a common top-gate/bottom-contact organic field-effect transistor architecture to identify how molecular energetics, film connectivity, and device resistance jointly influence hole transport. Density functional theory reveals that Py-3 has the lowest adiabatic ionization potential (6.447 eV), whereas Py-2 has the lowest internal hole reorganization energy (0.178 eV), demonstrating that the molecular relaxation-energy ranking does not predict the mobility ranking. X-ray diffraction and electron/atomic-force microscopy show substituent-dependent structural organization, including interconnected fibrillar domains in Py-3 and heterogeneous aggregation in Py-4. Py-3 exhibits the highest mean field-effect mobility of (7.84 ± 0.48) × 10-1 cm2 V-1 s-1, an on/off ratio of (8.00 ± 0.65) × 104, a subthreshold swing of 1.7 ± 0.1 V dec-1, and a threshold-voltage hysteresis of 1.2 ± 0.1 V (n = 3). Channel-length-dependent analysis further identifies the lowest contact and sheet resistances for Py-3, while measurements of three devices per derivative support the reproducibility of the performance hierarchy. The results indicate that effective long-range transport depends on the connected film morphology, device interfaces, and favorable molecular energetics."
-    },
-    {
       "category": "SLA",
       "title": "When additive manufacturing focuses on the tool, and not the finished part - Design World",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVUNGX05fa0xMcW1GZlRxejBidmtaOFQ3eTNoeTZwV2RwQnR6RmZsaTVlR2Ixb1hTaU15RDBHWUFLM2x5a2dvLXd2YUw3SnVaQ3RKTGVxbURTbmFVSzZ6WGJFU1J0RTZxeVFMU2l2bEl4bnFxNmN3UjY5dVEtbjJDcm5vc0R0LWVFWDJnMWJ6WC1hNHFTRm5RLVNPUWU0SjVLQWRxa3ZkUno1OEFB?oc=5",
@@ -514,15 +514,6 @@
       "source": "Design World",
       "kind": "뉴스·기관 발표",
       "evidence": "When additive manufacturing focuses on the tool, and not the finished part    Design World"
-    },
-    {
-      "category": "SLA",
-      "title": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWZXVERzRDhTdHBEaWhFMGlvTXJyV1gxSW1EVG9xXzhRSU5RUFM4WTl5eEdOeTNmSlgwd3dtaE5BWkxzZms3WHgwck9xcjJrV2JiU3FXaHZXSG9lZ0N0RUdKVTBKNHF3N2ZhZHhORi04UHFucTVlNmx1MnVlTWM2N1JvemVyRE1mQUZodDAxeTlYcks3VEh1d3YwTGo4QjRuWmlOYnZQcWw1Zw?oc=5",
-      "date": "Mon, 07 Dec 2026 13:32:34 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants    Bioengineer.org"
     },
     {
       "category": "SLA",
@@ -688,6 +679,123 @@
     },
     {
       "category": "DED·WAAM",
+      "title": "World Titanium Conference 2027 opens call for abstracts - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0pmUFJjN2R4eTY3MmpQUTJpVE5qeFJNTFF1Z2NXTVRUNUhLZVoxRjF4T0VCVldBRWRPYV9ZenYyMkJINFgxMVdyallIcW9nODl6X3RPVFRCZzh3eWR2ZnpmSVc5bExscGRWWkEzdVE1YXBPUFo1UktwampLNDFpQ2RETzA2cGhz?oc=5",
+      "date": "Thu, 10 Dec 2026 15:18:23 GMT",
+      "source": "Metal Additive Manufacturing magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "World Titanium Conference 2027 opens call for abstracts    Metal Additive Manufacturing magazine"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Characterization of Tungsten Carbide and Bismuth Tungstate Nanostructured Composites for High-Energy Photon Attenuation",
+      "url": "https://doi.org/10.22075/ppam.2026.41152.1226",
+      "date": "2027-05-01",
+      "source": "Progress in Physics of Applied Materials",
+      "kind": "논문·연구자료",
+      "evidence": ""
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Experimental and Numerical Study on Friction Stir Back Extrusion of Recycled AA7020/Al₂O₃ Composite Rods",
+      "url": "https://doi.org/10.22034/mneng.2027.743838",
+      "date": "2027-04-01",
+      "source": "Mechanics in Nano-Engineering",
+      "kind": "논문·연구자료",
+      "evidence": ""
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Distribution, Levels and Characteristics of Petrogenic Plastics Particles in the Sediments of River Ngadda",
+      "url": "https://doi.org/10.52293/wes.1206.1104",
+      "date": "2027-03-30",
+      "source": "Water and Environmental Sustainability",
+      "kind": "논문·연구자료",
+      "evidence": "Plastics can fragment into micro and nano size particles by the action of environmental drivers in the ecosystem. The study was aimed at assessing the occurrence, composition, and environmental drivers of micro- and nanoplastics (MNPs) in the sediments of River Ngadda, Borno State, Nigeria. Sediment samples were collected across six stations during dry and wet seasons for 8 months and analyzed for the physicochemical parameters at the Public Health Engineering Laboratory, Abubakar Tafawa Balewa University, Bauchi. Microplastics were isolated through density separation and characterized using FTIR for polymer identification and GC–MS for NPs detection at the Chemistry Research Laboratory, Yobe State University. Canonical correlation analysis was employed to examine the relationships between physicochemical parameters (temperature, pH, nitrate, and sulphate) of the sediment and polymer distribution. The result indicates that MPs ranges from 235±2.6 – 390±4.3 pp/kg (in station D and F respectively) during the dry season and 95±3.4 – 180±2.7 pp/kg (in station D and C respectively) during the wet season. Polyethylene (PE) dominated the polymer profile, with appreciable levels of PET, PVC, and PA across stations. Fibres and fragments were the most common morphotypes, with blue and black particles suggesting sources from textiles, fishing gear, and packaging materials. CCA indicated strong linkages between sulphate, pH, and polymer types. The study further reveal that the sediment of River Ngadda is a major sinks for MPs/NPs, with ecological and food chain implications."
+    },
+    {
+      "category": "BAAM",
+      "title": "Impact of Unauthorized Vehicles on Road Safety Using Machine Learning in Bangladesh",
+      "url": "https://doi.org/10.5829/ije.2027.40.05b.10",
+      "date": "2027-01-01",
+      "source": "International Journal of Engineering",
+      "kind": "논문·연구자료",
+      "evidence": "The rising number of unauthorized vehicles in rural Bangladesh has led to an alarming increase in road accidents, particularly on rural highways. Despite a significant body of research on road safety in developed countries, limited studies have focused on road safety in Bangladesh, especially concerning unauthorized vehicles. This study applies machine learning to analyze road traffic accidents involving unauthorized vehicles using data collected between 2018 and June 2023 from high-risk regions in Bangladesh, including Pabna and Sirajganj. A total of 72 accidents were examined and classified into head-on, rear-end, and pedestrian-related collisions. The traffic accident data was categorized into four distinct classes based on their causes: overspeeding, overtaking, reckless driving, and unknown causes. A total of 179 accidents were reported during the study period, with unauthorized vehicles contributing to 41.00% of the total incidents. Among the machine learning models tested, the CatBoost Classifier achieved the highest accuracy of 89%, with strong performance metrics, including an F1-score of 0.8457. The study also incorporated SHAP values to identify key predictors of accident severity, with vehicle type, weather conditions, and driver behavior being the most influential factors. Head-on collisions were the most frequent accident type, with auto vans accounting for 22.2% of cases. Reckless driving was the leading cause, primarily affecting individuals aged 25–44 years. Unauthorized vehicles, particularly auto vans, CNGs, and motorcycles, were involved in most incidents, with the Pabna–Natore corridor accounting for 56.5% of cases. These results highlight the critical role of unauthorized vehicles in traffic-related fatalities and underline the urgent need for stricter enforcement of regulations. This research provides valuable insights into the role of unauthorized vehicles in road safety and offers actionable recommendations for policymakers to reduce accidents and fatalities. The findings emphasize the need for improved legislative frameworks and better road infrastructure to enhance road safety in rural Bangladesh."
+    },
+    {
+      "category": "BAAM",
+      "title": "Development of a long-acting in situ phase-transition gel matrix containing ropinirole hydrochloride- and cannabidiol-loaded nanostructured lipid carriers for enhanced brain delivery",
+      "url": "https://doi.org/10.1039/d6pm00385k",
+      "date": "2027-01-01",
+      "source": "RSC Pharmaceutics",
+      "kind": "논문·연구자료",
+      "evidence": "One of the most common illnesses that seriously reduces cognitive abilities is dementia, which impairs brain function."
+    },
+    {
+      "category": "PBF",
+      "title": "Nikon SLM Solutions introduces MACHX metal laser powder bed fusion systems - Today's Medical Developments",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWldIOU9Mcl9BNzRDZHJvQmxFaGQ2RTFYQmRsV09VUUthQmxtWkZpVk5UYkkzQkJ0bWI3TnJ3TXNSR0cyemFoU0Y0VHV1SkZPTXRCc2dYVm5USTFMUzIzSW0zWFlKN2oxZUVMZldlSzkyNVJvcGRTUHdueHNpd1IwTDhQcF80aW5Vc2Y5R3NwR1hocDJsdFJfWUxnRXJZY0JmWlRHdUJCTHFyemc1VmhZNFNTSFB2eFlqeHFZM1RMeXJOelE?oc=5",
+      "date": "Fri, 04 Dec 2026 07:17:08 GMT",
+      "source": "Today's Medical Developments",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Nikon SLM Solutions introduces MACHX metal laser powder bed fusion systems    Today's Medical Developments"
+    },
+    {
+      "category": "PBF",
+      "title": "Fives AddUp, Dyndrite partner for additive manufacturing software integration - Today's Medical Developments",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjVGN3pSUlJrZjBKQ3FKanYwdlJnU25mQ0tSbTZKYms5bHNBT0JSTEFVXy0wbXF2Slc0aW9zeENWMnRCWFVwTUVrSnVfVFI2ODc0WExUMnZqaVR0cU9jaTRfQWZkazgwcHdDQkROQWFhMjFZbl94eG1BdDJfejZTRXdrLWF4Z0RDOXNxbTQxNzdpY0kyX3B1akJyS0V1eVBtRDlfNW5vc0RJTXdwQ1d6dWREazNYXzVRNTFGQw?oc=5",
+      "date": "Fri, 04 Dec 2026 06:00:00 GMT",
+      "source": "Today's Medical Developments",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Fives AddUp, Dyndrite partner for additive manufacturing software integration    Today's Medical Developments"
+    },
+    {
+      "category": "PBF",
+      "title": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUZjLTNyamhvTk44MGppQ19aUFpCUWN6amw4cVVidTVDVmlKUHNNc0RFUmR2ZDVXUEM3QzRfSzRTQjVSOEpYd1c3TGE4QnRhVThmMzJ6Z3FzRnNCWnhTWm5Cbk1JaVdqT1BDUW1JYkRJa2plazhHRGh6SVZPRklBN0pvQ3RjcGdWU2hLWkxuaUdBNEk2WlZfcEZ2S3Myd0czZGdCTVo1ekExRWx5NzN4TUNxRm5VeGdSVUZGME9VMVM0S2tXM3VvSA?oc=5",
+      "date": "Wed, 09 Dec 2026 23:06:42 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles    Bioengineer.org"
+    },
+    {
+      "category": "PBF",
+      "title": "Laser sintering behaviour and processing window of Bi₂Mo₂O₉ ceramics fabricated by a hybrid direct ink writing–laser process",
+      "url": "https://doi.org/10.1016/j.mtcomm.2026.116876",
+      "date": "2026-12-09",
+      "source": "Materials Today Communications",
+      "kind": "논문·연구자료",
+      "evidence": "Achieving through-thickness consolidation of ceramic layers by localised laser processing remains a major challenge. This study investigates the laser-sintering behaviour of single direct ink writing (DIW)-deposited Bi₂Mo₂O₉ (BMO) layers under different laser processing conditions. Microstructural evolution, consolidation behaviour, phase composition and penetration depth were evaluated using scanning electron microscopy and X-ray diffraction. Four processing regimes were identified from the observed microstructures: insufficient sintering, solid-state sintering, liquid-phase sintering and full melting. Within the investigated parameter range, energy densities of 0.5–0.66 J/mm² produced the most continuous and relatively homogeneous surface consolidation, with comparatively limited surface damage and BMO remaining the dominant crystalline phase. The maximum observed consolidation depth increased to approximately 42 μm through a laser preheating strategy. However, this depth remained below the nominal deposited-layer thickness of 50 μm. These findings establish a processing window for improving surface consolidation of individual BMO layers and identify obstacles to future multilayer processing."
+    },
+    {
+      "category": "FDM",
+      "title": "Nitride Fillers Increased 3D-Printed PEEK Wear in Multidirectional Bearing Tests - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemM4MURhekNScW1GOExqODYxUUVzNVdPamRqTzQ2LUhLdEpzbWY0Z2tnWENMcE1abVZsN0ExY1lDY2I4bV9oNDhwTFdZd25velloR2RsM2M1T05nankwZGVncVd4LUx2eWYzTWhxYW82RnpidGxLZWlGcFBPM1Z2UHVSRVVIYmgyMHNnVXJVZzNCa1NOWE5HTGkyMHAzRFFwMDN1SU9mWFc?oc=5",
+      "date": "Tue, 08 Dec 2026 21:10:06 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Nitride Fillers Increased 3D-Printed PEEK Wear in Multidirectional Bearing Tests    Bioengineer.org"
+    },
+    {
+      "category": "FDM",
+      "title": "Molecular substitution controls film connectivity and charge transport in pyrene-based organic field-effect transistors",
+      "url": "https://doi.org/10.1039/d6cp04381j",
+      "date": "2027-01-01",
+      "source": "Physical Chemistry Chemical Physics",
+      "kind": "논문·연구자료",
+      "evidence": "Molecular substitution changes both the intrinsic energetics and solid-state organization of organic semiconductors, although these effects do not necessarily lead to the same transistor-performance trends. Here, four pyrene derivatives (Py-1-Py-4) are compared in a common top-gate/bottom-contact organic field-effect transistor architecture to identify how molecular energetics, film connectivity, and device resistance jointly influence hole transport. Density functional theory reveals that Py-3 has the lowest adiabatic ionization potential (6.447 eV), whereas Py-2 has the lowest internal hole reorganization energy (0.178 eV), demonstrating that the molecular relaxation-energy ranking does not predict the mobility ranking. X-ray diffraction and electron/atomic-force microscopy show substituent-dependent structural organization, including interconnected fibrillar domains in Py-3 and heterogeneous aggregation in Py-4. Py-3 exhibits the highest mean field-effect mobility of (7.84 ± 0.48) × 10-1 cm2 V-1 s-1, an on/off ratio of (8.00 ± 0.65) × 104, a subthreshold swing of 1.7 ± 0.1 V dec-1, and a threshold-voltage hysteresis of 1.2 ± 0.1 V (n = 3). Channel-length-dependent analysis further identifies the lowest contact and sheet resistances for Py-3, while measurements of three devices per derivative support the reproducibility of the performance hierarchy. The results indicate that effective long-range transport depends on the connected film morphology, device interfaces, and favorable molecular energetics."
+    },
+    {
+      "category": "SLA",
+      "title": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWZXVERzRDhTdHBEaWhFMGlvTXJyV1gxSW1EVG9xXzhRSU5RUFM4WTl5eEdOeTNmSlgwd3dtaE5BWkxzZms3WHgwck9xcjJrV2JiU3FXaHZXSG9lZ0N0RUdKVTBKNHF3N2ZhZHhORi04UHFucTVlNmx1MnVlTWM2N1JvemVyRE1mQUZodDAxeTlYcks3VEh1d3YwTGo4QjRuWmlOYnZQcWw1Zw?oc=5",
+      "date": "Mon, 07 Dec 2026 13:32:34 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Plasma-Treated 3D-Printed Microneedle Electrode Detects IL-6 in Cell Supernatants    Bioengineer.org"
+    },
+    {
+      "category": "DED·WAAM",
       "title": "Meltio expands its metal 3D printing to the African market - Foro3D",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSV92eUtqMUNyUThkY19oRERtaEh3Z1hOWUFlWW44Yi1Tb1pKY0czZHJfWV9pZmp2WDVneE5EaUVTVUw2QnBudzFsMWVtalJHNE9pWGRLcklla0V1bnE4ZERyNE9YV01yeGtDNm4tM0JNNW5yXzF3TXpwcDN1U3VJOWoySGItcU1rNEw2dUFYSEt3VFU0U0RkSVFRSVlwMWx2LXc?oc=5",
       "date": "Fri, 04 Dec 2026 14:28:42 GMT",
@@ -721,15 +829,6 @@
       "source": "EES batteries.",
       "kind": "논문·연구자료",
       "evidence": "Organic anode materials for sodium-ion batteries complement the sustainability ethos, and can be tuned structurally. This Perspective summarises the well-studied aspects as well as points out the directions for future research in this domain."
-    },
-    {
-      "category": "PBF",
-      "title": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83% - Fidelity Investments",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGxnS2phLUdFYS1qakZaRFJjZ2lxSGVrZVk0b2t5TjBUdEJoMTZ3bWRidXA2WnlTS1pIQURsNkV0dElpWmtkNTBNU2JteExudFlLX1MwQ0FGM3Y1N2h6S1loY0lFX0gyZWxrY2lSTXNqMVVsRlpFc1VWZGp0YzJRWEZGUGZfZURpaVRkT1d3?oc=5",
-      "date": "Tue, 08 Dec 2026 16:15:01 GMT",
-      "source": "Fidelity Investments",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83%    Fidelity Investments"
     },
     {
       "category": "PBF",
