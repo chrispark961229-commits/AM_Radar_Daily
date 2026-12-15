@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T23:57:04.985266+00:00",
+  "updated": "2026-12-15T00:07:09.720097+00:00",
   "errors": [],
   "items": [
     {
@@ -22,21 +22,21 @@
     },
     {
       "category": "DED·WAAM",
-      "title": "Review maps seven additive routes toward industrial aluminum alloy adoption - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVENhZmZndVRZVjYwQXktRk9sTmhERXZiNFREaGRiYXV0Wm9IZVNmeVgyWVpsejhxcFZYa01PN0JxazU1NVlNdmpPMUJ4MGJ1emhGNjhJQmR2ck9lWE5SdWt6SU9MLVFkMkE3cTdiYlR3b1ZSX2JXUDBVVUk3bXZwRnhybXlmSXk2SXN5TkQ0bkFQbnQ3UlQzeUhkYVdtNkwwWnc?oc=5",
-      "date": "Thu, 10 Dec 2026 00:40:26 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Review maps seven additive routes toward industrial aluminum alloy adoption    Bioengineer.org"
-    },
-    {
-      "category": "DED·WAAM",
       "title": "Brembo Starts Production of Greentell Coated Brake Discs for BMW Group - The BRAKE Report",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aS3NKeGY3ZGctM25iSHUwdVZVQS1lSkZRTThkME90ZUs1V1NUSUxBNlBidlZqTGJyb0ZlR0xHS2l2bjJXbmVOMmR2ZTRMaFNSVm1hU015ZVN4aUthdGFIXzlmbExvM0paaHJwb0xPWlluM19TdDRkSVVfTGY?oc=5",
       "date": "Wed, 09 Dec 2026 12:04:54 GMT",
       "source": "The BRAKE Report",
       "kind": "뉴스·기관 발표",
       "evidence": "Brembo Starts Production of Greentell Coated Brake Discs for BMW Group    The BRAKE Report"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Review maps seven additive routes toward industrial aluminum alloy adoption - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVENhZmZndVRZVjYwQXktRk9sTmhERXZiNFREaGRiYXV0Wm9IZVNmeVgyWVpsejhxcFZYa01PN0JxazU1NVlNdmpPMUJ4MGJ1emhGNjhJQmR2ck9lWE5SdWt6SU9MLVFkMkE3cTdiYlR3b1ZSX2JXUDBVVUk3bXZwRnhybXlmSXk2SXN5TkQ0bkFQbnQ3UlQzeUhkYVdtNkwwWnc?oc=5",
+      "date": "Thu, 10 Dec 2026 00:40:26 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Review maps seven additive routes toward industrial aluminum alloy adoption    Bioengineer.org"
     },
     {
       "category": "DED·WAAM",
@@ -49,12 +49,12 @@
     },
     {
       "category": "DED·WAAM",
-      "title": "ABB Robotics and Meltio Enable Decentralized Spare Parts Production Using Metal 3D Printing - 3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmJheUgxdkRTQTlNWUN6cWZUMzNlR2p3TFNUeGdkaFZqUEpKODQtbXJuWmZ6OTBtNkRkNUQ3X0JwenhNX1luZ1o5aGFtcGZZNjJodTR2ZFl4dmlmSXp3YzdraDA1M2VQMGlFWjM1b0FWSzRKdkZCc0FuWk5ob0pxdzdLMnR0WmEyQk1yaFd6MHhUZ25mTEhibW1DUUVRX3RXMlZmbkdlVFVXaWxtTXpDWGxrSExmQ3RtbG1FMjFoTG9QS2NjcWNQRy1kRHpVcnc?oc=5",
-      "date": "Thu, 10 Dec 2026 19:54:58 GMT",
-      "source": "3Druck.com",
+      "title": "Additive manufacturing by advanced beam shaping - Open Access Government",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLTloeXJnbWpFdjRuUXh4SzBVZzhRZ3lPWlh3YzFrMFlkLUxhUW5kUjhrZThVeGRCRzB1LXJTcVk1cnhleFozQzk3QUtXczZOcHNFSjlCNmpsMWl4U2pvTGdrbWNWWFlKTk9lcmxUYXFON3FiOUFlRzJvejlhTU5YV0FWNjRUTmVhZVRpNkUtMmRIQk5zR3hseHhZLVVFRFNwOFE?oc=5",
+      "date": "Mon, 14 Dec 2026 14:35:15 GMT",
+      "source": "Open Access Government",
       "kind": "뉴스·기관 발표",
-      "evidence": "ABB Robotics and Meltio Enable Decentralized Spare Parts Production Using Metal 3D Printing    3Druck.com"
+      "evidence": "Additive manufacturing by advanced beam shaping    Open Access Government"
     },
     {
       "category": "DED·WAAM",
@@ -238,21 +238,12 @@
     },
     {
       "category": "PBF",
-      "title": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DdE1pUWNLWWNLQTQ0aDZZODhuWXVySVc0X3JYRnU0T1haWVZQc2xrOUFxRElRbDdvNlA5VXU0Tk5NMUtzSkFIVjJrZWh3a1dOS2ZGY0pQRUFkUnNzUkRYWE5ONEI?oc=5",
-      "date": "Tue, 08 Dec 2026 00:42:11 GMT",
-      "source": "Nature",
+      "title": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar - All3DP",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2FqQjhrRW9HYm1FdGdxVWZwQmplaEdNVFBfNWR6RXVUVUtxcWpTV1NzR1kyYXFUUGhQa2tBWGEwazctdTRkb3BYWms2dkk5UEs5TjhGWTNzOXZxakpGVHhjbFVqZmYyS3ZFYnBDXzBWZ2w4ZWhNTWxsSk9oVVpRbFlub2RTcmx6VmhPbF9sbHNjY2xfdzJMTktydnFaTmNDeVVIZDJmOG9uQThRTHNORUNiRVl5VTZQeWthWFNwU0Y4OU9NNVE?oc=5",
+      "date": "Tue, 08 Dec 2026 16:25:29 GMT",
+      "source": "All3DP",
       "kind": "뉴스·기관 발표",
-      "evidence": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion    Nature"
-    },
-    {
-      "category": "PBF",
-      "title": "Atlantic XL demonstrates metal AM for digital marine spare parts - Metal Additive Manufacturing magazine",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh1M050a1JWa1UyMmFZdU1LMmJ5ZHdlckdmY2x5NTFmdkxkaXNCM3hDT0FpVnRsemxPNnZkOTZNOXNPZE91WXItRWpTbVNWTWwwd29YQUJsY1lMWkQ1d0FXbzdIaXFackIxeHdOZ3FFTnd2djVHczdXM0lDSVdzN0lLV0tHR05Yb1VkbktGeURURTZa?oc=5",
-      "date": "Thu, 10 Dec 2026 15:23:24 GMT",
-      "source": "Metal Additive Manufacturing magazine",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Atlantic XL demonstrates metal AM for digital marine spare parts    Metal Additive Manufacturing magazine"
+      "evidence": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar    All3DP"
     },
     {
       "category": "PBF",
@@ -265,21 +256,21 @@
     },
     {
       "category": "PBF",
-      "title": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar - All3DP",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2FqQjhrRW9HYm1FdGdxVWZwQmplaEdNVFBfNWR6RXVUVUtxcWpTV1NzR1kyYXFUUGhQa2tBWGEwazctdTRkb3BYWms2dkk5UEs5TjhGWTNzOXZxakpGVHhjbFVqZmYyS3ZFYnBDXzBWZ2w4ZWhNTWxsSk9oVVpRbFlub2RTcmx6VmhPbF9sbHNjY2xfdzJMTktydnFaTmNDeVVIZDJmOG9uQThRTHNORUNiRVl5VTZQeWthWFNwU0Y4OU9NNVE?oc=5",
-      "date": "Tue, 08 Dec 2026 16:25:29 GMT",
-      "source": "All3DP",
+      "title": "Atlantic XL demonstrates metal AM for digital marine spare parts - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh1M050a1JWa1UyMmFZdU1LMmJ5ZHdlckdmY2x5NTFmdkxkaXNCM3hDT0FpVnRsemxPNnZkOTZNOXNPZE91WXItRWpTbVNWTWwwd29YQUJsY1lMWkQ1d0FXbzdIaXFackIxeHdOZ3FFTnd2djVHczdXM0lDSVdzN0lLV0tHR05Yb1VkbktGeURURTZa?oc=5",
+      "date": "Thu, 10 Dec 2026 15:23:24 GMT",
+      "source": "Metal Additive Manufacturing magazine",
       "kind": "뉴스·기관 발표",
-      "evidence": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar    All3DP"
+      "evidence": "Atlantic XL demonstrates metal AM for digital marine spare parts    Metal Additive Manufacturing magazine"
     },
     {
       "category": "PBF",
-      "title": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83% - Fidelity Investments",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGxnS2phLUdFYS1qakZaRFJjZ2lxSGVrZVk0b2t5TjBUdEJoMTZ3bWRidXA2WnlTS1pIQURsNkV0dElpWmtkNTBNU2JteExudFlLX1MwQ0FGM3Y1N2h6S1loY0lFX0gyZWxrY2lSTXNqMVVsRlpFc1VWZGp0YzJRWEZGUGZfZURpaVRkT1d3?oc=5",
-      "date": "Tue, 08 Dec 2026 16:15:01 GMT",
-      "source": "Fidelity Investments",
+      "title": "Fardan receives Mechanical Engineering's first Outstanding PhD Thesis Award - Chalmers tekniska högskola",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nOWt0MnV2SlZUdUZuLUZyMHpnakJSWDBIenhfUW5LaE03SlV6bU9qdTBjc1VSVjhUbkdTLVZ2QWVmc3hVQXkwd2Fhd28wLWJHcXVUQlZMMkhORzhvbUVuUFo5NHRkWkxybEx0Wno1VlQyREE?oc=5",
+      "date": "Fri, 11 Dec 2026 14:00:00 GMT",
+      "source": "Chalmers tekniska högskola",
       "kind": "뉴스·기관 발표",
-      "evidence": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83%    Fidelity Investments"
+      "evidence": "Fardan receives Mechanical Engineering's first Outstanding PhD Thesis Award    Chalmers tekniska högskola"
     },
     {
       "category": "PBF",
@@ -301,12 +292,12 @@
     },
     {
       "category": "PBF",
-      "title": "Tekna and Safran secure metal powders for series additive manufacturing - Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEdpSFpjWXE3ZkhYQXRES0lGUWczX01kSzZuQWxwbzQzZ0hRaW5ncHlOczcwZkVuVGUzRHduQmN2OWVoRk9LaVBaQlc5eDRWMVBWTXhfbnlWNTJveXVIS0J6b2FWUGpOSkFzNTVVNW53UEJLcURRdU1LdFRGaHdkQTBLbDZWZ2dVVmF5OFllNWxacFZVS1ZyYU5vMlEtdlcwbEMwLXJWN2lWcWVyOVoyZ1Nn?oc=5",
-      "date": "Mon, 07 Dec 2026 16:15:12 GMT",
-      "source": "Foro3D",
+      "title": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNW5OTUd3NmY5VzBSX281UmpEOV9kM2ZnLXV2eERJa1paOUFGeUxZUnVzU01XTGd1dkg5YVhRMUlEb0I1RHpUWXlVY01aVVlJX1NhV3M0MFhKd1ZsbDZraUJQdGw4eFo1eUJoU1FZWU1Gc0VvclpkY1EtVGlKVVh0c2g0eHZjWUtoTVRDajZPWUtrQQ?oc=5",
+      "date": "Mon, 14 Dec 2026 18:26:05 GMT",
+      "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
-      "evidence": "Tekna and Safran secure metal powders for series additive manufacturing    Foro3D"
+      "evidence": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide    Bioengineer.org"
     },
     {
       "category": "PBF",
@@ -391,12 +382,30 @@
     },
     {
       "category": "FDM",
+      "title": "Three-dimensional printed structures to replicate biomechanical behavior of proximal femur cancellous bone - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTVBoVmtndU9xNWd4UTVKaEdIY0RUZ2l2YnBpVHJmeDJiZGxzWllRRHIxdGJPZXFFWURjVi1PU0gzeWxZbGZ5VXRmOEpkQ2hkRnJFRFFOUEpCSjBnVmRqUGxDdEJFSFFrTktSdU1Sc2pKRFZEX2dsd2FoZXNpQmcxS0c4cVlOVmpmc2VSTDVoSjhydTBqeGFhX1JxYzdTTjlrSjFWcWxULXM0dWQ0dlBtdFJNdGNiT0R6YU9ZMEhKR0ZtSVFaX2Nob3BNNA?oc=5",
+      "date": "Mon, 14 Dec 2026 19:30:10 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Three-dimensional printed structures to replicate biomechanical behavior of proximal femur cancellous bone    Bioengineer.org"
+    },
+    {
+      "category": "FDM",
       "title": "Decentralized PET Bottle Recycling Averages 51.9% Filament Yield in Feasibility Study - Bioengineer.org",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTi1IX3ZEcktpaXpHNGpESVBzVTV4OWRCQWs3a2dtWUpGUWVuZ0hKYmgta1pmWFBBV3pzbExUTDl1SEpRelVTQ2UtTm80SnJtcDd3SV9RMzlBd1I0M0RJRlNXZjJUMHVIOXZ6QWJXTkVYSHJpdkVTYldfS1hLOHg1VzJsVlp0Y3dSdUNFam5oN2JzNzVtZ3VIY25ZRGhGVXBvdG0xVjhSVVA5YWpzN3c?oc=5",
       "date": "Wed, 09 Dec 2026 07:56:37 GMT",
       "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
       "evidence": "Decentralized PET Bottle Recycling Averages 51.9% Filament Yield in Feasibility Study    Bioengineer.org"
+    },
+    {
+      "category": "FDM",
+      "title": "Moisture-Responsive Printed Strips Retained in Rabbit Stomachs for Four Hours - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1pyT2s5Ul9zWjVON0p6WVdWQUJLdVJYYVlPT2lCM0JkTFdxbkZHYWxaVVpiMXpzbFJNVUd0RmlxUWVFWld3NHR3ZS1iTUhjZGFUbDhxQzVlOFdiTVhZQ1ZLNFpRWDRBMnVuSTFZb1UzRjRJQk53VjBoNlh0dnBMcXRTZ3RDUnVKOWhzOVlRQ2FaejlmU21nNW9iSGxWdDN1YS11OQ?oc=5",
+      "date": "Mon, 14 Dec 2026 08:49:01 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Moisture-Responsive Printed Strips Retained in Rabbit Stomachs for Four Hours    Bioengineer.org"
     },
     {
       "category": "FDM",
@@ -487,6 +496,15 @@
       "source": "Design World",
       "kind": "뉴스·기관 발표",
       "evidence": "When additive manufacturing focuses on the tool, and not the finished part    Design World"
+    },
+    {
+      "category": "SLA",
+      "title": "This Machine Offers Full-Color, Large-Format, High-Detail 3D Printing at a Low Price - Hackster.io",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODdLOWZUVGE1REFrM3lSN1lhREhLWG56TnhXd2dRWnBwVEhCUzMyUk5aNkZ2cmJ0bUt4OGJnU0Z0dDkyYks5WV9BelFjWjBMVEpSSFg1LWdNWjQ2TXlEU21aMTNBNEdSb3FqYmZzd2p2dGlneGxrcU0wbmxUSGFMUUJBMWZ0TmV3RmpielhCSFppS1BmVWNDc08wTkFSbkRnUFJzUHcwX2tMelpUb3Z1enJvcl9PRUY2WDZ3NWFzNUc5QQ?oc=5",
+      "date": "Mon, 14 Dec 2026 20:31:17 GMT",
+      "source": "Hackster.io",
+      "kind": "뉴스·기관 발표",
+      "evidence": "This Machine Offers Full-Color, Large-Format, High-Detail 3D Printing at a Low Price    Hackster.io"
     },
     {
       "category": "SLA",
@@ -589,6 +607,15 @@
     },
     {
       "category": "기타 소식",
+      "title": "Designing for Inspectability in Additive Manufacturing - Quality Magazine",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1R1UjdIYUM1ckJxd01MV05oSzZLcE5EWW5ielJlTkNRVmZqQTU2UUxqalg0NElfc1EwYkdTaGRuQWNBdmd3REl0N2N1akE4MkplMUxodWZCYXR2YXlzRmpBX2g3Z3BoNzZscUJkY2VmbkpTd0xncnJCc1Q2QXF5ZU4zdDFNTjRJTUh6TTlreDhiNVZRV1NoVS1mNUN4UQ?oc=5",
+      "date": "Mon, 14 Dec 2026 05:00:00 GMT",
+      "source": "Quality Magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Designing for Inspectability in Additive Manufacturing    Quality Magazine"
+    },
+    {
+      "category": "기타 소식",
       "title": "VAR fabric chemically anchored onto covalently multi-modified carbon nanotubes with improved ultraviolet-shielding and antibacterial properties",
       "url": "https://doi.org/10.1039/d6nr03364d",
       "date": "2027-01-01",
@@ -658,6 +685,42 @@
       "source": "Sustainable Food Technology",
       "kind": "논문·연구자료",
       "evidence": "Plastics account for more than 40% of global packaging material consumption, causing considerable environmental damage and depletion of fossil fuels."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "ABB Robotics and Meltio Enable Decentralized Spare Parts Production Using Metal 3D Printing - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmJheUgxdkRTQTlNWUN6cWZUMzNlR2p3TFNUeGdkaFZqUEpKODQtbXJuWmZ6OTBtNkRkNUQ3X0JwenhNX1luZ1o5aGFtcGZZNjJodTR2ZFl4dmlmSXp3YzdraDA1M2VQMGlFWjM1b0FWSzRKdkZCc0FuWk5ob0pxdzdLMnR0WmEyQk1yaFd6MHhUZ25mTEhibW1DUUVRX3RXMlZmbkdlVFVXaWxtTXpDWGxrSExmQ3RtbG1FMjFoTG9QS2NjcWNQRy1kRHpVcnc?oc=5",
+      "date": "Thu, 10 Dec 2026 19:54:58 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "ABB Robotics and Meltio Enable Decentralized Spare Parts Production Using Metal 3D Printing    3Druck.com"
+    },
+    {
+      "category": "PBF",
+      "title": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DdE1pUWNLWWNLQTQ0aDZZODhuWXVySVc0X3JYRnU0T1haWVZQc2xrOUFxRElRbDdvNlA5VXU0Tk5NMUtzSkFIVjJrZWh3a1dOS2ZGY0pQRUFkUnNzUkRYWE5ONEI?oc=5",
+      "date": "Tue, 08 Dec 2026 00:42:11 GMT",
+      "source": "Nature",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Melt pool morphology as a link between porosity, vertical surface roughness, and microstructure in laser powder bed fusion    Nature"
+    },
+    {
+      "category": "PBF",
+      "title": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83% - Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGxnS2phLUdFYS1qakZaRFJjZ2lxSGVrZVk0b2t5TjBUdEJoMTZ3bWRidXA2WnlTS1pIQURsNkV0dElpWmtkNTBNU2JteExudFlLX1MwQ0FGM3Y1N2h6S1loY0lFX0gyZWxrY2lSTXNqMVVsRlpFc1VWZGp0YzJRWEZGUGZfZURpaVRkT1d3?oc=5",
+      "date": "Tue, 08 Dec 2026 16:15:01 GMT",
+      "source": "Fidelity Investments",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Additive Manufacturing Market to Hit USD 73.1 Billion by 2034 as Pentagon AM Budget Jumps 83%    Fidelity Investments"
+    },
+    {
+      "category": "PBF",
+      "title": "Tekna and Safran secure metal powders for series additive manufacturing - Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEdpSFpjWXE3ZkhYQXRES0lGUWczX01kSzZuQWxwbzQzZ0hRaW5ncHlOczcwZkVuVGUzRHduQmN2OWVoRk9LaVBaQlc5eDRWMVBWTXhfbnlWNTJveXVIS0J6b2FWUGpOSkFzNTVVNW53UEJLcURRdU1LdFRGaHdkQTBLbDZWZ2dVVmF5OFllNWxacFZVS1ZyYU5vMlEtdlcwbEMwLXJWN2lWcWVyOVoyZ1Nn?oc=5",
+      "date": "Mon, 07 Dec 2026 16:15:12 GMT",
+      "source": "Foro3D",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Tekna and Safran secure metal powders for series additive manufacturing    Foro3D"
     },
     {
       "category": "DED·WAAM",
