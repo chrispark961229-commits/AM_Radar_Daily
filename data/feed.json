@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:07:09.720097+00:00",
+  "updated": "2026-12-16T00:12:23.096524+00:00",
   "errors": [],
   "items": [
     {
@@ -19,15 +19,6 @@
       "source": "Automotive News",
       "kind": "뉴스·기관 발표",
       "evidence": "BMW becomes 2nd customer for Brembo’s Euro 7-ready brake discs    Automotive News"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "Brembo Starts Production of Greentell Coated Brake Discs for BMW Group - The BRAKE Report",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aS3NKeGY3ZGctM25iSHUwdVZVQS1lSkZRTThkME90ZUs1V1NUSUxBNlBidlZqTGJyb0ZlR0xHS2l2bjJXbmVOMmR2ZTRMaFNSVm1hU015ZVN4aUthdGFIXzlmbExvM0paaHJwb0xPWlluM19TdDRkSVVfTGY?oc=5",
-      "date": "Wed, 09 Dec 2026 12:04:54 GMT",
-      "source": "The BRAKE Report",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Brembo Starts Production of Greentell Coated Brake Discs for BMW Group    The BRAKE Report"
     },
     {
       "category": "DED·WAAM",
@@ -55,6 +46,24 @@
       "source": "Open Access Government",
       "kind": "뉴스·기관 발표",
       "evidence": "Additive manufacturing by advanced beam shaping    Open Access Government"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Meltio launch US-built version of its DED Cell - develop3d",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRGZGMVdqUE10QWF2RXhoM01PNHZWY2ExaVBGdE1OYUZqdXhva2RhclFWVTdoc05ReTVFVVBxSDRZM01iVTBqT2hwWWdnWElKc3UtbURhNWp2TDNsRUZsS0tFU2dodWowS1lNMmJ4ejdFeVVsNDJ6VGdud0pNVVdZeVVIWUM4d0k?oc=5",
+      "date": "Tue, 15 Dec 2026 15:44:00 GMT",
+      "source": "develop3d",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Meltio launch US-built version of its DED Cell    develop3d"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "NASA seeks hybrid metal AM technologies for large aerospace components - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0V4RnAtUGZ6Z0pzcUUxSGxoOTZaTXFqb2VRNW9icWlPcWtHQnBiZXN0aXNyRUpiY0VaU1BSQ0NzaHR3cXQxTm9lQWRrZWdMZ2lVM0xuN3oyWlNPZlBnRm9DZWZBYUphTno0N3BPY0FHRmU5S3JBZzRtMmgtMm9TTmlybG5hZngyYVFYdU8zZHdmTUUxdFBEZmgycHU?oc=5",
+      "date": "Tue, 15 Dec 2026 16:04:41 GMT",
+      "source": "Metal Additive Manufacturing magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "NASA seeks hybrid metal AM technologies for large aerospace components    Metal Additive Manufacturing magazine"
     },
     {
       "category": "DED·WAAM",
@@ -238,30 +247,12 @@
     },
     {
       "category": "PBF",
-      "title": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar - All3DP",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2FqQjhrRW9HYm1FdGdxVWZwQmplaEdNVFBfNWR6RXVUVUtxcWpTV1NzR1kyYXFUUGhQa2tBWGEwazctdTRkb3BYWms2dkk5UEs5TjhGWTNzOXZxakpGVHhjbFVqZmYyS3ZFYnBDXzBWZ2w4ZWhNTWxsSk9oVVpRbFlub2RTcmx6VmhPbF9sbHNjY2xfdzJMTktydnFaTmNDeVVIZDJmOG9uQThRTHNORUNiRVl5VTZQeWthWFNwU0Y4OU9NNVE?oc=5",
-      "date": "Tue, 08 Dec 2026 16:25:29 GMT",
-      "source": "All3DP",
+      "title": "Materialise CEO points to locally tailored material properties as the AM trend of 2027 - VoxelMatters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUJLcDBRYTFNVEVsUHBmVzF5Z1VvUEdzRUwwS1Z5MlRhMkUwdVd5MlYza1hkM0E4UHFFMjk4MlBpVl8zMHJIMGNsczEtc21uSGY2UmU0NEtfY0d1SWw3bnVWSUw0RDZiSTFHOTlaaEdyeG5uNE5IMkhuODVJa2JWYTF1VHl2WU96ckhjZ1J1dDZSTS11aU5IZjBqZFBUVmVKRTVLTFZISW1VUGRDZXI4YXNpOC1tTmPSAbwBQVVfeXFMT1RZZU8wMm95ZS10bjRRZkpjWl9sU0RfUkFPVUxsSG9tQjFxcFRkbnNvM0NKWjkydDNLcTl6SjI3cEhHYS1yY1dVanFUTjBHZjVWR1VkNHZ2TTdTblJDZ3hicDhaX0RZWmZoZTFLRndiN1ExNXdOTmRudG5sV3gxdWtNQ0ppcXlqbmNsODdyVThBR2kzSDFKbm9STGg1WkZndUpoWDVVMUltZ3lrdkhuOTdfYlI4cEpqSkZMRVA?oc=5",
+      "date": "Tue, 15 Dec 2026 11:47:18 GMT",
+      "source": "VoxelMatters",
       "kind": "뉴스·기관 발표",
-      "evidence": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar    All3DP"
-    },
-    {
-      "category": "PBF",
-      "title": "Review Links Melt Pool Variability to Flaws in Metal Printing - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbm4wMGJ2d19jVUY2MTVpREg3Vk9yd25BYmlhSGtUODAxVUUzeHVYcDAtX3V6MnBzazZrVG1KbVZuMUphdHdHa3ZMaHRueVRzZFBQeDBLMWlTeW9na3BQbm5UX20wbGN1S1pTbmpHUjNPWHVGWU9TX2Y1eF9YZ01JWDNpSVNzVzRPS0Nqdl8zZw?oc=5",
-      "date": "Sat, 12 Dec 2026 03:23:42 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Review Links Melt Pool Variability to Flaws in Metal Printing    Bioengineer.org"
-    },
-    {
-      "category": "PBF",
-      "title": "Atlantic XL demonstrates metal AM for digital marine spare parts - Metal Additive Manufacturing magazine",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh1M050a1JWa1UyMmFZdU1LMmJ5ZHdlckdmY2x5NTFmdkxkaXNCM3hDT0FpVnRsemxPNnZkOTZNOXNPZE91WXItRWpTbVNWTWwwd29YQUJsY1lMWkQ1d0FXbzdIaXFackIxeHdOZ3FFTnd2djVHczdXM0lDSVdzN0lLV0tHR05Yb1VkbktGeURURTZa?oc=5",
-      "date": "Thu, 10 Dec 2026 15:23:24 GMT",
-      "source": "Metal Additive Manufacturing magazine",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Atlantic XL demonstrates metal AM for digital marine spare parts    Metal Additive Manufacturing magazine"
+      "evidence": "Materialise CEO points to locally tailored material properties as the AM trend of 2027    VoxelMatters"
     },
     {
       "category": "PBF",
@@ -274,21 +265,12 @@
     },
     {
       "category": "PBF",
-      "title": "TRIO Metal plans $882 million metal AM facility for 300 million titanium phone frames annually - Metal Additive Manufacturing magazine",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkx6TUE5MktxX1ByLTFSSkJiM29vM25MSDBoQnl6RmhyVFNUV1hZSVpmeFgtQ3RTOENrNW42aDlXbUx3QzFsOVlpRDg4V1JPNEpfRDN1a2JvM0VhMWh4eVRudHB2YllhQjdUT0s2bE1uazFXOV9oaFNOWHIyc1VuRUZvdVplVmRPc2VOSDNGNEw5aHJVeklsV2tyUllobEVETlUyVFAxdVY4TE1seGlIUjhCaFVnR24tYS1B?oc=5",
-      "date": "Tue, 08 Dec 2026 16:05:43 GMT",
+      "title": "Argonne to model Westinghouse’s additively manufactured nuclear fuel - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOalBEQUxfWllQdm5ESTlORGhOcGJqU3UwbzEzbk5aS0xfdWZmUTdfbENEdEJuM1hqT0tJTnpPVkh2RktSb24tQ3p5NmJYRFliZmZDb05ONEMzUktDdWFqNlJTcVpSMmdUVl9lOFhqaGFNWVVGWFJSeHJmclRfMGRjdmNGbVM0OF9LVG9qY3hldThfYkk0TTVocw?oc=5",
+      "date": "Tue, 15 Dec 2026 15:52:10 GMT",
       "source": "Metal Additive Manufacturing magazine",
       "kind": "뉴스·기관 발표",
-      "evidence": "TRIO Metal plans $882 million metal AM facility for 300 million titanium phone frames annually    Metal Additive Manufacturing magazine"
-    },
-    {
-      "category": "PBF",
-      "title": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUZjLTNyamhvTk44MGppQ19aUFpCUWN6amw4cVVidTVDVmlKUHNNc0RFUmR2ZDVXUEM3QzRfSzRTQjVSOEpYd1c3TGE4QnRhVThmMzJ6Z3FzRnNCWnhTWm5Cbk1JaVdqT1BDUW1JYkRJa2plazhHRGh6SVZPRklBN0pvQ3RjcGdWU2hLWkxuaUdBNEk2WlZfcEZ2S3Myd0czZGdCTVo1ekExRWx5NzN4TUNxRm5VeGdSVUZGME9VMVM0S2tXM3VvSA?oc=5",
-      "date": "Wed, 09 Dec 2026 23:06:42 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles    Bioengineer.org"
+      "evidence": "Argonne to model Westinghouse’s additively manufactured nuclear fuel    Metal Additive Manufacturing magazine"
     },
     {
       "category": "PBF",
@@ -298,6 +280,15 @@
       "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
       "evidence": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide    Bioengineer.org"
+    },
+    {
+      "category": "PBF",
+      "title": "Metal 3D Printing: ADDMAN Expands Its Machine Fleet with 21 Industrial Manufacturing Systems - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNazl3QlFzengtUHBGV2V0S1h0RjlFOGNPOWItZWdmMERNZUhxYzJGQ2pUSnNCeFpMMDFEVW9QMktRVW84ZUg0VXVLSDhveWJsQjJ5NGhoQ0pRdVNSUGV3WFRrUmp6eEJXRno2azNhUk5kRWFOaW4wT201S092MG1LUExOM25kRlZNMzJ1TWxhcmFhSm9fa0dxb3pFeDlxQ0pUM1BJZlZzbVFpVHg2bXktdzdCbzZfc1BjMGRnVTJSUWFBSmFmWlJRTDRHRG5wTEdJYTF5TzdtODQ2UQ?oc=5",
+      "date": "Thu, 10 Dec 2026 20:01:42 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal 3D Printing: ADDMAN Expands Its Machine Fleet with 21 Industrial Manufacturing Systems    3Druck.com"
     },
     {
       "category": "PBF",
@@ -391,6 +382,24 @@
     },
     {
       "category": "FDM",
+      "title": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders) - Hackster.io",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFJYZHEybGtuMV9qWVVzS2hqaXlPcHM2bXREQVpfSUVOdGFIN0JQc2x2MFY3aF9UVFNkVWZZTWZBNEVHVnBteXNZRXRuaGFUZVVJSXNLaFh6czFTNHoyekxXdHlqamZjcWppbm96Tm5jdnZ3RE9UeDZSWHJqeVA2eDJ1dTkzSVF2X1k5R2lucFp5U3lqQlpTdTdMUzAtcHNaZ1U0d25lV1lhejdVV2h1MV9TdFl2dHlyQnRHYk5BX1FBUFNa?oc=5",
+      "date": "Tue, 15 Dec 2026 16:41:35 GMT",
+      "source": "Hackster.io",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders)    Hackster.io"
+    },
+    {
+      "category": "FDM",
+      "title": "Los Alamos used a China-made Bambu 3D printer as Pentagon ban nears - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWxmR2tGdnV6SzVRb1ktWXE1LWZWTTdiQVNzcm1jd1I0cEMyUmY4YzU5Zkt3Qk8zZ0diOENsLTd4RnpWY0tCY1lzNW5aMnpfdXl5b2JuN0plQkp2VmUtUk5XaVJtSVhveUhMMllieFJUTjZtTmlLRTBiR180VTVNQWhLNzBvcURBaUREblRuaGFkdw?oc=5",
+      "date": "Tue, 15 Dec 2026 16:37:04 GMT",
+      "source": "MLQ.ai",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Los Alamos used a China-made Bambu 3D printer as Pentagon ban nears    MLQ.ai"
+    },
+    {
+      "category": "FDM",
       "title": "Decentralized PET Bottle Recycling Averages 51.9% Filament Yield in Feasibility Study - Bioengineer.org",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTi1IX3ZEcktpaXpHNGpESVBzVTV4OWRCQWs3a2dtWUpGUWVuZ0hKYmgta1pmWFBBV3pzbExUTDl1SEpRelVTQ2UtTm80SnJtcDd3SV9RMzlBd1I0M0RJRlNXZjJUMHVIOXZ6QWJXTkVYSHJpdkVTYldfS1hLOHg1VzJsVlp0Y3dSdUNFam5oN2JzNzVtZ3VIY25ZRGhGVXBvdG0xVjhSVVA5YWpzN3c?oc=5",
       "date": "Wed, 09 Dec 2026 07:56:37 GMT",
@@ -436,6 +445,15 @@
     },
     {
       "category": "FDM",
+      "title": "Comparative Feasibility of Fused Filament Fabrication and Photo-Induced Metallization for Self-Sensing Polymeric Components",
+      "url": "https://doi.org/10.1007/978-3-032-37141-6_6",
+      "date": "2027-02-03",
+      "source": "Lecture notes in civil engineering",
+      "kind": "논문·연구자료",
+      "evidence": ""
+    },
+    {
+      "category": "FDM",
       "title": "Investigating Recycling of Fused Filament Fabrication Leftovers as a Sustainable Solution",
       "url": "https://doi.org/10.1007/978-3-032-32865-6_13",
       "date": "2027-02-02",
@@ -463,30 +481,21 @@
     },
     {
       "category": "FDM",
+      "title": "Chemical language models for natural product discovery",
+      "url": "https://doi.org/10.1039/d6np00002a",
+      "date": "2027-01-01",
+      "source": "Natural Product Reports",
+      "kind": "논문·연구자료",
+      "evidence": "Covering: up to 2026Natural products are an important source of medicines, yet their discovery can be a slow and laborious process. The recent development of chemical language models (CLMs), which process string-based molecular representations, is reshaping the field of natural product science. This review provides an overview of the role of CLMs in natural product drug discovery, tracing their evolution from early neural networks to modern large-scale Transformers. We describe how these models accelerate discovery timelines by predicting bioactivity, biosynthetic pathways, and spectral data. Furthermore, we cover their use in proposing novel, natural-product-like scaffolds that expand the computationally explored chemical space. The review also addresses persistent challenges, including the limited availability of natural product data and the need for model interpretability. Finally, we discuss future directions, outlining the current status and prospects for CLM-enabled natural product science."
+    },
+    {
+      "category": "FDM",
       "title": "Modeling and Optimization of Electromagnetic Wave Absorbing Epoxy Nano-Coatings Using an Imitation-Based Algorithm",
       "url": "https://doi.org/10.5829/ije.2027.40.01a.20",
       "date": "2027-01-01",
       "source": "International Journal of Engineering",
       "kind": "논문·연구자료",
       "evidence": "This study investigates the design, processing, and optimization of electromagnetic wave-absorbing nano-coatings based on epoxy matrices reinforced with Al₂O₃, Fe₂O₃, and ZnO nanoparticles. The research focuses on understanding the key parameters influencing microwave absorption and developing multilayer structures capable of minimizing reflection loss over a broad frequency range. Nanoparticles with an average size of 10–100 nm were uniformly incorporated into epoxy resins, and the resulting composites were examined through FTIR, SEM, and vector network analysis. SEM results confirmed strong interfacial adhesion between the matrix and fillers, while FTIR spectra indicated no chemical incompatibility, demonstrating effective hydrogen bonding and stable network formation. Network analyzer measurements in the 8–14 GHz range showed reflection losses of –16.3 dB for Fe₂O₃, –12.8 dB for ZnO, and –18.3 dB for Al₂O₃, corresponding to radar absorption levels of 85%, 77%, and 88%, respectively. To enhance performance, an imitation-based optimization (ISO) algorithm was applied to determine the most efficient multilayer absorber architecture. The optimal configuration, a three-layer epoxy system combining Fe₂O₃, ZnO, and Al₂O₃ nanofillers, achieved a reflection loss of –45 dB, equivalent to approximately 94% microwave absorption. These results highlight the potential of ISO-guided design for engineering advanced radar-absorbing coatings."
-    },
-    {
-      "category": "FDM",
-      "title": "Discovery of electrolyte additives using generative artificial intelligence and dual loop active learning",
-      "url": "https://doi.org/10.1039/d6ta07521e",
-      "date": "2027-01-01",
-      "source": "Journal of Materials Chemistry A",
-      "kind": "논문·연구자료",
-      "evidence": "Lithium metal batteries (LMBs) are promising candidates for next-generation energy storage, but their practical application is hindered by interfacial instability and dendritic lithium growth. Although electrolyte additives are highly effective for..."
-    },
-    {
-      "category": "FDM",
-      "title": "Reductive coupling of ketones and nitriles at a geometrically constrained silanide",
-      "url": "https://doi.org/10.1039/d6qi01961g",
-      "date": "2027-01-01",
-      "source": "Inorganic Chemistry Frontiers",
-      "kind": "논문·연구자료",
-      "evidence": "While silanides ([R3Si-]) are best known for their nucleophilic reactivity, examples have recently been shown to display biphilic reactivity akin to neutral Si(ii) compounds. In this context, we report on the reactivity of silanide [K(18-crown-6)][tmimSi] (tmimH3 = tris(3-methylindol-2-yl)methane) with carbonyl compounds and nitriles. The unusual reductive cross-coupling of a ketone and a nitrile result in the formation of 5-membered silacycles. The ketone and the nitrile coupling partners are each able to form homocoupling products, but at a slower rate. DFT calculations support an Umpolung mechanism involving initial condensation of the ketone and silanide to form an anionic oxasilirane - an analogue of which can be isolated for benzaldehyde - that readily opens at the Si-C bond to insert a nitrile molecule."
     },
     {
       "category": "SLA",
@@ -501,7 +510,7 @@
       "category": "SLA",
       "title": "This Machine Offers Full-Color, Large-Format, High-Detail 3D Printing at a Low Price - Hackster.io",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODdLOWZUVGE1REFrM3lSN1lhREhLWG56TnhXd2dRWnBwVEhCUzMyUk5aNkZ2cmJ0bUt4OGJnU0Z0dDkyYks5WV9BelFjWjBMVEpSSFg1LWdNWjQ2TXlEU21aMTNBNEdSb3FqYmZzd2p2dGlneGxrcU0wbmxUSGFMUUJBMWZ0TmV3RmpielhCSFppS1BmVWNDc08wTkFSbkRnUFJzUHcwX2tMelpUb3Z1enJvcl9PRUY2WDZ3NWFzNUc5QQ?oc=5",
-      "date": "Mon, 14 Dec 2026 20:31:17 GMT",
+      "date": "Mon, 14 Dec 2026 20:31:24 GMT",
       "source": "Hackster.io",
       "kind": "뉴스·기관 발표",
       "evidence": "This Machine Offers Full-Color, Large-Format, High-Detail 3D Printing at a Low Price    Hackster.io"
@@ -628,7 +637,7 @@
       "title": "Transformer-Enhanced Actor-Critic Reinforcement Learning for Simulation-Based Autonomous Spot-Welding Control of Robotic Manipulators",
       "url": "https://doi.org/10.32604/cmc.2026.088246",
       "date": "2027-01-01",
-      "source": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "source": "Computers, Materials & Continua",
       "kind": "논문·연구자료",
       "evidence": "This study presents a Transformer-Enhanced Actor-Critic Reinforcement Learning framework for simulation-based control of sequential robotic spot-welding tasks. The method couples a shared temporal encoder with deterministic actor-critic learning, auxiliary safety and process-quality outputs, and a multi-objective reward for position, force, smoothness, energy, time, collision, and safety objectives. In the reported simulations against Proximal Policy Optimization (PPO), Deep Deterministic Policy Gradient (DDPG), and Twin Delayed Deep Deterministic Policy Gradient (TD3), the proposed configuration reached an average reward of 1268.9, a task success rate of 98.8%, a positioning error of 0.96 mm, a contact-force Root Mean Squared Error (RMSE) of 24.3 N, and a simulation-derived process-quality proxy of 0.94. A controlled 2 × 2 ablation separates the effects of the temporal encoder and reward formulation; both factors improve the descriptive metrics, although their interaction is sub-additive for several outcomes. The available record does not contain raw multi-seed data, authenticated physical trials, complete implementation hyperparameters, or instrumented latency and memory logs. Accordingly, no inferential-significance, metallurgical weld-quality, real-time, or hardware-feasibility claim is made. The contribution is therefore a simulation-based sequence-aware control formulation whose physical deployment requires independently documented validation."
     },
@@ -664,7 +673,7 @@
       "title": "HBMO-RAS: A Hybrid Bio-Inspired and ML-Augmented Optimization Framework for URLLC-Grade Resource Allocation in 6G Digital Twin-Enabled IIoT",
       "url": "https://doi.org/10.32604/cmc.2026.086903",
       "date": "2027-01-01",
-      "source": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "source": "Computers, Materials & Continua",
       "kind": "논문·연구자료",
       "evidence": "Digital Twin-enabled Industrial Internet of Things (IIoT) systems require reliable and low-latency resource allocation under changing network conditions. However, existing Deep Reinforcement Learning-based schedulers often involve slow convergence, high runtime cost, and repeated online training. To address these limitations, this work proposes Hybrid Bird Mating Optimization-Based Resource Allocation (HBMO-RAS), a communication-aware resource allocation framework that combines Bird Mating Optimization (BMO), Differential Evolution, Graph Neural Network (GNN)-based topology prediction, and reinforcement learning-guided mutation control. The main contribution is a hybrid cross-layer optimization approach that jointly considers intra-gateway latency, inter-gateway signalling overhead, topology reliability, and gateway load fairness. The trained machine-learning modules are used only for inference during deployment, which avoids online retraining and supports lightweight edge execution. The framework was evaluated using an Network Simulator 3 (NS-3) and Python co-simulation environment with dynamic IIoT topologies containing 100–500 nodes. HBMO-RAS achieved an average latency of 0.84 ms, signalling overhead of 63.4 KB/s, a Jain’s fairness index of 0.94, and 95.7% Ultra-Reliable Low-Latency Communication (URLLC) compliance. It converged in 790 iterations, representing a 53% reduction compared with standalone BMO, and reduced latency by 45% compared with the Deep Q-Network (DQN) scheduler. The framework also maintained stable operation under 20% topology disruption and produced resource-allocation decisions with less than 2 ms inference time on an edge platform."
     },
@@ -685,6 +694,78 @@
       "source": "Sustainable Food Technology",
       "kind": "논문·연구자료",
       "evidence": "Plastics account for more than 40% of global packaging material consumption, causing considerable environmental damage and depletion of fossil fuels."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Brembo Starts Production of Greentell Coated Brake Discs for BMW Group - The BRAKE Report",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aS3NKeGY3ZGctM25iSHUwdVZVQS1lSkZRTThkME90ZUs1V1NUSUxBNlBidlZqTGJyb0ZlR0xHS2l2bjJXbmVOMmR2ZTRMaFNSVm1hU015ZVN4aUthdGFIXzlmbExvM0paaHJwb0xPWlluM19TdDRkSVVfTGY?oc=5",
+      "date": "Wed, 09 Dec 2026 12:04:54 GMT",
+      "source": "The BRAKE Report",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Brembo Starts Production of Greentell Coated Brake Discs for BMW Group    The BRAKE Report"
+    },
+    {
+      "category": "PBF",
+      "title": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar - All3DP",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2FqQjhrRW9HYm1FdGdxVWZwQmplaEdNVFBfNWR6RXVUVUtxcWpTV1NzR1kyYXFUUGhQa2tBWGEwazctdTRkb3BYWms2dkk5UEs5TjhGWTNzOXZxakpGVHhjbFVqZmYyS3ZFYnBDXzBWZ2w4ZWhNTWxsSk9oVVpRbFlub2RTcmx6VmhPbF9sbHNjY2xfdzJMTktydnFaTmNDeVVIZDJmOG9uQThRTHNORUNiRVl5VTZQeWthWFNwU0Y4OU9NNVE?oc=5",
+      "date": "Tue, 08 Dec 2026 16:25:29 GMT",
+      "source": "All3DP",
+      "kind": "뉴스·기관 발표",
+      "evidence": "SnowX SnowPod Desktop Metal 3D Printer Hits Kickstarter at $5,299 – 316L Steel Prints for Cents On the Dollar    All3DP"
+    },
+    {
+      "category": "PBF",
+      "title": "Review Links Melt Pool Variability to Flaws in Metal Printing - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbm4wMGJ2d19jVUY2MTVpREg3Vk9yd25BYmlhSGtUODAxVUUzeHVYcDAtX3V6MnBzazZrVG1KbVZuMUphdHdHa3ZMaHRueVRzZFBQeDBLMWlTeW9na3BQbm5UX20wbGN1S1pTbmpHUjNPWHVGWU9TX2Y1eF9YZ01JWDNpSVNzVzRPS0Nqdl8zZw?oc=5",
+      "date": "Sat, 12 Dec 2026 03:23:42 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Review Links Melt Pool Variability to Flaws in Metal Printing    Bioengineer.org"
+    },
+    {
+      "category": "PBF",
+      "title": "Atlantic XL demonstrates metal AM for digital marine spare parts - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh1M050a1JWa1UyMmFZdU1LMmJ5ZHdlckdmY2x5NTFmdkxkaXNCM3hDT0FpVnRsemxPNnZkOTZNOXNPZE91WXItRWpTbVNWTWwwd29YQUJsY1lMWkQ1d0FXbzdIaXFackIxeHdOZ3FFTnd2djVHczdXM0lDSVdzN0lLV0tHR05Yb1VkbktGeURURTZa?oc=5",
+      "date": "Thu, 10 Dec 2026 15:23:24 GMT",
+      "source": "Metal Additive Manufacturing magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Atlantic XL demonstrates metal AM for digital marine spare parts    Metal Additive Manufacturing magazine"
+    },
+    {
+      "category": "PBF",
+      "title": "TRIO Metal plans $882 million metal AM facility for 300 million titanium phone frames annually - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkx6TUE5MktxX1ByLTFSSkJiM29vM25MSDBoQnl6RmhyVFNUV1hZSVpmeFgtQ3RTOENrNW42aDlXbUx3QzFsOVlpRDg4V1JPNEpfRDN1a2JvM0VhMWh4eVRudHB2YllhQjdUT0s2bE1uazFXOV9oaFNOWHIyc1VuRUZvdVplVmRPc2VOSDNGNEw5aHJVeklsV2tyUllobEVETlUyVFAxdVY4TE1seGlIUjhCaFVnR24tYS1B?oc=5",
+      "date": "Tue, 08 Dec 2026 16:05:43 GMT",
+      "source": "Metal Additive Manufacturing magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "TRIO Metal plans $882 million metal AM facility for 300 million titanium phone frames annually    Metal Additive Manufacturing magazine"
+    },
+    {
+      "category": "PBF",
+      "title": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUZjLTNyamhvTk44MGppQ19aUFpCUWN6amw4cVVidTVDVmlKUHNNc0RFUmR2ZDVXUEM3QzRfSzRTQjVSOEpYd1c3TGE4QnRhVThmMzJ6Z3FzRnNCWnhTWm5Cbk1JaVdqT1BDUW1JYkRJa2plazhHRGh6SVZPRklBN0pvQ3RjcGdWU2hLWkxuaUdBNEk2WlZfcEZ2S3Myd0czZGdCTVo1ekExRWx5NzN4TUNxRm5VeGdSVUZGME9VMVM0S2tXM3VvSA?oc=5",
+      "date": "Wed, 09 Dec 2026 23:06:42 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Aluminide coating extends 400 °C high-cycle fatigue life of PBF-LB Alloy 699XA to about 10 million cycles    Bioengineer.org"
+    },
+    {
+      "category": "FDM",
+      "title": "Discovery of electrolyte additives using generative artificial intelligence and dual loop active learning",
+      "url": "https://doi.org/10.1039/d6ta07521e",
+      "date": "2027-01-01",
+      "source": "Journal of Materials Chemistry A",
+      "kind": "논문·연구자료",
+      "evidence": "Lithium metal batteries (LMBs) are promising candidates for next-generation energy storage, but their practical application is hindered by interfacial instability and dendritic lithium growth. Although electrolyte additives are highly effective for..."
+    },
+    {
+      "category": "FDM",
+      "title": "Reductive coupling of ketones and nitriles at a geometrically constrained silanide",
+      "url": "https://doi.org/10.1039/d6qi01961g",
+      "date": "2027-01-01",
+      "source": "Inorganic Chemistry Frontiers",
+      "kind": "논문·연구자료",
+      "evidence": "While silanides ([R3Si-]) are best known for their nucleophilic reactivity, examples have recently been shown to display biphilic reactivity akin to neutral Si(ii) compounds. In this context, we report on the reactivity of silanide [K(18-crown-6)][tmimSi] (tmimH3 = tris(3-methylindol-2-yl)methane) with carbonyl compounds and nitriles. The unusual reductive cross-coupling of a ketone and a nitrile result in the formation of 5-membered silacycles. The ketone and the nitrile coupling partners are each able to form homocoupling products, but at a slower rate. DFT calculations support an Umpolung mechanism involving initial condensation of the ketone and silanide to form an anionic oxasilirane - an analogue of which can be isolated for benzaldehyde - that readily opens at the Si-C bond to insert a nitrile molecule."
     },
     {
       "category": "DED·WAAM",
@@ -757,15 +838,6 @@
       "source": "3Druck.com",
       "kind": "뉴스·기관 발표",
       "evidence": "Metal 3D Printing: Australian Research Team Develops Alternatives to Tungsten Carbide Coatings    3Druck.com"
-    },
-    {
-      "category": "PBF",
-      "title": "Metal 3D Printing: ADDMAN Expands Its Machine Fleet with 21 Industrial Manufacturing Systems - 3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNazl3QlFzengtUHBGV2V0S1h0RjlFOGNPOWItZWdmMERNZUhxYzJGQ2pUSnNCeFpMMDFEVW9QMktRVW84ZUg0VXVLSDhveWJsQjJ5NGhoQ0pRdVNSUGV3WFRrUmp6eEJXRno2azNhUk5kRWFOaW4wT201S092MG1LUExOM25kRlZNMzJ1TWxhcmFhSm9fa0dxb3pFeDlxQ0pUM1BJZlZzbVFpVHg2bXktdzdCbzZfc1BjMGRnVTJSUWFBSmFmWlJRTDRHRG5wTEdJYTF5TzdtODQ2UQ?oc=5",
-      "date": "Thu, 10 Dec 2026 20:01:42 GMT",
-      "source": "3Druck.com",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Metal 3D Printing: ADDMAN Expands Its Machine Fleet with 21 Industrial Manufacturing Systems    3Druck.com"
     },
     {
       "category": "PBF",
