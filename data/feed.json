@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:26:43.595644+00:00",
+  "updated": "2026-12-19T23:24:40.707639+00:00",
   "errors": [],
   "items": [
     {
@@ -13,6 +13,15 @@
     },
     {
       "category": "DED·WAAM",
+      "title": "Meltio Introduces US-Assembled Robot Cell for Industrial Metal 3D Printing - Machine Maker",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR0NqUDJzaXNkUFVXaW1mUE1rZTNHMC1vVDdSdklNTjlhaExEcVJlSmFQR25uWjVHRllHU1ZWT3pBTG1majAzZERoTU16UGkxTXMtdkh6QXVMZkg4WXZoR3FVcGpBbUN1YkNfTzJ6NFNVNHNYYzVkYzN3VHAzX0hVUEhvT1NaaXdTMFE2MDZmNWtTVlNlUEgzYm9hVTc5S3JEVnJGZG1qbkk2dEhW?oc=5",
+      "date": "Sat, 19 Dec 2026 06:19:02 GMT",
+      "source": "Machine Maker",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Meltio Introduces US-Assembled Robot Cell for Industrial Metal 3D Printing    Machine Maker"
+    },
+    {
+      "category": "DED·WAAM",
       "title": "Meltio launch US-built version of its DED Cell - develop3d",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRGZGMVdqUE10QWF2RXhoM01PNHZWY2ExaVBGdE1OYUZqdXhva2RhclFWVTdoc05ReTVFVVBxSDRZM01iVTBqT2hwWWdnWElKc3UtbURhNWp2TDNsRUZsS0tFU2dodWowS1lNMmJ4ejdFeVVsNDJ6VGdud0pNVVdZeVVIWUM4d0k?oc=5",
       "date": "Tue, 15 Dec 2026 15:44:00 GMT",
@@ -22,21 +31,12 @@
     },
     {
       "category": "DED·WAAM",
-      "title": "Petrawell installs Meltio Engine Blue system in South Africa - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDNXY3Vmb01CNkNmdDJjQVByX2JJdmVNVnFnSHJPY3o0eTVWUHAtUGRwTXJvb2tGUXNCV3M3Y2ZJVE1sNERPV1Vjc0NnZjcyOGZnTmc5aWNaVGZfU0NrVTN2NWN2cFlRT1RiUXY4MWRvYnh3a1o2U1dtV2lkZnlvMEVJLV9EcktKTVVzMkVqdnk0YnlaZEl2cG5hWkhVWXBxZUhVM2VJa2c4Y0Mxb040bldBMWVGZw?oc=5",
-      "date": "Wed, 16 Dec 2026 16:12:48 GMT",
-      "source": "IndexBox",
+      "title": "Metal 3D Printing: Laser Scanner Corrects Layer Heights in the WAAM Process - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNWJ6VWhBb05OY25lVjVQeU5Od0d1dGxXMENOM2t3UkZJY0NBb19Bd2k2aW5KdlRZN2tpcEphUnh3Uk5CLWtmRHZ3MmczWjRvcG53QzVsYVRpRHR0eGhSVUdSTHoyLTVZaEFuZWhMZ21oLXI5VzR6THNpSEZCcGVYa1llTVM0amhWSE9UUTE2RHR3a3NCcG5tdEN5TnhWWEpqSkJoV293aWVXckNxdWFZMS1aUTE?oc=5",
+      "date": "Fri, 18 Dec 2026 18:46:42 GMT",
+      "source": "3Druck.com",
       "kind": "뉴스·기관 발표",
-      "evidence": "Petrawell installs Meltio Engine Blue system in South Africa - News and Statistics    IndexBox"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "WAAM3D installs a MiniWAAM system at Universiti Teknologi MARA in Malaysia - Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjBTU3FwOVhMY1FXaVpZVXI1bF9HYTU1VndpdXZUYXpJU1BLaEVDc2d6cGtnalRXaXc0Q0hMbmFKWUI1T3hqRFNGeFExWi1hN042cG1YalliM3pVYnQ0eHBQbGlpTGg4eWZ0QlRCVEduWGJaYzlzV2kyRERtN3duNmtiVEYtREZ4UGZwZDVkd1VLeWJQV1FhQTdrVC1oNDYzRnpKZnd4Z1lVQ0o2dlhNdw?oc=5",
-      "date": "Sat, 12 Dec 2026 08:00:00 GMT",
-      "source": "Foro3D",
-      "kind": "뉴스·기관 발표",
-      "evidence": "WAAM3D installs a MiniWAAM system at Universiti Teknologi MARA in Malaysia    Foro3D"
+      "evidence": "Metal 3D Printing: Laser Scanner Corrects Layer Heights in the WAAM Process    3Druck.com"
     },
     {
       "category": "DED·WAAM",
@@ -130,15 +130,6 @@
     },
     {
       "category": "BAAM",
-      "title": "Edge Defence And Hyperion Systems Partner To 3D-Print Sovereign USV Hulls - Ocean News & Technology",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLThDR1pCTHo3WkhZbmlkU1ZXM2JuMlJpV3d0VjROd0dNTXd2ZjF3ZHkwSU12R3N0WEZWWm5WZ1FDNlIxYlYwUENFVVFna3IweFJkbDFWSnlmX0tWV29oTEJyR1VjNXVkOC1lX3B1YWZmQ1hSMXBpMzl1cmFIWGxOWmpuVjBXSkhCc3V5ajlTWXN3MC15ci1DOGRyYXRobkJQQTlleXVXWEY5aXpVVlE?oc=5",
-      "date": "Thu, 17 Dec 2026 14:58:36 GMT",
-      "source": "Ocean News & Technology",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Edge Defence And Hyperion Systems Partner To 3D-Print Sovereign USV Hulls    Ocean News & Technology"
-    },
-    {
-      "category": "BAAM",
       "title": "3D printed airless tires win Popular Science award - 3D Printing Industry",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWVQNC1reUdaZHlMWEFSblo4UmJpV1YtWnRXNDNSOE1acnBkWEJwbUpHX1M1ajQwVFVpVlNSc3k5M0VtRVd1S0RwRUVxLTh1RkJQX0VWU0VycHlnLVlJVk1KQzJtSWUxZ09vbUU3enh6Z0o5b2x2ekFYeWM5Qm1rY3hfVGFudkN3TnJsYUpUUzRSLWJtaWkxZU5R?oc=5",
       "date": "Thu, 17 Dec 2026 11:01:17 GMT",
@@ -211,6 +202,15 @@
     },
     {
       "category": "BAAM",
+      "title": "Steel Fiber Reinforced Concrete: A Review of Mechanical Properties and Durability",
+      "url": "https://doi.org/10.32604/sdhm.2026.085978",
+      "date": "2027-01-01",
+      "source": "Structural durability & health monitoring",
+      "kind": "논문·연구자료",
+      "evidence": "Steel fiber reinforced concrete (SFRC) has gained extensive attention for its superior crack resistance, toughness, and post-cracking residual capacity. This review provides a comprehensive synthesis of SFRC research covering mechanical properties, fiber–matrix interface bond, durability, structural member behavior, novel materials, and predictive modeling. At the material level, steel fibers improve flexural and tensile behavior most significantly (60%–120%), moderately enhance shear, and contribute limitedly to compressive strength, where their core value lies in converting brittle failure to ductile crushing. The fiber–matrix interface, governed by chemical adhesion, friction, and mechanical anchorage, serves as the critical bridge between micro-mechanisms and macro-performance. SFRC durability exhibits a pronounced dual character—an optimal fiber content (0.5%–2.0%) exists beyond which excessive interfacial transition zones accelerate deterioration. At the member level, fibers enable the transition from brittle shear to ductile flexure in beams and produce synergistic gains with external confinement in columns. Emerging frontiers including recycled steel fibers, UHPFRC, fiber orientation control, multiscale constitutive models, and machine learning prediction are critically reviewed. Key research gaps in thin-walled shells, multi-field coupled durability, and life-cycle validation of recycled SFRC are identified."
+    },
+    {
+      "category": "BAAM",
       "title": "Unraveling the molecular mechanism of formation temperature mediated SEI evolution from solvation sheath to electrochemical performance",
       "url": "https://doi.org/10.1039/d6im00249h",
       "date": "2027-01-01",
@@ -235,24 +235,6 @@
       "source": "Ofioliti",
       "kind": "논문·연구자료",
       "evidence": "In Alpine Corsica, the Upper Units consist of weakly metamorphosed Middle to Late Jurassic ophiolites and their Late Jurassic to Late Cretaceous sedimentary covers. The Navaccia Unit in the Balagne area is one of the best preserved within the Upper Units. It is characterized by a sequence of pillow lava basalts, which is at least 700-800 m thick, which occurs at the top of an oceanic basement, consisting of serpentinized peridotites and gabbros, topped by ophiolitic breccias. This sequence of pillow lavas features dolerite sills as well levels of radiolarites and continental-derived silty sandstones and siltstones. Geochemically, the Navaccia pillow lavas are mainly tholeiitic basalts with minor basaltic andesites, displaying an overall N-MORB affinity but clear enrichment in incompatible elements such as Ti, Nb, Th, Ta, Hf, and LREE relative to other Corsican ophiolites. Their chondrite- normalized REE patterns, with HREE depletion (DyN/YbN = 1.29-1.59), indicate a mantle source influenced by residual garnet. Accordingly, based on Dy/Yb vs. Ce/Yb co-variation, the Navaccia basalts can be classified as garnet-influenced basalts like those formed at the ocean-continent transition zone. They are characterized by hump-shaped LREE patterns (La/Nd)N = 0.64-0.93) indicating source heterogeneity and/or source enrichment. Petrogenetic modelling (Ce, Dy, Yb, Th, and Nb) suggests primary magmas derived from 8-12% partial melting of an enriched spinel- facies mantle, combined with 20-30% melting of a garnet-pyroxenite component. The exceptional thickness and preservation of the sequence enable a chemostratigraphic reconstruction of OCTZ volcanism, revealing uniform incompatible-element contents and Mg# (63-47) throughout the pile. This implies construction through repeated small eruptions tapping magmas with comparable partial-melting degrees and fractional-crystallization histories, likely governed by stable magma- chamber processes. Overall, its geochemistry and the occurrence of continental-derived sediments indicates that the sequence of pillow lavas originated in the initial stage of spreading of the Ligurian-Piedmont oceanic basin, close to the European continental margin."
-    },
-    {
-      "category": "BAAM",
-      "title": "Automated Indentation Geometry Detection for Hardness Measurement: A Vision-Based Nondestructive Evaluation Approach",
-      "url": "https://doi.org/10.5829/ije.2027.40.04a.03",
-      "date": "2027-01-01",
-      "source": "International Journal of Engineering",
-      "kind": "논문·연구자료",
-      "evidence": "Hardness testing is one of the most widely applied methods for evaluating the mechanical properties of metallic materials in manufacturing and quality control. Among standardized techniques, Brinell, Vickers, and Rockwell are most commonly used, all relying on precise measurement of indentation geometry. However, conventional evaluation methods still depend on manual or semi-automated readings, which are prone to operator error and unsuitable for industrial automation. This study introduces an automated framework for indentation geometry detection and measurement using two complementary strategies: a classical image processing pipeline based on OpenCV and a YOLOv10n deep learning model. To replicate realistic industrial conditions, St37 steel blocks with unpolished, roughly machined surfaces and random markings were tested under Brinell, Vickers, and Rockwell A hardness standards. A batch of microscope images was gathered, manually annotated, and subsequently expanded via data augmentation to obtain a diverse and reliable labeled image set. The classical pipeline employed brightness enhancement, thresholding, morphological filtering, and contour-based geometry extraction, while YOLOv10n was trained on the augmented dataset and refined using geometry-based post-processing. The YOLOv10n model achieved a mean average precision (detection accuracy) of 94% and reduced mean absolute error by 42–51% compared with classical image processing (p < 0.05). Furthermore, it maintained 96–97% accuracy under brightness variation, rotation, and mirroring, whereas the classical approach deteriorated to 79–84%. YOLOv10n provides a robust, precise, and scalable solution for automated hardness testing, supporting the advancement of automation in industrial quality control."
-    },
-    {
-      "category": "PBF",
-      "title": "Site-specific micro- and mesostructure control in metal 3D printing - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYQi1Hdk5tbXN5TVhVOWNOOG53QmRlbzlxNnloaDB2RmY5T1BoWmN0aHZ6eHkxNjVJVnlfR0M0dm9BMWk3Sno1bnlZZzdNcUZqNzFxZGZDUkRUbUYxWS1F?oc=5",
-      "date": "Wed, 16 Dec 2026 17:07:28 GMT",
-      "source": "Nature",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Site-specific micro- and mesostructure control in metal 3D printing    Nature"
     },
     {
       "category": "PBF",
@@ -301,12 +283,30 @@
     },
     {
       "category": "PBF",
+      "title": "Laser Sintering Powders Market Growth Through 2035 Driven by Industrial Additive Manufacturing for End-Use Parts - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjFWNWtXd2pONkFpOUQzRkVHQkRidkFXMVV5ckgzQUU5Qk51N3RCWDVBX0pGX0tSaXlfZWo0UVdmOHRZdG9oQk1scHFVMkdjdlN0bGlyR2RzejdnTWphQVVOTTlaQVdvUXhFcUpiNXdId0E3S0ZqZXYyV3IyZzdjWDFJeTdRaG9LUWRSeTdHU0h3T2pjT09FRTR6d28wNG5PMXhSU28yUkJrOWVSd3o3amYwVlp5Yl9WbWRlRkhmd2gxMmM5RENGR0F0WU9ULVhjN1pXT1ZKSWd6ZGthM2NyVWM2SllmUQ?oc=5",
+      "date": "Sat, 19 Dec 2026 11:21:14 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Laser Sintering Powders Market Growth Through 2035 Driven by Industrial Additive Manufacturing for End-Use Parts - News and Statistics    IndexBox"
+    },
+    {
+      "category": "PBF",
       "title": "Monash research explores new possibilities for metal 3D printing in manufacturing - Australian Manufacturing",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbnBpYTVkQVZQWWFwZElVN0dIdFhxbHpNb05McDhrN19EbWxuU0xvb2VvNkhiOFJiQmtaTVY3QVQxOFRVNk9yRC1tQ0M3ak5YRXdoRWRiSkFwd0RfaG9ISHV5NTNNSlhtUnB0YkwwQWpxTUptc0U1ZmdrTE93Yk80bnVZazdXblEtT1dkZUs2NnJWRFViT2JzLVVUcVdSMnNQbmFrOFlZNVY2SFh2cy00cXJYUjJIY1ZJM3hEelhYZW9QSzg?oc=5",
       "date": "Thu, 17 Dec 2026 03:58:47 GMT",
       "source": "Australian Manufacturing",
       "kind": "뉴스·기관 발표",
       "evidence": "Monash research explores new possibilities for metal 3D printing in manufacturing    Australian Manufacturing"
+    },
+    {
+      "category": "PBF",
+      "title": "Westinghouse develops PowerBlock, 3D-printed metal nuclear fuel - Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnN0ekF0LTNMNUtsV25fZ2NwNWlJeDl5U05lUVpPeTRFRHUzbWlOOTZoU2IwYVVyUF9MWUJ2OFNSNTBpREsxc0xEWUNPWGxsNUo4NVZTVHhndGMwZXdSeUVnbG5ZTXZ6OFl5OUhYTWtFNTF6NERpdm50bWRuOExpX21pbVBJeHU2SkYwa280RWlHeXJpeF9ibTJqYnFUMkp3Sjhuc1NSZlI2YjFWalR1NF9R?oc=5",
+      "date": "Fri, 18 Dec 2026 20:41:28 GMT",
+      "source": "Foro3D",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Westinghouse develops PowerBlock, 3D-printed metal nuclear fuel    Foro3D"
     },
     {
       "category": "PBF",
@@ -400,6 +400,15 @@
     },
     {
       "category": "FDM",
+      "title": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders) - Hackster.io",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFJYZHEybGtuMV9qWVVzS2hqaXlPcHM2bXREQVpfSUVOdGFIN0JQc2x2MFY3aF9UVFNkVWZZTWZBNEVHVnBteXNZRXRuaGFUZVVJSXNLaFh6czFTNHoyekxXdHlqamZjcWppbm96Tm5jdnZ3RE9UeDZSWHJqeVA2eDJ1dTkzSVF2X1k5R2lucFp5U3lqQlpTdTdMUzAtcHNaZ1U0d25lV1lhejdVV2h1MV9TdFl2dHlyQnRHYk5BX1FBUFNa?oc=5",
+      "date": "Tue, 15 Dec 2026 17:41:39 GMT",
+      "source": "Hackster.io",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders)    Hackster.io"
+    },
+    {
+      "category": "FDM",
       "title": "Moisture-Responsive Printed Strips Retained in Rabbit Stomachs for Four Hours - Bioengineer.org",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1pyT2s5Ul9zWjVON0p6WVdWQUJLdVJYYVlPT2lCM0JkTFdxbkZHYWxaVVpiMXpzbFJNVUd0RmlxUWVFWld3NHR3ZS1iTUhjZGFUbDhxQzVlOFdiTVhZQ1ZLNFpRWDRBMnVuSTFZb1UzRjRJQk53VjBoNlh0dnBMcXRTZ3RDUnVKOWhzOVlRQ2FaejlmU21nNW9iSGxWdDN1YS11OQ?oc=5",
       "date": "Mon, 14 Dec 2026 08:49:01 GMT",
@@ -415,6 +424,15 @@
       "source": "MLQ.ai",
       "kind": "뉴스·기관 발표",
       "evidence": "Los Alamos used a China-made Bambu 3D printer as Pentagon ban nears    MLQ.ai"
+    },
+    {
+      "category": "FDM",
+      "title": "3D printing in the classroom: Student develops cable organizer with bevel gear drive - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcXI4Xzh3dlFuSFdNeG1lRnV2M3I4UVotS1drQVNvajk0TEFSd2lGVnF6ZzhYc0g2bEM5NXAxTEs4YmZzbU0xRVByU3pvb1ptdmZVLTRYUnpXaTNodV9jbHU4WmNJN1NxUnNzU0cxSlRCYkdsbmV2azduUEZNaTVGb09wWVFuQzFoQ3BKdDZyQk41ZTVmYlE2U2p0YmxlZHkzZThBUFNXeS1JS20ydW9WSVFUT2NQZWtOZUFKQ0FVWQ?oc=5",
+      "date": "Fri, 18 Dec 2026 18:46:37 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "3D printing in the classroom: Student develops cable organizer with bevel gear drive    3Druck.com"
     },
     {
       "category": "FDM",
@@ -508,12 +526,21 @@
     },
     {
       "category": "SLA",
-      "title": "Review Maps Promise and Limits of 3D-Printed Calcium Phosphate Scaffolds - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbGplaEhrc0xrMXQ4RExXY1RSNEZhVmpYMHNuZGxMbnlnU1BEN0JDR2l6OXF3WHFHbFJIenZIeldXWHBzV0tncW9COTRXbGltQjI2SkZnOWJsQXk0ZWktR3h5NEtIaWR0WG5KWUxRamxIZ0lTcXY2Z09YdTYyQ1haQy1iSW1BbDE0MVJVV2poQmxCUUFCTkVWMmN4SlVDUQ?oc=5",
-      "date": "Sat, 12 Dec 2026 02:13:42 GMT",
+      "title": "Pioneers of Printing: Chuck Hull and the early days of 3D printing - DRUPA",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRllJYnRFUnNDdzB2U1drRnR4S0ZkelhaVkt0MnMwTEFPTnUtaWxFX0EzU3dkM1lDeFQ0SmlMOEM1QkVORjNRN3c0WG9RLTZYOENsNGVhcUhQamYydTB2YTluRUlLeDdvTEN0RnN3NzZXSkdGWVl4dzlSQzVjZ3d2Njl2MjE1TlNwZFhsQzhoeUJNNFZQS09rS3VtTi1mNmg4SFB1WkdnV2xlYm14QjBhNzR5cTdiSWxhOW0wLUswSFVCT0c2VkNOTV9tVncyQQ?oc=5",
+      "date": "Sun, 13 Dec 2026 18:58:58 GMT",
+      "source": "DRUPA",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Pioneers of Printing: Chuck Hull and the early days of 3D printing    DRUPA"
+    },
+    {
+      "category": "SLA",
+      "title": "Dual-layer vascular phantoms held shape during stent imaging tests - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYl9QXzhMY3FjTXBINHpvTFZyRU9LSDlmTFZyOTFPa20tcmNJeFlmQ3NiQ2VIa25HRkd4LWhVN1hiSmxtU0pYdHAycG1oSTZQRVM1cE5tNDVjMURQcXVWWnZlSlIzcnBzeG5Tb21OYjhRUm5ubDRnOW9uMmEycmhjejJ3S2dXYXRmaGF2QTR2WkFxVWtkNkE?oc=5",
+      "date": "Sat, 19 Dec 2026 04:13:23 GMT",
       "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
-      "evidence": "Review Maps Promise and Limits of 3D-Printed Calcium Phosphate Scaffolds    Bioengineer.org"
+      "evidence": "Dual-layer vascular phantoms held shape during stent imaging tests    Bioengineer.org"
     },
     {
       "category": "SLA",
@@ -625,12 +652,30 @@
     },
     {
       "category": "기타 소식",
+      "title": "Metal 3D Printing: Instruct3D Aims to Integrate Invisible Security Signatures into Components - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcWltYUF3ZVRRNDdOelNJcFlWVHdfTWRUNjMxWEkxR0xibzhCYWRCZF8zX21XWWlrZTN6b0RoaVVQM1htOERDZjJLWXJQRUNwcFVveHo3ZzA3eTRTVzB4d3pPdk9HSFVnNHRIU1JPd0I5eDd6clhNWWMyNlowRl80c01nWjVHTmdxdms5dDA5NjJxOG9rU3o2RGxMUmNmNFhqTUJCWENrbDB3UUw1UFVDQ2VQUjBqNVpWMEc0UFZSb1lMTmVMQ0RaVmVfNjBwNjNT?oc=5",
+      "date": "Fri, 18 Dec 2026 18:46:34 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal 3D Printing: Instruct3D Aims to Integrate Invisible Security Signatures into Components    3Druck.com"
+    },
+    {
+      "category": "기타 소식",
       "title": "VAR fabric chemically anchored onto covalently multi-modified carbon nanotubes with improved ultraviolet-shielding and antibacterial properties",
       "url": "https://doi.org/10.1039/d6nr03364d",
       "date": "2027-01-01",
       "source": "Nanoscale",
       "kind": "논문·연구자료",
       "evidence": "In this study, we functionalized multi-walled carbon nanotubes (MWCNTs) using diazonium salts with three different components, each terminating in distinct amine-protected groups. This approach allows for selective deprotection and subsequent functionalization with target molecules. Specifically, after the first and second deprotection steps, the amines were coupled with benzotriazole and employed as nucleation centers for the growth of silver nanoparticles, respectively. The subsequent deprotected sites on multi-modified MWCNTs were able to react with VAR fabrics, specifically with the cellulose component. The resulting material is a hybrid in which all the target species are covalently bound, coating and interconnecting the VAR fibers. IR and Raman spectroscopy proved to be essential for understanding the chemical nature, while TEM and EDX revealed the morphology of the material. The resulting functionalized VAR fabric exhibits remarkable properties, including movement tracking, hydrophobicity, and preservation of the mechanical strength as well as thermal stability due to the presence of MWCNTs, UV shielding provided by benzotriazole, and antibacterial activity enhanced by silver nanoparticles. The ultimate strength and IR spectroscopy, employed as representative evaluation techniques, confirm the stability of the material for three years and after a washing cycle of 6 hours at 80 °C, while the retention of Ag nanoparticles was confirmed by SEM imaging. This modified VAR fabric is of great interest for the fabrication of textiles designed for harsh conditions, such as sports apparel, as it helps preserve the textile integrity and contributes to the protection of users through its multifunctional properties."
+    },
+    {
+      "category": "기타 소식",
+      "title": "Automated Indentation Geometry Detection for Hardness Measurement: A Vision-Based Nondestructive Evaluation Approach",
+      "url": "https://doi.org/10.5829/ije.2027.40.04a.03",
+      "date": "2027-01-01",
+      "source": "International Journal of Engineering",
+      "kind": "논문·연구자료",
+      "evidence": "Hardness testing is one of the most widely applied methods for evaluating the mechanical properties of metallic materials in manufacturing and quality control. Among standardized techniques, Brinell, Vickers, and Rockwell are most commonly used, all relying on precise measurement of indentation geometry. However, conventional evaluation methods still depend on manual or semi-automated readings, which are prone to operator error and unsuitable for industrial automation. This study introduces an automated framework for indentation geometry detection and measurement using two complementary strategies: a classical image processing pipeline based on OpenCV and a YOLOv10n deep learning model. To replicate realistic industrial conditions, St37 steel blocks with unpolished, roughly machined surfaces and random markings were tested under Brinell, Vickers, and Rockwell A hardness standards. A batch of microscope images was gathered, manually annotated, and subsequently expanded via data augmentation to obtain a diverse and reliable labeled image set. The classical pipeline employed brightness enhancement, thresholding, morphological filtering, and contour-based geometry extraction, while YOLOv10n was trained on the augmented dataset and refined using geometry-based post-processing. The YOLOv10n model achieved a mean average precision (detection accuracy) of 94% and reduced mean absolute error by 42–51% compared with classical image processing (p < 0.05). Furthermore, it maintained 96–97% accuracy under brightness variation, rotation, and mirroring, whereas the classical approach deteriorated to 79–84%. YOLOv10n provides a robust, precise, and scalable solution for automated hardness testing, supporting the advancement of automation in industrial quality control."
     },
     {
       "category": "기타 소식",
@@ -688,6 +733,60 @@
     },
     {
       "category": "기타 소식",
+      "title": "A Comprehensive Synthesis of Data-Driven Methods for the Design and Optimization of Truss Structures",
+      "url": "https://doi.org/10.32604/sdhm.2026.087400",
+      "date": "2027-01-01",
+      "source": "Structural durability & health monitoring",
+      "kind": "논문·연구자료",
+      "evidence": "Truss systems are essential structural components for efficient load transfer in many engineering applications, such as long-span bridges, space and aerospace structures, industrial roofs, transmission towers, and offshore installations. Traditional deterministic methodologies, such as linear finite element modeling, flexibility and stiffness formulations, and static equilibrium principles, have been superseded by data-centric frameworks that incorporate artificial intelligence and AI technologies into truss design. This article highlights contemporary data-driven approaches for assessing, planning, optimizing, and monitoring truss structural health. The study also examines cutting-edge techniques such as surrogate-assisted optimization, topology and size optimization, digital twin-enabled structural management, and machine learning applications for vibration monitoring and damage diagnosis. This paper examines how recent advances in generative design approaches, graph-based neural networks, reinforcement learning frameworks, and physics-informed learning models have affected structural engineering practices. According to the findings, these techniques can greatly increase computational efficiency and structural performance and enable near-real-time structural issue analysis. Despite these advantages, downsides include difficulty maintaining physical realism in trained models, limited training data, uneven data quality, and limited transferability across structural configurations. Finally, the paper outlines future research objectives, focusing on long-term structural optimization, adaptive self-learning structural systems, and the seamless integration of digital twin technologies into truss lifecycle management."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Petrawell installs Meltio Engine Blue system in South Africa - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDNXY3Vmb01CNkNmdDJjQVByX2JJdmVNVnFnSHJPY3o0eTVWUHAtUGRwTXJvb2tGUXNCV3M3Y2ZJVE1sNERPV1Vjc0NnZjcyOGZnTmc5aWNaVGZfU0NrVTN2NWN2cFlRT1RiUXY4MWRvYnh3a1o2U1dtV2lkZnlvMEVJLV9EcktKTVVzMkVqdnk0YnlaZEl2cG5hWkhVWXBxZUhVM2VJa2c4Y0Mxb040bldBMWVGZw?oc=5",
+      "date": "Wed, 16 Dec 2026 16:12:48 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Petrawell installs Meltio Engine Blue system in South Africa - News and Statistics    IndexBox"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "WAAM3D installs a MiniWAAM system at Universiti Teknologi MARA in Malaysia - Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjBTU3FwOVhMY1FXaVpZVXI1bF9HYTU1VndpdXZUYXpJU1BLaEVDc2d6cGtnalRXaXc0Q0hMbmFKWUI1T3hqRFNGeFExWi1hN042cG1YalliM3pVYnQ0eHBQbGlpTGg4eWZ0QlRCVEduWGJaYzlzV2kyRERtN3duNmtiVEYtREZ4UGZwZDVkd1VLeWJQV1FhQTdrVC1oNDYzRnpKZnd4Z1lVQ0o2dlhNdw?oc=5",
+      "date": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "source": "Foro3D",
+      "kind": "뉴스·기관 발표",
+      "evidence": "WAAM3D installs a MiniWAAM system at Universiti Teknologi MARA in Malaysia    Foro3D"
+    },
+    {
+      "category": "BAAM",
+      "title": "Edge Defence And Hyperion Systems Partner To 3D-Print Sovereign USV Hulls - Ocean News & Technology",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLThDR1pCTHo3WkhZbmlkU1ZXM2JuMlJpV3d0VjROd0dNTXd2ZjF3ZHkwSU12R3N0WEZWWm5WZ1FDNlIxYlYwUENFVVFna3IweFJkbDFWSnlmX0tWV29oTEJyR1VjNXVkOC1lX3B1YWZmQ1hSMXBpMzl1cmFIWGxOWmpuVjBXSkhCc3V5ajlTWXN3MC15ci1DOGRyYXRobkJQQTlleXVXWEY5aXpVVlE?oc=5",
+      "date": "Thu, 17 Dec 2026 14:58:36 GMT",
+      "source": "Ocean News & Technology",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Edge Defence And Hyperion Systems Partner To 3D-Print Sovereign USV Hulls    Ocean News & Technology"
+    },
+    {
+      "category": "PBF",
+      "title": "Site-specific micro- and mesostructure control in metal 3D printing - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYQi1Hdk5tbXN5TVhVOWNOOG53QmRlbzlxNnloaDB2RmY5T1BoWmN0aHZ6eHkxNjVJVnlfR0M0dm9BMWk3Sno1bnlZZzdNcUZqNzFxZGZDUkRUbUYxWS1F?oc=5",
+      "date": "Wed, 16 Dec 2026 17:07:28 GMT",
+      "source": "Nature",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Site-specific micro- and mesostructure control in metal 3D printing    Nature"
+    },
+    {
+      "category": "SLA",
+      "title": "Review Maps Promise and Limits of 3D-Printed Calcium Phosphate Scaffolds - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbGplaEhrc0xrMXQ4RExXY1RSNEZhVmpYMHNuZGxMbnlnU1BEN0JDR2l6OXF3WHFHbFJIenZIeldXWHBzV0tncW9COTRXbGltQjI2SkZnOWJsQXk0ZWktR3h5NEtIaWR0WG5KWUxRamxIZ0lTcXY2Z09YdTYyQ1haQy1iSW1BbDE0MVJVV2poQmxCUUFCTkVWMmN4SlVDUQ?oc=5",
+      "date": "Sat, 12 Dec 2026 02:13:42 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Review Maps Promise and Limits of 3D-Printed Calcium Phosphate Scaffolds    Bioengineer.org"
+    },
+    {
+      "category": "기타 소식",
       "title": "Critical factors influencing the photodegradation of polyethylene: a comprehensive review",
       "url": "https://doi.org/10.1039/d6em00343e",
       "date": "2027-01-01",
@@ -721,15 +820,6 @@
       "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
       "evidence": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide    Bioengineer.org"
-    },
-    {
-      "category": "FDM",
-      "title": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders) - Hackster.io",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFJYZHEybGtuMV9qWVVzS2hqaXlPcHM2bXREQVpfSUVOdGFIN0JQc2x2MFY3aF9UVFNkVWZZTWZBNEVHVnBteXNZRXRuaGFUZVVJSXNLaFh6czFTNHoyekxXdHlqamZjcWppbm96Tm5jdnZ3RE9UeDZSWHJqeVA2eDJ1dTkzSVF2X1k5R2lucFp5U3lqQlpTdTdMUzAtcHNaZ1U0d25lV1lhejdVV2h1MV9TdFl2dHlyQnRHYk5BX1FBUFNa?oc=5",
-      "date": "Tue, 15 Dec 2026 17:41:39 GMT",
-      "source": "Hackster.io",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders)    Hackster.io"
     },
     {
       "category": "SLA",
