@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-19T23:24:40.707639+00:00",
+  "updated": "2026-12-20T23:35:48.603833+00:00",
   "errors": [],
   "items": [
-    {
-      "category": "DED·WAAM",
-      "title": "Keeping large metal 3D prints level, one layer at a time - Asia Research News |",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEY5NHo5Y1NadDYzZkw2eEhubmRFcnhELW85TVNXcWdhLVgwZlFhTENpcVZVUHZ4UjZPQTU2azFVbzhKbUpsZnJjV0JLMmdJNEVlb0cxYlZ2WHpDd2dJOTdvRDRaWlBDSHRoNGdxNjdwcXZlZm92M1B5QWx3R0RyblFOVHREem1BbFZDWUMwMnZwN1BmRWc?oc=5",
-      "date": "Thu, 17 Dec 2026 14:14:51 GMT",
-      "source": "Asia Research News |",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Keeping large metal 3D prints level, one layer at a time    Asia Research News |"
-    },
     {
       "category": "DED·WAAM",
       "title": "Meltio Introduces US-Assembled Robot Cell for Industrial Metal 3D Printing - Machine Maker",
@@ -139,6 +130,15 @@
     },
     {
       "category": "BAAM",
+      "title": "EDGE Defence and Hyperion Systems partner on uncrewed maritime systems - Asia Pacific Defence Reporter",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZi1zeU5CNzVvS2NmT2kwYUFvQkpMbE9lLW96QkhYRjNvS1ZqWFdoUTBaSHBHdjRwcUpwb2Rub0RWNDlCWU9RcnF3NHZqTlMyNGdzMjBHZERqc21FVXNKbk1feXFuU2RVN292VlFUVTRGMUU3azQtWkZDNmY5cWozdEUtXzA4cE9qYXRZS3FTMjZUYlpQNk1UblZPeEZqR1dKc2drTTB1SGlPMUlTamRUY24tYmI4Zw?oc=5",
+      "date": "Sun, 20 Dec 2026 21:16:35 GMT",
+      "source": "Asia Pacific Defence Reporter",
+      "kind": "뉴스·기관 발표",
+      "evidence": "EDGE Defence and Hyperion Systems partner on uncrewed maritime systems    Asia Pacific Defence Reporter"
+    },
+    {
+      "category": "BAAM",
       "title": "Hyperion partners with Edge Defence on sovereign maritime manufacturing - Australian Manufacturing",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjUyOEt2eTFhdzdXcndPdExRZGt6TUxHYVdlWEMtWlBuODNJZXhhNmVhQk1PWlF1bnplRE1iTG5uTzVES2ljaFlBZFUxQ0l5RTJaY3ptVkdYN3pDdkhLVjRmSXo2dlRTRUFnOHFuZVMxOHZqNTFSQXJvaE8wX0hieXVTTGtrSFVac3ZZdjdfRi1IWTFBQnpqdjRpZXY4aEtmMkdmalM0Z0RsR2wwaFg1MExBR3NUdw?oc=5",
       "date": "Thu, 17 Dec 2026 01:57:13 GMT",
@@ -238,21 +238,21 @@
     },
     {
       "category": "PBF",
+      "title": "Simulation-Based Dynamic Laser Beam Shape Optimization in Powder Bed Fusion of Metals - springerprofessional.de",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGlPVXdadUVaTXNGZVhTQXhUUzBYUTQzVW5MdmhqVlhQSW40eDAzMHhFc0ptVjk3YUhydUVuMVVWSUpFMXI1LWExVHlJVkE5c0c0TnFLVmNLbmY5cXpBVUU4QTdFTDFwSkxianFaUk00S3JGVnJvNlVXUWdLek44WkstaEVMblpXM1dITVBDc1VDM1ZOX045bTBRLVJCSGo2akl1Y1A3R1ZSM2VZWnc?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "source": "springerprofessional.de",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Simulation-Based Dynamic Laser Beam Shape Optimization in Powder Bed Fusion of Metals    springerprofessional.de"
+    },
+    {
+      "category": "PBF",
       "title": "New possibilities in 3D metal printing of architectured materials - Tech Xplore",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbHkzRHVYSS1mUk00Qnh1Wmd3Y2hmS0ROUHpLMDFLbVN3RTZXQzVQZXlBODJXeFR1YzZvY3E4OVpjdHA1QVJJNEFNUEdXaFB6VXlGRmVpTm5ZNWFWYUVZZExvYVB6RTNJR3U5UVVmTVd0TDBlRUVUUTNPMi1FZWtRTVRYYTBwM0FjMElSY0pETEo?oc=5",
       "date": "Thu, 17 Dec 2026 18:20:04 GMT",
       "source": "Tech Xplore",
       "kind": "뉴스·기관 발표",
       "evidence": "New possibilities in 3D metal printing of architectured materials    Tech Xplore"
-    },
-    {
-      "category": "PBF",
-      "title": "SeAH increases AM powder production at $110 million Texas facility - Metal Additive Manufacturing magazine",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSTVSVWhFQmNLaWNCeVQzMHdXU1RoVER4WmdqX044dTk1RnY2QUZ0NVdJLUFYVk5WM3VKR2Q2QThDVjVtcHMyZGtFYWlueGNJV0NtbnN2REpwSTF6ckRrb1NHTmY4dzR6YmxqckZEbG1rZDRYVDlfRXdCaWlVeXZyaUFYSTMwZk93eWhkSW4xeGJDZ1c0eUE?oc=5",
-      "date": "Wed, 16 Dec 2026 15:37:29 GMT",
-      "source": "Metal Additive Manufacturing magazine",
-      "kind": "뉴스·기관 발표",
-      "evidence": "SeAH increases AM powder production at $110 million Texas facility    Metal Additive Manufacturing magazine"
     },
     {
       "category": "PBF",
@@ -274,15 +274,6 @@
     },
     {
       "category": "PBF",
-      "title": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREJKRkthWHlUTmhiWFM3ZTdQWGRtYUNQLWxsWWExZEp4TzFlbXVWaG1IZXZfb3FyYU0yd3ZMa3FtNWVTWklmdlppamRYcjZiMnlNX1ZJR3FXdWUydnV2aVNySm1BbU5kWTRHNFEyUUFWcHUzUk5NT3lnZzhGY0VfZ3h0UWhKUnAxUUhXSjVrbFpxQnB3U0NySElGSmtQaTl0aXludHhXeTBQZ2VPcWVCRmdrbG40T1lrR0NkN2FUNVZXcHRiMFI0aUNSbmdySXkyLXhZRTJWeFNyeGt0QTZpRWJ1TQ?oc=5",
-      "date": "Thu, 17 Dec 2026 14:00:00 GMT",
-      "source": "TradingView",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure    TradingView"
-    },
-    {
-      "category": "PBF",
       "title": "Laser Sintering Powders Market Growth Through 2035 Driven by Industrial Additive Manufacturing for End-Use Parts - News and Statistics - IndexBox",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjFWNWtXd2pONkFpOUQzRkVHQkRidkFXMVV5ckgzQUU5Qk51N3RCWDVBX0pGX0tSaXlfZWo0UVdmOHRZdG9oQk1scHFVMkdjdlN0bGlyR2RzejdnTWphQVVOTTlaQVdvUXhFcUpiNXdId0E3S0ZqZXYyV3IyZzdjWDFJeTdRaG9LUWRSeTdHU0h3T2pjT09FRTR6d28wNG5PMXhSU28yUkJrOWVSd3o3amYwVlp5Yl9WbWRlRkhmd2gxMmM5RENGR0F0WU9ULVhjN1pXT1ZKSWd6ZGthM2NyVWM2SllmUQ?oc=5",
       "date": "Sat, 19 Dec 2026 11:21:14 GMT",
@@ -292,21 +283,21 @@
     },
     {
       "category": "PBF",
-      "title": "Monash research explores new possibilities for metal 3D printing in manufacturing - Australian Manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbnBpYTVkQVZQWWFwZElVN0dIdFhxbHpNb05McDhrN19EbWxuU0xvb2VvNkhiOFJiQmtaTVY3QVQxOFRVNk9yRC1tQ0M3ak5YRXdoRWRiSkFwd0RfaG9ISHV5NTNNSlhtUnB0YkwwQWpxTUptc0U1ZmdrTE93Yk80bnVZazdXblEtT1dkZUs2NnJWRFViT2JzLVVUcVdSMnNQbmFrOFlZNVY2SFh2cy00cXJYUjJIY1ZJM3hEelhYZW9QSzg?oc=5",
-      "date": "Thu, 17 Dec 2026 03:58:47 GMT",
-      "source": "Australian Manufacturing",
+      "title": "Norvale StarForm: Metal 3D printer with a 300 W fiber laser launches on Kickstarter, starting at $3,999 - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNclRiNEVnOGZRVzZXTldlbTEwbTlJVTdMcjhXWWNUVXlLZEpzR09CanlJOUZEd2RHZ3BrSjdRZ2pxby04UlhLS0RBdTdrZlBLNWVFZVZiY1IzdVhEVTFkQnNleGE0YlpuemxfUVhWcnFRMmN6RXhPQm5kbGpfQy1abVZYNEswMzVsM3gxTEtWb0s?oc=5",
+      "date": "Fri, 18 Dec 2026 20:25:01 GMT",
+      "source": "3Druck.com",
       "kind": "뉴스·기관 발표",
-      "evidence": "Monash research explores new possibilities for metal 3D printing in manufacturing    Australian Manufacturing"
+      "evidence": "Norvale StarForm: Metal 3D printer with a 300 W fiber laser launches on Kickstarter, starting at $3,999    3Druck.com"
     },
     {
       "category": "PBF",
-      "title": "Westinghouse develops PowerBlock, 3D-printed metal nuclear fuel - Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnN0ekF0LTNMNUtsV25fZ2NwNWlJeDl5U05lUVpPeTRFRHUzbWlOOTZoU2IwYVVyUF9MWUJ2OFNSNTBpREsxc0xEWUNPWGxsNUo4NVZTVHhndGMwZXdSeUVnbG5ZTXZ6OFl5OUhYTWtFNTF6NERpdm50bWRuOExpX21pbVBJeHU2SkYwa280RWlHeXJpeF9ibTJqYnFUMkp3Sjhuc1NSZlI2YjFWalR1NF9R?oc=5",
-      "date": "Fri, 18 Dec 2026 20:41:28 GMT",
-      "source": "Foro3D",
+      "title": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNW5OTUd3NmY5VzBSX281UmpEOV9kM2ZnLXV2eERJa1paOUFGeUxZUnVzU01XTGd1dkg5YVhRMUlEb0I1RHpUWXlVY01aVVlJX1NhV3M0MFhKd1ZsbDZraUJQdGw4eFo1eUJoU1FZWU1Gc0VvclpkY1EtVGlKVVh0c2g0eHZjWUtoTVRDajZPWUtrQQ?oc=5",
+      "date": "Mon, 14 Dec 2026 18:26:05 GMT",
+      "source": "Bioengineer.org",
       "kind": "뉴스·기관 발표",
-      "evidence": "Westinghouse develops PowerBlock, 3D-printed metal nuclear fuel    Foro3D"
+      "evidence": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide    Bioengineer.org"
     },
     {
       "category": "PBF",
@@ -382,30 +373,12 @@
     },
     {
       "category": "FDM",
-      "title": "Fused Deposition Modeling Printers Market To 2035: Industrial Part Production Drives Growth - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSVZqVXY2MzMySWhGWHdGU3UtOEVSaE5IbmFQRm11ZDJ3OTlQa1pDWkhyVmF5NTc0WFVTZTBxNC05bElTVUVmQzJzek50UjlzZVdlOXVpaHdYNVBCTXFKeXVuWkV0ZXdOOFVOOVVDamV5cy1JSDNhQlZFZWpvbUFBOWlTeU1iUUtyUnN4Tkl3SkJfQ2pmRzlWZ0pZUXg1VEpEamFoZnZzeURiSTZoWk9QSTZzMmV1TXdGYk1jNmYxT3BONGxHZEg4QmprZW5CUQ?oc=5",
-      "date": "Sun, 13 Dec 2026 04:26:07 GMT",
-      "source": "IndexBox",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Fused Deposition Modeling Printers Market To 2035: Industrial Part Production Drives Growth - News and Statistics    IndexBox"
-    },
-    {
-      "category": "FDM",
       "title": "S. Scott Crump - Co-founder and Board Director, Stratasys - yespress.io",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WU2RRTzl2UEJtb3BTVkJsQ2hnaGpHYTdYOE1vVGgzS3gxZnF2ZzJjVjZ6QWlJTEhSV2p4eTg2QTZhMWdVRXc?oc=5",
       "date": "Wed, 16 Dec 2026 17:43:28 GMT",
       "source": "yespress.io",
       "kind": "뉴스·기관 발표",
       "evidence": "S. Scott Crump - Co-founder and Board Director, Stratasys    yespress.io"
-    },
-    {
-      "category": "FDM",
-      "title": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders) - Hackster.io",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFJYZHEybGtuMV9qWVVzS2hqaXlPcHM2bXREQVpfSUVOdGFIN0JQc2x2MFY3aF9UVFNkVWZZTWZBNEVHVnBteXNZRXRuaGFUZVVJSXNLaFh6czFTNHoyekxXdHlqamZjcWppbm96Tm5jdnZ3RE9UeDZSWHJqeVA2eDJ1dTkzSVF2X1k5R2lucFp5U3lqQlpTdTdMUzAtcHNaZ1U0d25lV1lhejdVV2h1MV9TdFl2dHlyQnRHYk5BX1FBUFNa?oc=5",
-      "date": "Tue, 15 Dec 2026 17:41:39 GMT",
-      "source": "Hackster.io",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders)    Hackster.io"
     },
     {
       "category": "FDM",
@@ -523,15 +496,6 @@
       "source": "International Journal of Engineering",
       "kind": "논문·연구자료",
       "evidence": "This study investigates the design, processing, and optimization of electromagnetic wave-absorbing nano-coatings based on epoxy matrices reinforced with Al₂O₃, Fe₂O₃, and ZnO nanoparticles. The research focuses on understanding the key parameters influencing microwave absorption and developing multilayer structures capable of minimizing reflection loss over a broad frequency range. Nanoparticles with an average size of 10–100 nm were uniformly incorporated into epoxy resins, and the resulting composites were examined through FTIR, SEM, and vector network analysis. SEM results confirmed strong interfacial adhesion between the matrix and fillers, while FTIR spectra indicated no chemical incompatibility, demonstrating effective hydrogen bonding and stable network formation. Network analyzer measurements in the 8–14 GHz range showed reflection losses of –16.3 dB for Fe₂O₃, –12.8 dB for ZnO, and –18.3 dB for Al₂O₃, corresponding to radar absorption levels of 85%, 77%, and 88%, respectively. To enhance performance, an imitation-based optimization (ISO) algorithm was applied to determine the most efficient multilayer absorber architecture. The optimal configuration, a three-layer epoxy system combining Fe₂O₃, ZnO, and Al₂O₃ nanofillers, achieved a reflection loss of –45 dB, equivalent to approximately 94% microwave absorption. These results highlight the potential of ISO-guided design for engineering advanced radar-absorbing coatings."
-    },
-    {
-      "category": "SLA",
-      "title": "Pioneers of Printing: Chuck Hull and the early days of 3D printing - DRUPA",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRllJYnRFUnNDdzB2U1drRnR4S0ZkelhaVkt0MnMwTEFPTnUtaWxFX0EzU3dkM1lDeFQ0SmlMOEM1QkVORjNRN3c0WG9RLTZYOENsNGVhcUhQamYydTB2YTluRUlLeDdvTEN0RnN3NzZXSkdGWVl4dzlSQzVjZ3d2Njl2MjE1TlNwZFhsQzhoeUJNNFZQS09rS3VtTi1mNmg4SFB1WkdnV2xlYm14QjBhNzR5cTdiSWxhOW0wLUswSFVCT0c2VkNOTV9tVncyQQ?oc=5",
-      "date": "Sun, 13 Dec 2026 18:58:58 GMT",
-      "source": "DRUPA",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Pioneers of Printing: Chuck Hull and the early days of 3D printing    DRUPA"
     },
     {
       "category": "SLA",
@@ -742,6 +706,78 @@
     },
     {
       "category": "DED·WAAM",
+      "title": "Keeping large metal 3D prints level, one layer at a time - Asia Research News |",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEY5NHo5Y1NadDYzZkw2eEhubmRFcnhELW85TVNXcWdhLVgwZlFhTENpcVZVUHZ4UjZPQTU2azFVbzhKbUpsZnJjV0JLMmdJNEVlb0cxYlZ2WHpDd2dJOTdvRDRaWlBDSHRoNGdxNjdwcXZlZm92M1B5QWx3R0RyblFOVHREem1BbFZDWUMwMnZwN1BmRWc?oc=5",
+      "date": "Thu, 17 Dec 2026 14:14:51 GMT",
+      "source": "Asia Research News |",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Keeping large metal 3D prints level, one layer at a time    Asia Research News |"
+    },
+    {
+      "category": "PBF",
+      "title": "SeAH increases AM powder production at $110 million Texas facility - Metal Additive Manufacturing magazine",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSTVSVWhFQmNLaWNCeVQzMHdXU1RoVER4WmdqX044dTk1RnY2QUZ0NVdJLUFYVk5WM3VKR2Q2QThDVjVtcHMyZGtFYWlueGNJV0NtbnN2REpwSTF6ckRrb1NHTmY4dzR6YmxqckZEbG1rZDRYVDlfRXdCaWlVeXZyaUFYSTMwZk93eWhkSW4xeGJDZ1c0eUE?oc=5",
+      "date": "Wed, 16 Dec 2026 15:37:29 GMT",
+      "source": "Metal Additive Manufacturing magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "SeAH increases AM powder production at $110 million Texas facility    Metal Additive Manufacturing magazine"
+    },
+    {
+      "category": "PBF",
+      "title": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREJKRkthWHlUTmhiWFM3ZTdQWGRtYUNQLWxsWWExZEp4TzFlbXVWaG1IZXZfb3FyYU0yd3ZMa3FtNWVTWklmdlppamRYcjZiMnlNX1ZJR3FXdWUydnV2aVNySm1BbU5kWTRHNFEyUUFWcHUzUk5NT3lnZzhGY0VfZ3h0UWhKUnAxUUhXSjVrbFpxQnB3U0NySElGSmtQaTl0aXludHhXeTBQZ2VPcWVCRmdrbG40T1lrR0NkN2FUNVZXcHRiMFI0aUNSbmdySXkyLXhZRTJWeFNyeGt0QTZpRWJ1TQ?oc=5",
+      "date": "Thu, 17 Dec 2026 14:00:00 GMT",
+      "source": "TradingView",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure    TradingView"
+    },
+    {
+      "category": "PBF",
+      "title": "Monash research explores new possibilities for metal 3D printing in manufacturing - Australian Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbnBpYTVkQVZQWWFwZElVN0dIdFhxbHpNb05McDhrN19EbWxuU0xvb2VvNkhiOFJiQmtaTVY3QVQxOFRVNk9yRC1tQ0M3ak5YRXdoRWRiSkFwd0RfaG9ISHV5NTNNSlhtUnB0YkwwQWpxTUptc0U1ZmdrTE93Yk80bnVZazdXblEtT1dkZUs2NnJWRFViT2JzLVVUcVdSMnNQbmFrOFlZNVY2SFh2cy00cXJYUjJIY1ZJM3hEelhYZW9QSzg?oc=5",
+      "date": "Thu, 17 Dec 2026 03:58:47 GMT",
+      "source": "Australian Manufacturing",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Monash research explores new possibilities for metal 3D printing in manufacturing    Australian Manufacturing"
+    },
+    {
+      "category": "PBF",
+      "title": "Westinghouse develops PowerBlock, 3D-printed metal nuclear fuel - Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnN0ekF0LTNMNUtsV25fZ2NwNWlJeDl5U05lUVpPeTRFRHUzbWlOOTZoU2IwYVVyUF9MWUJ2OFNSNTBpREsxc0xEWUNPWGxsNUo4NVZTVHhndGMwZXdSeUVnbG5ZTXZ6OFl5OUhYTWtFNTF6NERpdm50bWRuOExpX21pbVBJeHU2SkYwa280RWlHeXJpeF9ibTJqYnFUMkp3Sjhuc1NSZlI2YjFWalR1NF9R?oc=5",
+      "date": "Fri, 18 Dec 2026 20:41:28 GMT",
+      "source": "Foro3D",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Westinghouse develops PowerBlock, 3D-printed metal nuclear fuel    Foro3D"
+    },
+    {
+      "category": "FDM",
+      "title": "Fused Deposition Modeling Printers Market To 2035: Industrial Part Production Drives Growth - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSVZqVXY2MzMySWhGWHdGU3UtOEVSaE5IbmFQRm11ZDJ3OTlQa1pDWkhyVmF5NTc0WFVTZTBxNC05bElTVUVmQzJzek50UjlzZVdlOXVpaHdYNVBCTXFKeXVuWkV0ZXdOOFVOOVVDamV5cy1JSDNhQlZFZWpvbUFBOWlTeU1iUUtyUnN4Tkl3SkJfQ2pmRzlWZ0pZUXg1VEpEamFoZnZzeURiSTZoWk9QSTZzMmV1TXdGYk1jNmYxT3BONGxHZEg4QmprZW5CUQ?oc=5",
+      "date": "Sun, 13 Dec 2026 04:26:07 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Fused Deposition Modeling Printers Market To 2035: Industrial Part Production Drives Growth - News and Statistics    IndexBox"
+    },
+    {
+      "category": "FDM",
+      "title": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders) - Hackster.io",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFJYZHEybGtuMV9qWVVzS2hqaXlPcHM2bXREQVpfSUVOdGFIN0JQc2x2MFY3aF9UVFNkVWZZTWZBNEVHVnBteXNZRXRuaGFUZVVJSXNLaFh6czFTNHoyekxXdHlqamZjcWppbm96Tm5jdnZ3RE9UeDZSWHJqeVA2eDJ1dTkzSVF2X1k5R2lucFp5U3lqQlpTdTdMUzAtcHNaZ1U0d25lV1lhejdVV2h1MV9TdFl2dHlyQnRHYk5BX1FBUFNa?oc=5",
+      "date": "Tue, 15 Dec 2026 17:41:39 GMT",
+      "source": "Hackster.io",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders)    Hackster.io"
+    },
+    {
+      "category": "SLA",
+      "title": "Pioneers of Printing: Chuck Hull and the early days of 3D printing - DRUPA",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRllJYnRFUnNDdzB2U1drRnR4S0ZkelhaVkt0MnMwTEFPTnUtaWxFX0EzU3dkM1lDeFQ0SmlMOEM1QkVORjNRN3c0WG9RLTZYOENsNGVhcUhQamYydTB2YTluRUlLeDdvTEN0RnN3NzZXSkdGWVl4dzlSQzVjZ3d2Njl2MjE1TlNwZFhsQzhoeUJNNFZQS09rS3VtTi1mNmg4SFB1WkdnV2xlYm14QjBhNzR5cTdiSWxhOW0wLUswSFVCT0c2VkNOTV9tVncyQQ?oc=5",
+      "date": "Sun, 13 Dec 2026 18:58:58 GMT",
+      "source": "DRUPA",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Pioneers of Printing: Chuck Hull and the early days of 3D printing    DRUPA"
+    },
+    {
+      "category": "DED·WAAM",
       "title": "Petrawell installs Meltio Engine Blue system in South Africa - News and Statistics - IndexBox",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDNXY3Vmb01CNkNmdDJjQVByX2JJdmVNVnFnSHJPY3o0eTVWUHAtUGRwTXJvb2tGUXNCV3M3Y2ZJVE1sNERPV1Vjc0NnZjcyOGZnTmc5aWNaVGZfU0NrVTN2NWN2cFlRT1RiUXY4MWRvYnh3a1o2U1dtV2lkZnlvMEVJLV9EcktKTVVzMkVqdnk0YnlaZEl2cG5hWkhVWXBxZUhVM2VJa2c4Y0Mxb040bldBMWVGZw?oc=5",
       "date": "Wed, 16 Dec 2026 16:12:48 GMT",
@@ -811,15 +847,6 @@
       "source": "Chalmers tekniska högskola",
       "kind": "뉴스·기관 발표",
       "evidence": "Fardan receives Mechanical Engineering's first Outstanding PhD Thesis Award    Chalmers tekniska högskola"
-    },
-    {
-      "category": "PBF",
-      "title": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNW5OTUd3NmY5VzBSX281UmpEOV9kM2ZnLXV2eERJa1paOUFGeUxZUnVzU01XTGd1dkg5YVhRMUlEb0I1RHpUWXlVY01aVVlJX1NhV3M0MFhKd1ZsbDZraUJQdGw4eFo1eUJoU1FZWU1Gc0VvclpkY1EtVGlKVVh0c2g0eHZjWUtoTVRDajZPWUtrQQ?oc=5",
-      "date": "Mon, 14 Dec 2026 18:26:05 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide    Bioengineer.org"
     },
     {
       "category": "SLA",
