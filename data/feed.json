@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-20T23:35:48.603833+00:00",
+  "updated": "2026-12-21T23:32:01.930824+00:00",
   "errors": [],
   "items": [
-    {
-      "category": "DED·WAAM",
-      "title": "Meltio Introduces US-Assembled Robot Cell for Industrial Metal 3D Printing - Machine Maker",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR0NqUDJzaXNkUFVXaW1mUE1rZTNHMC1vVDdSdklNTjlhaExEcVJlSmFQR25uWjVHRllHU1ZWT3pBTG1majAzZERoTU16UGkxTXMtdkh6QXVMZkg4WXZoR3FVcGpBbUN1YkNfTzJ6NFNVNHNYYzVkYzN3VHAzX0hVUEhvT1NaaXdTMFE2MDZmNWtTVlNlUEgzYm9hVTc5S3JEVnJGZG1qbkk2dEhW?oc=5",
-      "date": "Sat, 19 Dec 2026 06:19:02 GMT",
-      "source": "Machine Maker",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Meltio Introduces US-Assembled Robot Cell for Industrial Metal 3D Printing    Machine Maker"
-    },
     {
       "category": "DED·WAAM",
       "title": "Meltio launch US-built version of its DED Cell - develop3d",
@@ -19,6 +10,15 @@
       "source": "develop3d",
       "kind": "뉴스·기관 발표",
       "evidence": "Meltio launch US-built version of its DED Cell    develop3d"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Metal 3D printing reduces the weight of engine mounts for Caterpillar bulldozers - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcFBmSlVMU0R4VUNneEVnVnlCQmJXWjVKc3p5OUJ2WVRPbkE0bVk5SWIwTFFrczJ4eXg2VFpFZWMzZy1sQ3hDbzA2dEZOMXdaYkRlclVWVWtuZ2VQQVY2dWtOMEpTMVRiRWJlNHlPeHdJOTYySzFFeURQakE0dVE0cW5HNXlTTUtyV0ZwS1JfS3pRaHhGME9UZEJJMWZIZEFTcm5oMDE0QlBQMlduX0pWb0hTaG5EZXNQekZuSWlGc3VrWHM?oc=5",
+      "date": "Mon, 21 Dec 2026 10:46:12 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal 3D printing reduces the weight of engine mounts for Caterpillar bulldozers    3Druck.com"
     },
     {
       "category": "DED·WAAM",
@@ -121,12 +121,12 @@
     },
     {
       "category": "BAAM",
-      "title": "3D printed airless tires win Popular Science award - 3D Printing Industry",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWVQNC1reUdaZHlMWEFSblo4UmJpV1YtWnRXNDNSOE1acnBkWEJwbUpHX1M1ajQwVFVpVlNSc3k5M0VtRVd1S0RwRUVxLTh1RkJQX0VWU0VycHlnLVlJVk1KQzJtSWUxZ09vbUU3enh6Z0o5b2x2ekFYeWM5Qm1rY3hfVGFudkN3TnJsYUpUUzRSLWJtaWkxZU5R?oc=5",
-      "date": "Thu, 17 Dec 2026 11:01:17 GMT",
-      "source": "3D Printing Industry",
+      "title": "High-Viscosity Thick-Layer Resin Market Growth Forecast Rises Toward 2035 as Large-Format Additive Manufacturing Expands - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2FGTVp5UTgtQ2VaLWNhcGlJMEV3bE92bHRFaEN6QnJ3cWRqUjZJclczbUhSS3lSX0psbll3dzNWVEhkZHVHcFpOekhtNFd6ei1GLUszX0VXeDFxWl9XY1cxa1gzbFByekhxaTFXOXI3WHk3UjBlcWlRQTNQU3NwM19XcFoyYlpyOFV4SlNZTGNaWEFWSWNlZGdTS0doWTB4NGNlakd0NzYxRklyclVrSU5IcW9lOFFCUnpwMlUtaUJkb1pGaUlKdXh5akZlNzFIbHRMNzNfV2RMQ2xi?oc=5",
+      "date": "Sun, 20 Dec 2026 22:41:19 GMT",
+      "source": "IndexBox",
       "kind": "뉴스·기관 발표",
-      "evidence": "3D printed airless tires win Popular Science award    3D Printing Industry"
+      "evidence": "High-Viscosity Thick-Layer Resin Market Growth Forecast Rises Toward 2035 as Large-Format Additive Manufacturing Expands - News and Statistics    IndexBox"
     },
     {
       "category": "BAAM",
@@ -238,15 +238,6 @@
     },
     {
       "category": "PBF",
-      "title": "Simulation-Based Dynamic Laser Beam Shape Optimization in Powder Bed Fusion of Metals - springerprofessional.de",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGlPVXdadUVaTXNGZVhTQXhUUzBYUTQzVW5MdmhqVlhQSW40eDAzMHhFc0ptVjk3YUhydUVuMVVWSUpFMXI1LWExVHlJVkE5c0c0TnFLVmNLbmY5cXpBVUU4QTdFTDFwSkxianFaUk00S3JGVnJvNlVXUWdLek44WkstaEVMblpXM1dITVBDc1VDM1ZOX045bTBRLVJCSGo2akl1Y1A3R1ZSM2VZWnc?oc=5",
-      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "source": "springerprofessional.de",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Simulation-Based Dynamic Laser Beam Shape Optimization in Powder Bed Fusion of Metals    springerprofessional.de"
-    },
-    {
-      "category": "PBF",
       "title": "New possibilities in 3D metal printing of architectured materials - Tech Xplore",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbHkzRHVYSS1mUk00Qnh1Wmd3Y2hmS0ROUHpLMDFLbVN3RTZXQzVQZXlBODJXeFR1YzZvY3E4OVpjdHA1QVJJNEFNUEdXaFB6VXlGRmVpTm5ZNWFWYUVZZExvYVB6RTNJR3U5UVVmTVd0TDBlRUVUUTNPMi1FZWtRTVRYYTBwM0FjMElSY0pETEo?oc=5",
       "date": "Thu, 17 Dec 2026 18:20:04 GMT",
@@ -292,12 +283,12 @@
     },
     {
       "category": "PBF",
-      "title": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNW5OTUd3NmY5VzBSX281UmpEOV9kM2ZnLXV2eERJa1paOUFGeUxZUnVzU01XTGd1dkg5YVhRMUlEb0I1RHpUWXlVY01aVVlJX1NhV3M0MFhKd1ZsbDZraUJQdGw4eFo1eUJoU1FZWU1Gc0VvclpkY1EtVGlKVVh0c2g0eHZjWUtoTVRDajZPWUtrQQ?oc=5",
-      "date": "Mon, 14 Dec 2026 18:26:05 GMT",
-      "source": "Bioengineer.org",
+      "title": "Monash research explores new possibilities for metal 3D printing in manufacturing - Australian Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbnBpYTVkQVZQWWFwZElVN0dIdFhxbHpNb05McDhrN19EbWxuU0xvb2VvNkhiOFJiQmtaTVY3QVQxOFRVNk9yRC1tQ0M3ak5YRXdoRWRiSkFwd0RfaG9ISHV5NTNNSlhtUnB0YkwwQWpxTUptc0U1ZmdrTE93Yk80bnVZazdXblEtT1dkZUs2NnJWRFViT2JzLVVUcVdSMnNQbmFrOFlZNVY2SFh2cy00cXJYUjJIY1ZJM3hEelhYZW9QSzg?oc=5",
+      "date": "Thu, 17 Dec 2026 03:58:47 GMT",
+      "source": "Australian Manufacturing",
       "kind": "뉴스·기관 발표",
-      "evidence": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide    Bioengineer.org"
+      "evidence": "Monash research explores new possibilities for metal 3D printing in manufacturing    Australian Manufacturing"
     },
     {
       "category": "PBF",
@@ -379,15 +370,6 @@
       "source": "yespress.io",
       "kind": "뉴스·기관 발표",
       "evidence": "S. Scott Crump - Co-founder and Board Director, Stratasys    yespress.io"
-    },
-    {
-      "category": "FDM",
-      "title": "Moisture-Responsive Printed Strips Retained in Rabbit Stomachs for Four Hours - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1pyT2s5Ul9zWjVON0p6WVdWQUJLdVJYYVlPT2lCM0JkTFdxbkZHYWxaVVpiMXpzbFJNVUd0RmlxUWVFWld3NHR3ZS1iTUhjZGFUbDhxQzVlOFdiTVhZQ1ZLNFpRWDRBMnVuSTFZb1UzRjRJQk53VjBoNlh0dnBMcXRTZ3RDUnVKOWhzOVlRQ2FaejlmU21nNW9iSGxWdDN1YS11OQ?oc=5",
-      "date": "Mon, 14 Dec 2026 08:49:01 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Moisture-Responsive Printed Strips Retained in Rabbit Stomachs for Four Hours    Bioengineer.org"
     },
     {
       "category": "FDM",
@@ -499,12 +481,12 @@
     },
     {
       "category": "SLA",
-      "title": "Dual-layer vascular phantoms held shape during stent imaging tests - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYl9QXzhMY3FjTXBINHpvTFZyRU9LSDlmTFZyOTFPa20tcmNJeFlmQ3NiQ2VIa25HRkd4LWhVN1hiSmxtU0pYdHAycG1oSTZQRVM1cE5tNDVjMURQcXVWWnZlSlIzcnBzeG5Tb21OYjhRUm5ubDRnOW9uMmEycmhjejJ3S2dXYXRmaGF2QTR2WkFxVWtkNkE?oc=5",
-      "date": "Sat, 19 Dec 2026 04:13:23 GMT",
-      "source": "Bioengineer.org",
+      "title": "Dental 3D Printing Market Report 2026-2031, By Product, Technology, and Geo - MarketsandMarkets",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUnpUSGNYNklXTjdibzJ3RERGVlhLcnhWSWVJczE3VXcxZGY0NUp4dTR6S1A0Mk9KMDljX1o0Wk93Qk10OUw5ZTlfRkZzSGJIall2NEt1Y2JrTHRscGdKdmhpUS1VUGtLb2VDaFdxYldjMEUxZURRb0JwYlhwMXZ0RU40akp2T2JlUXV6RjF1VTZ2U0U?oc=5",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "source": "MarketsandMarkets",
       "kind": "뉴스·기관 발표",
-      "evidence": "Dual-layer vascular phantoms held shape during stent imaging tests    Bioengineer.org"
+      "evidence": "Dental 3D Printing Market Report 2026-2031, By Product, Technology, and Geo    MarketsandMarkets"
     },
     {
       "category": "SLA",
@@ -607,15 +589,6 @@
     },
     {
       "category": "기타 소식",
-      "title": "Designing for Inspectability in Additive Manufacturing - Quality Magazine",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1R1UjdIYUM1ckJxd01MV05oSzZLcE5EWW5ielJlTkNRVmZqQTU2UUxqalg0NElfc1EwYkdTaGRuQWNBdmd3REl0N2N1akE4MkplMUxodWZCYXR2YXlzRmpBX2g3Z3BoNzZscUJkY2VmbkpTd0xncnJCc1Q2QXF5ZU4zdDFNTjRJTUh6TTlreDhiNVZRV1NoVS1mNUN4UQ?oc=5",
-      "date": "Mon, 14 Dec 2026 05:00:00 GMT",
-      "source": "Quality Magazine",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Designing for Inspectability in Additive Manufacturing    Quality Magazine"
-    },
-    {
-      "category": "기타 소식",
       "title": "Metal 3D Printing: Instruct3D Aims to Integrate Invisible Security Signatures into Components - 3Druck.com",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcWltYUF3ZVRRNDdOelNJcFlWVHdfTWRUNjMxWEkxR0xibzhCYWRCZF8zX21XWWlrZTN6b0RoaVVQM1htOERDZjJLWXJQRUNwcFVveHo3ZzA3eTRTVzB4d3pPdk9HSFVnNHRIU1JPd0I5eDd6clhNWWMyNlowRl80c01nWjVHTmdxdms5dDA5NjJxOG9rU3o2RGxMUmNmNFhqTUJCWENrbDB3UUw1UFVDQ2VQUjBqNVpWMEc0UFZSb1lMTmVMQ0RaVmVfNjBwNjNT?oc=5",
       "date": "Fri, 18 Dec 2026 18:46:34 GMT",
@@ -706,6 +679,69 @@
     },
     {
       "category": "DED·WAAM",
+      "title": "Meltio Introduces US-Assembled Robot Cell for Industrial Metal 3D Printing - Machine Maker",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR0NqUDJzaXNkUFVXaW1mUE1rZTNHMC1vVDdSdklNTjlhaExEcVJlSmFQR25uWjVHRllHU1ZWT3pBTG1majAzZERoTU16UGkxTXMtdkh6QXVMZkg4WXZoR3FVcGpBbUN1YkNfTzJ6NFNVNHNYYzVkYzN3VHAzX0hVUEhvT1NaaXdTMFE2MDZmNWtTVlNlUEgzYm9hVTc5S3JEVnJGZG1qbkk2dEhW?oc=5",
+      "date": "Sat, 19 Dec 2026 06:19:02 GMT",
+      "source": "Machine Maker",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Meltio Introduces US-Assembled Robot Cell for Industrial Metal 3D Printing    Machine Maker"
+    },
+    {
+      "category": "BAAM",
+      "title": "3D printed airless tires win Popular Science award - 3D Printing Industry",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWVQNC1reUdaZHlMWEFSblo4UmJpV1YtWnRXNDNSOE1acnBkWEJwbUpHX1M1ajQwVFVpVlNSc3k5M0VtRVd1S0RwRUVxLTh1RkJQX0VWU0VycHlnLVlJVk1KQzJtSWUxZ09vbUU3enh6Z0o5b2x2ekFYeWM5Qm1rY3hfVGFudkN3TnJsYUpUUzRSLWJtaWkxZU5R?oc=5",
+      "date": "Thu, 17 Dec 2026 11:01:17 GMT",
+      "source": "3D Printing Industry",
+      "kind": "뉴스·기관 발표",
+      "evidence": "3D printed airless tires win Popular Science award    3D Printing Industry"
+    },
+    {
+      "category": "PBF",
+      "title": "Simulation-Based Dynamic Laser Beam Shape Optimization in Powder Bed Fusion of Metals - springerprofessional.de",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGlPVXdadUVaTXNGZVhTQXhUUzBYUTQzVW5MdmhqVlhQSW40eDAzMHhFc0ptVjk3YUhydUVuMVVWSUpFMXI1LWExVHlJVkE5c0c0TnFLVmNLbmY5cXpBVUU4QTdFTDFwSkxianFaUk00S3JGVnJvNlVXUWdLek44WkstaEVMblpXM1dITVBDc1VDM1ZOX045bTBRLVJCSGo2akl1Y1A3R1ZSM2VZWnc?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "source": "springerprofessional.de",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Simulation-Based Dynamic Laser Beam Shape Optimization in Powder Bed Fusion of Metals    springerprofessional.de"
+    },
+    {
+      "category": "PBF",
+      "title": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNW5OTUd3NmY5VzBSX281UmpEOV9kM2ZnLXV2eERJa1paOUFGeUxZUnVzU01XTGd1dkg5YVhRMUlEb0I1RHpUWXlVY01aVVlJX1NhV3M0MFhKd1ZsbDZraUJQdGw4eFo1eUJoU1FZWU1Gc0VvclpkY1EtVGlKVVh0c2g0eHZjWUtoTVRDajZPWUtrQQ?oc=5",
+      "date": "Mon, 14 Dec 2026 18:26:05 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Laser-Made Aluminum Composite Gains Strength With Boron Carbide    Bioengineer.org"
+    },
+    {
+      "category": "FDM",
+      "title": "Moisture-Responsive Printed Strips Retained in Rabbit Stomachs for Four Hours - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1pyT2s5Ul9zWjVON0p6WVdWQUJLdVJYYVlPT2lCM0JkTFdxbkZHYWxaVVpiMXpzbFJNVUd0RmlxUWVFWld3NHR3ZS1iTUhjZGFUbDhxQzVlOFdiTVhZQ1ZLNFpRWDRBMnVuSTFZb1UzRjRJQk53VjBoNlh0dnBMcXRTZ3RDUnVKOWhzOVlRQ2FaejlmU21nNW9iSGxWdDN1YS11OQ?oc=5",
+      "date": "Mon, 14 Dec 2026 08:49:01 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Moisture-Responsive Printed Strips Retained in Rabbit Stomachs for Four Hours    Bioengineer.org"
+    },
+    {
+      "category": "SLA",
+      "title": "Dual-layer vascular phantoms held shape during stent imaging tests - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYl9QXzhMY3FjTXBINHpvTFZyRU9LSDlmTFZyOTFPa20tcmNJeFlmQ3NiQ2VIa25HRkd4LWhVN1hiSmxtU0pYdHAycG1oSTZQRVM1cE5tNDVjMURQcXVWWnZlSlIzcnBzeG5Tb21OYjhRUm5ubDRnOW9uMmEycmhjejJ3S2dXYXRmaGF2QTR2WkFxVWtkNkE?oc=5",
+      "date": "Sat, 19 Dec 2026 04:13:23 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Dual-layer vascular phantoms held shape during stent imaging tests    Bioengineer.org"
+    },
+    {
+      "category": "기타 소식",
+      "title": "Designing for Inspectability in Additive Manufacturing - Quality Magazine",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1R1UjdIYUM1ckJxd01MV05oSzZLcE5EWW5ielJlTkNRVmZqQTU2UUxqalg0NElfc1EwYkdTaGRuQWNBdmd3REl0N2N1akE4MkplMUxodWZCYXR2YXlzRmpBX2g3Z3BoNzZscUJkY2VmbkpTd0xncnJCc1Q2QXF5ZU4zdDFNTjRJTUh6TTlreDhiNVZRV1NoVS1mNUN4UQ?oc=5",
+      "date": "Mon, 14 Dec 2026 05:00:00 GMT",
+      "source": "Quality Magazine",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Designing for Inspectability in Additive Manufacturing    Quality Magazine"
+    },
+    {
+      "category": "DED·WAAM",
       "title": "Keeping large metal 3D prints level, one layer at a time - Asia Research News |",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEY5NHo5Y1NadDYzZkw2eEhubmRFcnhELW85TVNXcWdhLVgwZlFhTENpcVZVUHZ4UjZPQTU2azFVbzhKbUpsZnJjV0JLMmdJNEVlb0cxYlZ2WHpDd2dJOTdvRDRaWlBDSHRoNGdxNjdwcXZlZm92M1B5QWx3R0RyblFOVHREem1BbFZDWUMwMnZwN1BmRWc?oc=5",
       "date": "Thu, 17 Dec 2026 14:14:51 GMT",
@@ -730,15 +766,6 @@
       "source": "TradingView",
       "kind": "뉴스·기관 발표",
       "evidence": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure    TradingView"
-    },
-    {
-      "category": "PBF",
-      "title": "Monash research explores new possibilities for metal 3D printing in manufacturing - Australian Manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbnBpYTVkQVZQWWFwZElVN0dIdFhxbHpNb05McDhrN19EbWxuU0xvb2VvNkhiOFJiQmtaTVY3QVQxOFRVNk9yRC1tQ0M3ak5YRXdoRWRiSkFwd0RfaG9ISHV5NTNNSlhtUnB0YkwwQWpxTUptc0U1ZmdrTE93Yk80bnVZazdXblEtT1dkZUs2NnJWRFViT2JzLVVUcVdSMnNQbmFrOFlZNVY2SFh2cy00cXJYUjJIY1ZJM3hEelhYZW9QSzg?oc=5",
-      "date": "Thu, 17 Dec 2026 03:58:47 GMT",
-      "source": "Australian Manufacturing",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Monash research explores new possibilities for metal 3D printing in manufacturing    Australian Manufacturing"
     },
     {
       "category": "PBF",
