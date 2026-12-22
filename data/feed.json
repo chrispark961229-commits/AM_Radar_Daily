@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-21T23:32:01.930824+00:00",
+  "updated": "2026-12-22T23:32:53.154248+00:00",
   "errors": [],
   "items": [
-    {
-      "category": "DED·WAAM",
-      "title": "Meltio launch US-built version of its DED Cell - develop3d",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRGZGMVdqUE10QWF2RXhoM01PNHZWY2ExaVBGdE1OYUZqdXhva2RhclFWVTdoc05ReTVFVVBxSDRZM01iVTBqT2hwWWdnWElKc3UtbURhNWp2TDNsRUZsS0tFU2dodWowS1lNMmJ4ejdFeVVsNDJ6VGdud0pNVVdZeVVIWUM4d0k?oc=5",
-      "date": "Tue, 15 Dec 2026 15:44:00 GMT",
-      "source": "develop3d",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Meltio launch US-built version of its DED Cell    develop3d"
-    },
     {
       "category": "DED·WAAM",
       "title": "Metal 3D printing reduces the weight of engine mounts for Caterpillar bulldozers - 3Druck.com",
@@ -148,15 +139,6 @@
     },
     {
       "category": "BAAM",
-      "title": "Rapid Fusion targets £2m sales boost after sealing German collaboration - UK News Group",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEtNVlhSVXBtV0psaGZGc0J4Nzc3V290MDhQZTNSeVcyTjM5dG4zemN3T0swQ3pqenh3T0Q4QUJaTHBPcXoweUJzSUxhT0RoR041bjZFRWcwM0M2ZEZaVGd4dklZdVFURDE4X2o3V1owNDN5ZnoyVER6X3VOeTZGck5Wc1ZUa2kyY19yaVFNR182OHlRd0RyUWRBb2lxSWxPbE5J?oc=5",
-      "date": "Tue, 15 Dec 2026 14:52:04 GMT",
-      "source": "UK News Group",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Rapid Fusion targets £2m sales boost after sealing German collaboration    UK News Group"
-    },
-    {
-      "category": "BAAM",
       "title": "Inductor for a Low-power Helical Savonius Vertical Axis Wind Turbine",
       "url": "https://doi.org/10.47176/jafm.20.2.4624",
       "date": "2027-02-01",
@@ -265,12 +247,12 @@
     },
     {
       "category": "PBF",
-      "title": "Laser Sintering Powders Market Growth Through 2035 Driven by Industrial Additive Manufacturing for End-Use Parts - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjFWNWtXd2pONkFpOUQzRkVHQkRidkFXMVV5ckgzQUU5Qk51N3RCWDVBX0pGX0tSaXlfZWo0UVdmOHRZdG9oQk1scHFVMkdjdlN0bGlyR2RzejdnTWphQVVOTTlaQVdvUXhFcUpiNXdId0E3S0ZqZXYyV3IyZzdjWDFJeTdRaG9LUWRSeTdHU0h3T2pjT09FRTR6d28wNG5PMXhSU28yUkJrOWVSd3o3amYwVlp5Yl9WbWRlRkhmd2gxMmM5RENGR0F0WU9ULVhjN1pXT1ZKSWd6ZGthM2NyVWM2SllmUQ?oc=5",
-      "date": "Sat, 19 Dec 2026 11:21:14 GMT",
-      "source": "IndexBox",
+      "title": "Texas A&M 3D-Printed Nitinol Part Moves in Stages Without Seams - https://3dprinting.com/",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPek1GdEpWNlRZOU1YR0RTMXM0WDVub1hnR1VfTWVPVXZFeEZsVmt2Rktsa08tcGhMOGxWXzVYRXhBZ0lSMEJMWWNIVEt0S05WdVdFYml2eHUtRm95dVd0cWRpWWlsNFZvV2JRZkVPOHVGRTFxSGg5VFNYeTN1WFNpTGRMdjJERXhpTnNObGMtWUx3SDFtNGc?oc=5",
+      "date": "Tue, 22 Dec 2026 17:11:37 GMT",
+      "source": "https://3dprinting.com/",
       "kind": "뉴스·기관 발표",
-      "evidence": "Laser Sintering Powders Market Growth Through 2035 Driven by Industrial Additive Manufacturing for End-Use Parts - News and Statistics    IndexBox"
+      "evidence": "Texas A&M 3D-Printed Nitinol Part Moves in Stages Without Seams    https://3dprinting.com/"
     },
     {
       "category": "PBF",
@@ -370,15 +352,6 @@
       "source": "yespress.io",
       "kind": "뉴스·기관 발표",
       "evidence": "S. Scott Crump - Co-founder and Board Director, Stratasys    yespress.io"
-    },
-    {
-      "category": "FDM",
-      "title": "Los Alamos used a China-made Bambu 3D printer as Pentagon ban nears - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWxmR2tGdnV6SzVRb1ktWXE1LWZWTTdiQVNzcm1jd1I0cEMyUmY4YzU5Zkt3Qk8zZ0diOENsLTd4RnpWY0tCY1lzNW5aMnpfdXl5b2JuN0plQkp2VmUtUk5XaVJtSVhveUhMMllieFJUTjZtTmlLRTBiR180VTVNQWhLNzBvcURBaUREblRuaGFkdw?oc=5",
-      "date": "Tue, 15 Dec 2026 16:39:05 GMT",
-      "source": "MLQ.ai",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Los Alamos used a China-made Bambu 3D printer as Pentagon ban nears    MLQ.ai"
     },
     {
       "category": "FDM",
@@ -490,12 +463,12 @@
     },
     {
       "category": "SLA",
-      "title": "Industrial Ceramic Printing Platforms Market to Reach USD 271.8 - openPR.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSjRZSW4zSjNPLVNnWFk1cHF6WGxDaE9KT3MwclJKRmlNVE4zZ0hvNTBEbDE4RmFkNUNLeEg2RFpTZW1tMm5MYWxNYmVnYkt6VEdEWURIMHJQal8yREo2LXZoWWhhcWprQy1JSXE5Z0tjOHVfa3RvNHI3MFJwclpocVdmZ0VnM0VrQXBhbm1LZkdfZnBYQUEyZTZEVVdsRFhV?oc=5",
-      "date": "Thu, 17 Dec 2026 08:04:11 GMT",
-      "source": "openPR.com",
+      "title": "World Diacrylate Photopolymer Resins - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS0ZUSUMxdl9sWW9paXFLeU1pM21RdGVJVVAwVnRHVlpxdDEyNmpvM0h1LTlsQ2Zucm9DNmRrckN0UTZaTkcwOHN5UUVYZXBRVkRTYi1NMUpPOE0yVnVSTXJLT29rWktqa2FDNnFKUXp0R2JZNUpaU2Z5VHh6QjljLXluWGhaQ2VpRjB6THg5bGlBREIxRmtjZFhmMkI3OXZkX2VrU2F3b2NVWEx5TTNHcTc1Z3lSYTRFeEt4YlExeGRhWnM5LUJhQw?oc=5",
+      "date": "Tue, 22 Dec 2026 05:22:02 GMT",
+      "source": "IndexBox",
       "kind": "뉴스·기관 발표",
-      "evidence": "Industrial Ceramic Printing Platforms Market to Reach USD 271.8    openPR.com"
+      "evidence": "World Diacrylate Photopolymer Resins - Market Analysis, Forecast, Size, Trends and Insights    IndexBox"
     },
     {
       "category": "SLA",
@@ -589,6 +562,15 @@
     },
     {
       "category": "기타 소식",
+      "title": "Metal 3D Printing: NASA Develops Digital Twin to Predict Material Failure - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDJyeUFKYV9BMi1FYjhReWFobWRzX1M3UXNZcUExSUVHOGhfeU9zWlkyQ1RtV3BVUWhNdTVJbGdDa3lQcDh1UDV2bGdNTGItbFNKVEpRQ2ZQdzcwdGpLbnEyVjFjMVVTcGlZOTNmY3ZxQjBxbF9QZWlVX1UxU1VKUUdSTXNueUF1WkJQUUVycmdKRGp0TDZFZE5CR0lESXhxczVodG5QUVFOb2VjQzlqbDV2MA?oc=5",
+      "date": "Mon, 21 Dec 2026 10:46:04 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal 3D Printing: NASA Develops Digital Twin to Predict Material Failure    3Druck.com"
+    },
+    {
+      "category": "기타 소식",
       "title": "Metal 3D Printing: Instruct3D Aims to Integrate Invisible Security Signatures into Components - 3Druck.com",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcWltYUF3ZVRRNDdOelNJcFlWVHdfTWRUNjMxWEkxR0xibzhCYWRCZF8zX21XWWlrZTN6b0RoaVVQM1htOERDZjJLWXJQRUNwcFVveHo3ZzA3eTRTVzB4d3pPdk9HSFVnNHRIU1JPd0I5eDd6clhNWWMyNlowRl80c01nWjVHTmdxdms5dDA5NjJxOG9rU3o2RGxMUmNmNFhqTUJCWENrbDB3UUw1UFVDQ2VQUjBqNVpWMEc0UFZSb1lMTmVMQ0RaVmVfNjBwNjNT?oc=5",
       "date": "Fri, 18 Dec 2026 18:46:34 GMT",
@@ -676,6 +658,51 @@
       "source": "Structural durability & health monitoring",
       "kind": "논문·연구자료",
       "evidence": "Truss systems are essential structural components for efficient load transfer in many engineering applications, such as long-span bridges, space and aerospace structures, industrial roofs, transmission towers, and offshore installations. Traditional deterministic methodologies, such as linear finite element modeling, flexibility and stiffness formulations, and static equilibrium principles, have been superseded by data-centric frameworks that incorporate artificial intelligence and AI technologies into truss design. This article highlights contemporary data-driven approaches for assessing, planning, optimizing, and monitoring truss structural health. The study also examines cutting-edge techniques such as surrogate-assisted optimization, topology and size optimization, digital twin-enabled structural management, and machine learning applications for vibration monitoring and damage diagnosis. This paper examines how recent advances in generative design approaches, graph-based neural networks, reinforcement learning frameworks, and physics-informed learning models have affected structural engineering practices. According to the findings, these techniques can greatly increase computational efficiency and structural performance and enable near-real-time structural issue analysis. Despite these advantages, downsides include difficulty maintaining physical realism in trained models, limited training data, uneven data quality, and limited transferability across structural configurations. Finally, the paper outlines future research objectives, focusing on long-term structural optimization, adaptive self-learning structural systems, and the seamless integration of digital twin technologies into truss lifecycle management."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Meltio launch US-built version of its DED Cell - develop3d",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRGZGMVdqUE10QWF2RXhoM01PNHZWY2ExaVBGdE1OYUZqdXhva2RhclFWVTdoc05ReTVFVVBxSDRZM01iVTBqT2hwWWdnWElKc3UtbURhNWp2TDNsRUZsS0tFU2dodWowS1lNMmJ4ejdFeVVsNDJ6VGdud0pNVVdZeVVIWUM4d0k?oc=5",
+      "date": "Tue, 15 Dec 2026 15:44:00 GMT",
+      "source": "develop3d",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Meltio launch US-built version of its DED Cell    develop3d"
+    },
+    {
+      "category": "BAAM",
+      "title": "Rapid Fusion targets £2m sales boost after sealing German collaboration - UK News Group",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEtNVlhSVXBtV0psaGZGc0J4Nzc3V290MDhQZTNSeVcyTjM5dG4zemN3T0swQ3pqenh3T0Q4QUJaTHBPcXoweUJzSUxhT0RoR041bjZFRWcwM0M2ZEZaVGd4dklZdVFURDE4X2o3V1owNDN5ZnoyVER6X3VOeTZGck5Wc1ZUa2kyY19yaVFNR182OHlRd0RyUWRBb2lxSWxPbE5J?oc=5",
+      "date": "Tue, 15 Dec 2026 14:52:04 GMT",
+      "source": "UK News Group",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Rapid Fusion targets £2m sales boost after sealing German collaboration    UK News Group"
+    },
+    {
+      "category": "PBF",
+      "title": "Laser Sintering Powders Market Growth Through 2035 Driven by Industrial Additive Manufacturing for End-Use Parts - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjFWNWtXd2pONkFpOUQzRkVHQkRidkFXMVV5ckgzQUU5Qk51N3RCWDVBX0pGX0tSaXlfZWo0UVdmOHRZdG9oQk1scHFVMkdjdlN0bGlyR2RzejdnTWphQVVOTTlaQVdvUXhFcUpiNXdId0E3S0ZqZXYyV3IyZzdjWDFJeTdRaG9LUWRSeTdHU0h3T2pjT09FRTR6d28wNG5PMXhSU28yUkJrOWVSd3o3amYwVlp5Yl9WbWRlRkhmd2gxMmM5RENGR0F0WU9ULVhjN1pXT1ZKSWd6ZGthM2NyVWM2SllmUQ?oc=5",
+      "date": "Sat, 19 Dec 2026 11:21:14 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Laser Sintering Powders Market Growth Through 2035 Driven by Industrial Additive Manufacturing for End-Use Parts - News and Statistics    IndexBox"
+    },
+    {
+      "category": "FDM",
+      "title": "Los Alamos used a China-made Bambu 3D printer as Pentagon ban nears - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWxmR2tGdnV6SzVRb1ktWXE1LWZWTTdiQVNzcm1jd1I0cEMyUmY4YzU5Zkt3Qk8zZ0diOENsLTd4RnpWY0tCY1lzNW5aMnpfdXl5b2JuN0plQkp2VmUtUk5XaVJtSVhveUhMMllieFJUTjZtTmlLRTBiR180VTVNQWhLNzBvcURBaUREblRuaGFkdw?oc=5",
+      "date": "Tue, 15 Dec 2026 16:39:05 GMT",
+      "source": "MLQ.ai",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Los Alamos used a China-made Bambu 3D printer as Pentagon ban nears    MLQ.ai"
+    },
+    {
+      "category": "SLA",
+      "title": "Industrial Ceramic Printing Platforms Market to Reach USD 271.8 - openPR.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSjRZSW4zSjNPLVNnWFk1cHF6WGxDaE9KT3MwclJKRmlNVE4zZ0hvNTBEbDE4RmFkNUNLeEg2RFpTZW1tMm5MYWxNYmVnYkt6VEdEWURIMHJQal8yREo2LXZoWWhhcWprQy1JSXE5Z0tjOHVfa3RvNHI3MFJwclpocVdmZ0VnM0VrQXBhbm1LZkdfZnBYQUEyZTZEVVdsRFhV?oc=5",
+      "date": "Thu, 17 Dec 2026 08:04:11 GMT",
+      "source": "openPR.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Industrial Ceramic Printing Platforms Market to Reach USD 271.8    openPR.com"
     },
     {
       "category": "DED·WAAM",
