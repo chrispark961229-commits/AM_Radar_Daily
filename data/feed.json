@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:32:53.154248+00:00",
+  "updated": "2026-12-23T23:34:48.735650+00:00",
   "errors": [],
   "items": [
     {
@@ -121,15 +121,6 @@
     },
     {
       "category": "BAAM",
-      "title": "EDGE Defence and Hyperion Systems partner on uncrewed maritime systems - Asia Pacific Defence Reporter",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZi1zeU5CNzVvS2NmT2kwYUFvQkpMbE9lLW96QkhYRjNvS1ZqWFdoUTBaSHBHdjRwcUpwb2Rub0RWNDlCWU9RcnF3NHZqTlMyNGdzMjBHZERqc21FVXNKbk1feXFuU2RVN292VlFUVTRGMUU3azQtWkZDNmY5cWozdEUtXzA4cE9qYXRZS3FTMjZUYlpQNk1UblZPeEZqR1dKc2drTTB1SGlPMUlTamRUY24tYmI4Zw?oc=5",
-      "date": "Sun, 20 Dec 2026 21:16:35 GMT",
-      "source": "Asia Pacific Defence Reporter",
-      "kind": "뉴스·기관 발표",
-      "evidence": "EDGE Defence and Hyperion Systems partner on uncrewed maritime systems    Asia Pacific Defence Reporter"
-    },
-    {
-      "category": "BAAM",
       "title": "Hyperion partners with Edge Defence on sovereign maritime manufacturing - Australian Manufacturing",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjUyOEt2eTFhdzdXcndPdExRZGt6TUxHYVdlWEMtWlBuODNJZXhhNmVhQk1PWlF1bnplRE1iTG5uTzVES2ljaFlBZFUxQ0l5RTJaY3ptVkdYN3pDdkhLVjRmSXo2dlRTRUFnOHFuZVMxOHZqNTFSQXJvaE8wX0hieXVTTGtrSFVac3ZZdjdfRi1IWTFBQnpqdjRpZXY4aEtmMkdmalM0Z0RsR2wwaFg1MExBR3NUdw?oc=5",
       "date": "Thu, 17 Dec 2026 01:57:13 GMT",
@@ -238,6 +229,15 @@
     },
     {
       "category": "PBF",
+      "title": "Texas A&M 3D-Printed Nitinol Part Moves in Stages Without Seams - https://3dprinting.com/",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPek1GdEpWNlRZOU1YR0RTMXM0WDVub1hnR1VfTWVPVXZFeEZsVmt2Rktsa08tcGhMOGxWXzVYRXhBZ0lSMEJMWWNIVEt0S05WdVdFYml2eHUtRm95dVd0cWRpWWlsNFZvV2JRZkVPOHVGRTFxSGg5VFNYeTN1WFNpTGRMdjJERXhpTnNObGMtWUx3SDFtNGc?oc=5",
+      "date": "Tue, 22 Dec 2026 17:11:37 GMT",
+      "source": "https://3dprinting.com/",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Texas A&M 3D-Printed Nitinol Part Moves in Stages Without Seams    https://3dprinting.com/"
+    },
+    {
+      "category": "PBF",
       "title": "Element Choice Barely Changed Simulated Fatigue Hotspots in IN625 - Bioengineer.org",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONjRrRDZQVnFuVTFFZWlvU0RTdlU4eld0TWxDMXZ6NWY3aVRBeVlQc3VkLVpHcWRRMEFPem00VGlTY09LbXFDVEVoZGpmSlgtdXFQQTNTeDVfM3pMTjJ6anNvZldwNHU5Z3FtU2lqajllV1dOeHRCS2ZYaHEtWmMwUkJBcW95VXo5Wl9xdENqZjFJdF95?oc=5",
       "date": "Thu, 17 Dec 2026 03:16:23 GMT",
@@ -247,12 +247,12 @@
     },
     {
       "category": "PBF",
-      "title": "Texas A&M 3D-Printed Nitinol Part Moves in Stages Without Seams - https://3dprinting.com/",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPek1GdEpWNlRZOU1YR0RTMXM0WDVub1hnR1VfTWVPVXZFeEZsVmt2Rktsa08tcGhMOGxWXzVYRXhBZ0lSMEJMWWNIVEt0S05WdVdFYml2eHUtRm95dVd0cWRpWWlsNFZvV2JRZkVPOHVGRTFxSGg5VFNYeTN1WFNpTGRMdjJERXhpTnNObGMtWUx3SDFtNGc?oc=5",
-      "date": "Tue, 22 Dec 2026 17:11:37 GMT",
-      "source": "https://3dprinting.com/",
+      "title": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREJKRkthWHlUTmhiWFM3ZTdQWGRtYUNQLWxsWWExZEp4TzFlbXVWaG1IZXZfb3FyYU0yd3ZMa3FtNWVTWklmdlppamRYcjZiMnlNX1ZJR3FXdWUydnV2aVNySm1BbU5kWTRHNFEyUUFWcHUzUk5NT3lnZzhGY0VfZ3h0UWhKUnAxUUhXSjVrbFpxQnB3U0NySElGSmtQaTl0aXludHhXeTBQZ2VPcWVCRmdrbG40T1lrR0NkN2FUNVZXcHRiMFI0aUNSbmdySXkyLXhZRTJWeFNyeGt0QTZpRWJ1TQ?oc=5",
+      "date": "Thu, 17 Dec 2026 14:00:00 GMT",
+      "source": "TradingView",
       "kind": "뉴스·기관 발표",
-      "evidence": "Texas A&M 3D-Printed Nitinol Part Moves in Stages Without Seams    https://3dprinting.com/"
+      "evidence": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure    TradingView"
     },
     {
       "category": "PBF",
@@ -343,15 +343,6 @@
       "source": "EES Catalysis",
       "kind": "논문·연구자료",
       "evidence": "Reaction field engineering provides an integrative framework for coordinating active sites, local environments, spatial organization, catalytic functions, and reactor operation in CO 2 hydrogenation toward formic acid and formate."
-    },
-    {
-      "category": "FDM",
-      "title": "S. Scott Crump - Co-founder and Board Director, Stratasys - yespress.io",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WU2RRTzl2UEJtb3BTVkJsQ2hnaGpHYTdYOE1vVGgzS3gxZnF2ZzJjVjZ6QWlJTEhSV2p4eTg2QTZhMWdVRXc?oc=5",
-      "date": "Wed, 16 Dec 2026 17:43:28 GMT",
-      "source": "yespress.io",
-      "kind": "뉴스·기관 발표",
-      "evidence": "S. Scott Crump - Co-founder and Board Director, Stratasys    yespress.io"
     },
     {
       "category": "FDM",
@@ -451,6 +442,15 @@
       "source": "International Journal of Engineering",
       "kind": "논문·연구자료",
       "evidence": "This study investigates the design, processing, and optimization of electromagnetic wave-absorbing nano-coatings based on epoxy matrices reinforced with Al₂O₃, Fe₂O₃, and ZnO nanoparticles. The research focuses on understanding the key parameters influencing microwave absorption and developing multilayer structures capable of minimizing reflection loss over a broad frequency range. Nanoparticles with an average size of 10–100 nm were uniformly incorporated into epoxy resins, and the resulting composites were examined through FTIR, SEM, and vector network analysis. SEM results confirmed strong interfacial adhesion between the matrix and fillers, while FTIR spectra indicated no chemical incompatibility, demonstrating effective hydrogen bonding and stable network formation. Network analyzer measurements in the 8–14 GHz range showed reflection losses of –16.3 dB for Fe₂O₃, –12.8 dB for ZnO, and –18.3 dB for Al₂O₃, corresponding to radar absorption levels of 85%, 77%, and 88%, respectively. To enhance performance, an imitation-based optimization (ISO) algorithm was applied to determine the most efficient multilayer absorber architecture. The optimal configuration, a three-layer epoxy system combining Fe₂O₃, ZnO, and Al₂O₃ nanofillers, achieved a reflection loss of –45 dB, equivalent to approximately 94% microwave absorption. These results highlight the potential of ISO-guided design for engineering advanced radar-absorbing coatings."
+    },
+    {
+      "category": "SLA",
+      "title": "3D Printing Pioneer Chuck Hull on His New Book and an Industry Bigger Than Any One Inventor - All3DP",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmZqWVNZLTRVWWt4NHUxbENWR3E3VDQxdWMxOHRua2tNZ2NSNml4S1M1amo2bklKZTVRd0VzRzJHWUFlYzZadzNhS0tFenZVUHNMbnNNY1FqTGJaSm5TTFV3emJMMWktQmVoSjF2RkxyNEczV0tWRkNPYnJhU3pDTlJjMnhXa2JKYzUxSXU2RkkyTmkxSkFOZWd4anduNlFTWkJIb2dTbDdDWEZMUHlYdWFtVQ?oc=5",
+      "date": "Wed, 23 Dec 2026 13:42:25 GMT",
+      "source": "All3DP",
+      "kind": "뉴스·기관 발표",
+      "evidence": "3D Printing Pioneer Chuck Hull on His New Book and an Industry Bigger Than Any One Inventor    All3DP"
     },
     {
       "category": "SLA",
@@ -660,6 +660,24 @@
       "evidence": "Truss systems are essential structural components for efficient load transfer in many engineering applications, such as long-span bridges, space and aerospace structures, industrial roofs, transmission towers, and offshore installations. Traditional deterministic methodologies, such as linear finite element modeling, flexibility and stiffness formulations, and static equilibrium principles, have been superseded by data-centric frameworks that incorporate artificial intelligence and AI technologies into truss design. This article highlights contemporary data-driven approaches for assessing, planning, optimizing, and monitoring truss structural health. The study also examines cutting-edge techniques such as surrogate-assisted optimization, topology and size optimization, digital twin-enabled structural management, and machine learning applications for vibration monitoring and damage diagnosis. This paper examines how recent advances in generative design approaches, graph-based neural networks, reinforcement learning frameworks, and physics-informed learning models have affected structural engineering practices. According to the findings, these techniques can greatly increase computational efficiency and structural performance and enable near-real-time structural issue analysis. Despite these advantages, downsides include difficulty maintaining physical realism in trained models, limited training data, uneven data quality, and limited transferability across structural configurations. Finally, the paper outlines future research objectives, focusing on long-term structural optimization, adaptive self-learning structural systems, and the seamless integration of digital twin technologies into truss lifecycle management."
     },
     {
+      "category": "BAAM",
+      "title": "EDGE Defence and Hyperion Systems partner on uncrewed maritime systems - Asia Pacific Defence Reporter",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZi1zeU5CNzVvS2NmT2kwYUFvQkpMbE9lLW96QkhYRjNvS1ZqWFdoUTBaSHBHdjRwcUpwb2Rub0RWNDlCWU9RcnF3NHZqTlMyNGdzMjBHZERqc21FVXNKbk1feXFuU2RVN292VlFUVTRGMUU3azQtWkZDNmY5cWozdEUtXzA4cE9qYXRZS3FTMjZUYlpQNk1UblZPeEZqR1dKc2drTTB1SGlPMUlTamRUY24tYmI4Zw?oc=5",
+      "date": "Sun, 20 Dec 2026 21:16:35 GMT",
+      "source": "Asia Pacific Defence Reporter",
+      "kind": "뉴스·기관 발표",
+      "evidence": "EDGE Defence and Hyperion Systems partner on uncrewed maritime systems    Asia Pacific Defence Reporter"
+    },
+    {
+      "category": "FDM",
+      "title": "S. Scott Crump - Co-founder and Board Director, Stratasys - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WU2RRTzl2UEJtb3BTVkJsQ2hnaGpHYTdYOE1vVGgzS3gxZnF2ZzJjVjZ6QWlJTEhSV2p4eTg2QTZhMWdVRXc?oc=5",
+      "date": "Wed, 16 Dec 2026 17:43:28 GMT",
+      "source": "yespress.io",
+      "kind": "뉴스·기관 발표",
+      "evidence": "S. Scott Crump - Co-founder and Board Director, Stratasys    yespress.io"
+    },
+    {
       "category": "DED·WAAM",
       "title": "Meltio launch US-built version of its DED Cell - develop3d",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRGZGMVdqUE10QWF2RXhoM01PNHZWY2ExaVBGdE1OYUZqdXhva2RhclFWVTdoc05ReTVFVVBxSDRZM01iVTBqT2hwWWdnWElKc3UtbURhNWp2TDNsRUZsS0tFU2dodWowS1lNMmJ4ejdFeVVsNDJ6VGdud0pNVVdZeVVIWUM4d0k?oc=5",
@@ -784,15 +802,6 @@
       "source": "Metal Additive Manufacturing magazine",
       "kind": "뉴스·기관 발표",
       "evidence": "SeAH increases AM powder production at $110 million Texas facility    Metal Additive Manufacturing magazine"
-    },
-    {
-      "category": "PBF",
-      "title": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREJKRkthWHlUTmhiWFM3ZTdQWGRtYUNQLWxsWWExZEp4TzFlbXVWaG1IZXZfb3FyYU0yd3ZMa3FtNWVTWklmdlppamRYcjZiMnlNX1ZJR3FXdWUydnV2aVNySm1BbU5kWTRHNFEyUUFWcHUzUk5NT3lnZzhGY0VfZ3h0UWhKUnAxUUhXSjVrbFpxQnB3U0NySElGSmtQaTl0aXludHhXeTBQZ2VPcWVCRmdrbG40T1lrR0NkN2FUNVZXcHRiMFI0aUNSbmdySXkyLXhZRTJWeFNyeGt0QTZpRWJ1TQ?oc=5",
-      "date": "Thu, 17 Dec 2026 14:00:00 GMT",
-      "source": "TradingView",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure    TradingView"
     },
     {
       "category": "PBF",
