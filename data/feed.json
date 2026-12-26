@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:31:25.416052+00:00",
+  "updated": "2026-12-26T23:27:42.381559+00:00",
   "errors": [],
   "items": [
     {
@@ -112,15 +112,6 @@
     },
     {
       "category": "BAAM",
-      "title": "High-Viscosity Thick-Layer Resin Market Growth Forecast Rises Toward 2035 as Large-Format Additive Manufacturing Expands - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2FGTVp5UTgtQ2VaLWNhcGlJMEV3bE92bHRFaEN6QnJ3cWRqUjZJclczbUhSS3lSX0psbll3dzNWVEhkZHVHcFpOekhtNFd6ei1GLUszX0VXeDFxWl9XY1cxa1gzbFByekhxaTFXOXI3WHk3UjBlcWlRQTNQU3NwM19XcFoyYlpyOFV4SlNZTGNaWEFWSWNlZGdTS0doWTB4NGNlakd0NzYxRklyclVrSU5IcW9lOFFCUnpwMlUtaUJkb1pGaUlKdXh5akZlNzFIbHRMNzNfV2RMQ2xi?oc=5",
-      "date": "Sun, 20 Dec 2026 22:41:19 GMT",
-      "source": "IndexBox",
-      "kind": "뉴스·기관 발표",
-      "evidence": "High-Viscosity Thick-Layer Resin Market Growth Forecast Rises Toward 2035 as Large-Format Additive Manufacturing Expands - News and Statistics    IndexBox"
-    },
-    {
-      "category": "BAAM",
       "title": "Inductor for a Low-power Helical Savonius Vertical Axis Wind Turbine",
       "url": "https://doi.org/10.47176/jafm.20.2.4624",
       "date": "2027-02-01",
@@ -211,6 +202,15 @@
     },
     {
       "category": "PBF",
+      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - 01net",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenJyWXotdXlhd2JPSTM4ZVNJY2NFWWRlbTRqamprTVVGNVBpdDM4Tng2LXNvMFRaRkhBMVk3Q1NRenNtVXdubnZIb2l4SHRPaWwzbHdMY2xzemNLMVBLNFNYeTEzNmtjcWxYUGhySTJwelFVa2hxMl9rTFIyLUdHcEZqOUhaRGphcE9TV0phNGJoZkswWGc?oc=5",
+      "date": "Fri, 25 Dec 2026 18:01:00 GMT",
+      "source": "01net",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    01net"
+    },
+    {
+      "category": "PBF",
       "title": "NASA Offers Up to $225,000 to Print Metal Aerospace Parts Larger Than One Meter by Combining LPBF and DED - 3D Printing Industry",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZkJVYVladG9VUE04eVJZVHhYOExtaVhBSmlLNzNvTXZlNUNzdjI4ZTVyZWlIc1Y2a3N3Ym16QmlZV3FpX2xtajlxXzN4OGRpeDRvZVdLTGg0XzV2WjVGUWFUOGFtaS02TVlHNHVQYmRDTnFTWk9vNlB2bUxGUlVrSDkyOWFINkRlV3ZjeTRsMzRFWUY3X0VvOGRFbnRfVk45RDEzd3VvMktFWVZkTnlnX3pHRlFEcmV1ajFkVEVLcWVZT1kxZ0pwd0NaNlh6eFBCb0xtWU1fcWh4NDZBVFU1Sg?oc=5",
       "date": "Mon, 21 Dec 2026 12:02:26 GMT",
@@ -235,15 +235,6 @@
       "source": "CNX Software",
       "kind": "뉴스·기관 발표",
       "evidence": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)    CNX Software"
-    },
-    {
-      "category": "PBF",
-      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd3RJcXI1SG9NM0hEZkxzWjl5b2pLb3BKenBxNVhBbTBvXzBaMDhrcFBEMVRsM0szS193ZE5reVNXWElhOUg4TnJ6VEd6dlNTa2lJQmVlUlhnRTlkMXRJdlZwZGlVTnRQTGpoR0pBQk1kbmZvYzlaQ1pRMUJaeEFuRVZIQmNfV3dsQVI2eDlsSFJqMW9Jd1NQQnQtYWpmOFZ2dmlpdFZpQVRGd0dPLUh4NVlpaEx0Mm41NnZWUjJUMlBSQ1JPb1E?oc=5",
-      "date": "Fri, 25 Dec 2026 15:01:00 GMT",
-      "source": "Business Wire",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    Business Wire"
     },
     {
       "category": "PBF",
@@ -415,15 +406,6 @@
       "source": "All3DP",
       "kind": "뉴스·기관 발표",
       "evidence": "3D Printing Pioneer Chuck Hull on His New Book and an Industry Bigger Than Any One Inventor    All3DP"
-    },
-    {
-      "category": "SLA",
-      "title": "Dual-layer vascular phantoms held shape during stent imaging tests - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYl9QXzhMY3FjTXBINHpvTFZyRU9LSDlmTFZyOTFPa20tcmNJeFlmQ3NiQ2VIa25HRkd4LWhVN1hiSmxtU0pYdHAycG1oSTZQRVM1cE5tNDVjMURQcXVWWnZlSlIzcnBzeG5Tb21OYjhRUm5ubDRnOW9uMmEycmhjejJ3S2dXYXRmaGF2QTR2WkFxVWtkNkE?oc=5",
-      "date": "Sat, 19 Dec 2026 04:13:23 GMT",
-      "source": "Bioengineer.org",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Dual-layer vascular phantoms held shape during stent imaging tests    Bioengineer.org"
     },
     {
       "category": "SLA",
@@ -604,6 +586,33 @@
       "source": "Structural durability & health monitoring",
       "kind": "논문·연구자료",
       "evidence": "Truss systems are essential structural components for efficient load transfer in many engineering applications, such as long-span bridges, space and aerospace structures, industrial roofs, transmission towers, and offshore installations. Traditional deterministic methodologies, such as linear finite element modeling, flexibility and stiffness formulations, and static equilibrium principles, have been superseded by data-centric frameworks that incorporate artificial intelligence and AI technologies into truss design. This article highlights contemporary data-driven approaches for assessing, planning, optimizing, and monitoring truss structural health. The study also examines cutting-edge techniques such as surrogate-assisted optimization, topology and size optimization, digital twin-enabled structural management, and machine learning applications for vibration monitoring and damage diagnosis. This paper examines how recent advances in generative design approaches, graph-based neural networks, reinforcement learning frameworks, and physics-informed learning models have affected structural engineering practices. According to the findings, these techniques can greatly increase computational efficiency and structural performance and enable near-real-time structural issue analysis. Despite these advantages, downsides include difficulty maintaining physical realism in trained models, limited training data, uneven data quality, and limited transferability across structural configurations. Finally, the paper outlines future research objectives, focusing on long-term structural optimization, adaptive self-learning structural systems, and the seamless integration of digital twin technologies into truss lifecycle management."
+    },
+    {
+      "category": "BAAM",
+      "title": "High-Viscosity Thick-Layer Resin Market Growth Forecast Rises Toward 2035 as Large-Format Additive Manufacturing Expands - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2FGTVp5UTgtQ2VaLWNhcGlJMEV3bE92bHRFaEN6QnJ3cWRqUjZJclczbUhSS3lSX0psbll3dzNWVEhkZHVHcFpOekhtNFd6ei1GLUszX0VXeDFxWl9XY1cxa1gzbFByekhxaTFXOXI3WHk3UjBlcWlRQTNQU3NwM19XcFoyYlpyOFV4SlNZTGNaWEFWSWNlZGdTS0doWTB4NGNlakd0NzYxRklyclVrSU5IcW9lOFFCUnpwMlUtaUJkb1pGaUlKdXh5akZlNzFIbHRMNzNfV2RMQ2xi?oc=5",
+      "date": "Sun, 20 Dec 2026 22:41:19 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "High-Viscosity Thick-Layer Resin Market Growth Forecast Rises Toward 2035 as Large-Format Additive Manufacturing Expands - News and Statistics    IndexBox"
+    },
+    {
+      "category": "PBF",
+      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd3RJcXI1SG9NM0hEZkxzWjl5b2pLb3BKenBxNVhBbTBvXzBaMDhrcFBEMVRsM0szS193ZE5reVNXWElhOUg4TnJ6VEd6dlNTa2lJQmVlUlhnRTlkMXRJdlZwZGlVTnRQTGpoR0pBQk1kbmZvYzlaQ1pRMUJaeEFuRVZIQmNfV3dsQVI2eDlsSFJqMW9Jd1NQQnQtYWpmOFZ2dmlpdFZpQVRGd0dPLUh4NVlpaEx0Mm41NnZWUjJUMlBSQ1JPb1E?oc=5",
+      "date": "Fri, 25 Dec 2026 15:01:00 GMT",
+      "source": "Business Wire",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    Business Wire"
+    },
+    {
+      "category": "SLA",
+      "title": "Dual-layer vascular phantoms held shape during stent imaging tests - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYl9QXzhMY3FjTXBINHpvTFZyRU9LSDlmTFZyOTFPa20tcmNJeFlmQ3NiQ2VIa25HRkd4LWhVN1hiSmxtU0pYdHAycG1oSTZQRVM1cE5tNDVjMURQcXVWWnZlSlIzcnBzeG5Tb21OYjhRUm5ubDRnOW9uMmEycmhjejJ3S2dXYXRmaGF2QTR2WkFxVWtkNkE?oc=5",
+      "date": "Sat, 19 Dec 2026 04:13:23 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Dual-layer vascular phantoms held shape during stent imaging tests    Bioengineer.org"
     },
     {
       "category": "DED·WAAM",
