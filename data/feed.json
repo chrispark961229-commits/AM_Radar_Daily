@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:29:43.230124+00:00",
+  "updated": "2026-12-28T23:37:08.579400+00:00",
   "errors": [],
   "items": [
     {
@@ -10,15 +10,6 @@
       "source": "3DPrint.com",
       "kind": "뉴스·기관 발표",
       "evidence": "AML3D Signs Agreement with DEFENSE MARITIME SOLUTIONS for Wire Arc Additive Manufacturing    3DPrint.com"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "Metal Additive Manufacturing Printers Market in Australia: Size, Trends and Forecast to 2035 - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNVhFd0JLdUIwVTY4TDAwLTdGRzNlbDA1YlU2bkl2U1Vidm5xZ3dCZEY4RkhpUHc2aTQxMlRnTlZ6MHZfWi1xenNJdGJtNUI0aXZHUjRfM2ljWVB4TzRXUEhqRHBnU3VaUmI5bXo4RlhMU0JPYmtMQWw2YlgxaVJ4N2FSMXcxSThpNU44cmJFMUdZZ2M4S29aMVZPbUdGYWdDcUtUQ1kyakpXZGVJMFIyaEZGOUxsZWIzOW1jZXE2UU1sSmU2ZjBB?oc=5",
-      "date": "Sun, 27 Dec 2026 17:40:07 GMT",
-      "source": "IndexBox",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Metal Additive Manufacturing Printers Market in Australia: Size, Trends and Forecast to 2035    IndexBox"
     },
     {
       "category": "DED·WAAM",
@@ -112,6 +103,15 @@
     },
     {
       "category": "BAAM",
+      "title": "Edge Defence and Hyperion Systems partner to build a sovereign supply chain for printed uncrewed maritime systems - Marine Business News",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZFdBTUtaRm5vTzZscVR6dXZqMGN6ZU5zRW1pb3k3SVNxOXJNTFhjZ3Mzdk5wUmtQWF9mNmNNRUY0S0lFcFhwcVBPeHFXRTBrT0hBUE9JQ29heURQRUc4RDZPUEZHV2RBTld3djg0ZUhnUlJFLVBEazJqYnRtbTZKZTk5cndGQXhJRnFRS1hYVDByeFJnYXR1Y2ZmM3VrNk0zb0JTd2RMbWdVWWltQmlwd0lZa1lDZ1dUZnppRHVxdTJwOTFYSkNrNnUzVjFPTnVLTWdOV0ZtTWpCQWFZZ1RiajEySWV4bEo3UUZLdzJqOElNZw?oc=5",
+      "date": "Mon, 28 Dec 2026 20:03:40 GMT",
+      "source": "Marine Business News",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Edge Defence and Hyperion Systems partner to build a sovereign supply chain for printed uncrewed maritime systems    Marine Business News"
+    },
+    {
+      "category": "BAAM",
       "title": "Inductor for a Low-power Helical Savonius Vertical Axis Wind Turbine",
       "url": "https://doi.org/10.47176/jafm.20.2.4624",
       "date": "2027-02-01",
@@ -193,12 +193,21 @@
     },
     {
       "category": "PBF",
-      "title": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding) - CNX Software",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnRzVW1XcWFqS1RPWHVxVlRxdDZPQVVZYjVaLUNRR0t0eDZqQ2FmQjlGdHk0S1lDUlJmekNTOGZvVWdza0hoclBNbmJha2RyU2tzd21aUkVtSF80QmE5UlJ0WjRKZXFwWXpuTzJaaTNhWWM0aU5FSGE1SWdDNnVORnhIZDlEbWViT01RUDlMNF9MWFdRU294NHRSS3hpWG8zQjFFb2dqY1BaSk4tNGFockNLMTYwX0JJT3lUdmF0Y29udURsWi0yN3VMV0NhYWxj0gHYAUFVX3lxTFBrdVNtVENuanJwOGNUVlRKWG5hNjBkTTdvRjl5VnVaUnZSX3N2ZXhSY3NnWVc5bDViZzRkR291YjdBem96VTc4OE13SThsRUl3NmdiTl9yNXNFVDA1eEJTd0V4MlJ3bHdKQ1o5TnJoZGVNUE16bmVEY2lJRmF3UHJjOFYtbm5QdzRNTDE0eW1zdVV2TXowZHJTeUdsMURPODJxZzRyYi1MdE85aWI5bkRkd2s4LWxZeENOem1FcnVkU25VVEZrRktRSzdONnlwNWlRcUxSSVpWTQ?oc=5",
-      "date": "Tue, 22 Dec 2026 00:00:40 GMT",
-      "source": "CNX Software",
+      "title": "Open-Source Laser Powder Bed Fusion Machine - Hackaday",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjIzVU1aVG9rU2Rtd255alhXOTVyZWVCbFhndDJQQmlfTGdNUDBTU0otX3ByZEFKTFdkRzNLeTF3eUluR010NVZmUG53RTR3NzJoa1V3Z2lFZzBkS0JtY1JLTVJ3Z2Fra3U4S2hhMXBubmwxUTZRajNjWHU4bmhQMDJB?oc=5",
+      "date": "Mon, 28 Dec 2026 18:00:00 GMT",
+      "source": "Hackaday",
       "kind": "뉴스·기관 발표",
-      "evidence": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)    CNX Software"
+      "evidence": "Open-Source Laser Powder Bed Fusion Machine    Hackaday"
+    },
+    {
+      "category": "PBF",
+      "title": "Tekna secures $1.6m titanium powder order from US parts manufacturer - VoxelMatters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGJVRVNnMXV1cWZsS1AxVDg3TXJSZVZqbDl0VzZMQ1V3MjdFZWVqVWM1cDc3Q0Y4SjFIOV9pbkx5YmpxXzdzY2YweTFRRkZ2cEJGOHI3MEduclVWb3JacVNYa0ZpalBEb3pvVDRSUlRZcjhnb3V0dURsdmtmeEQzMERqcF9JSUJvVUd5RVZtZkZ6SmdJVGxZbllZekgxZ9IBowFBVV95cUxOWWpkLWJKWWNmeEtlaEV3LXBidWlWS1pwdEhhZWx0c1ItWTZteXJFVDJnb3Nxd3JzZ3I3NU0yRG1CQ0RPZEZjN1h3Mk1OQkVQcWpoQ1pzNFphQTZPSEhGc0F5Vml6OHhSNkNKVUJhSEVZeFdUckN2SGZSS0t1bEhIcGc2a0EwbW1DV29tby1KZUdCN0xMM2lMVjBRLTdka2FvNXdR?oc=5",
+      "date": "Mon, 28 Dec 2026 11:26:19 GMT",
+      "source": "VoxelMatters",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Tekna secures $1.6m titanium powder order from US parts manufacturer    VoxelMatters"
     },
     {
       "category": "PBF",
@@ -211,30 +220,21 @@
     },
     {
       "category": "PBF",
-      "title": "NASA Offers Up to $225,000 to Print Metal Aerospace Parts Larger Than One Meter by Combining LPBF and DED - 3D Printing Industry",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZkJVYVladG9VUE04eVJZVHhYOExtaVhBSmlLNzNvTXZlNUNzdjI4ZTVyZWlIc1Y2a3N3Ym16QmlZV3FpX2xtajlxXzN4OGRpeDRvZVdLTGg0XzV2WjVGUWFUOGFtaS02TVlHNHVQYmRDTnFTWk9vNlB2bUxGUlVrSDkyOWFINkRlV3ZjeTRsMzRFWUY3X0VvOGRFbnRfVk45RDEzd3VvMktFWVZkTnlnX3pHRlFEcmV1ajFkVEVLcWVZT1kxZ0pwd0NaNlh6eFBCb0xtWU1fcWh4NDZBVFU1Sg?oc=5",
-      "date": "Mon, 21 Dec 2026 12:02:26 GMT",
-      "source": "3D Printing Industry",
+      "title": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding) - CNX Software",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnRzVW1XcWFqS1RPWHVxVlRxdDZPQVVZYjVaLUNRR0t0eDZqQ2FmQjlGdHk0S1lDUlJmekNTOGZvVWdza0hoclBNbmJha2RyU2tzd21aUkVtSF80QmE5UlJ0WjRKZXFwWXpuTzJaaTNhWWM0aU5FSGE1SWdDNnVORnhIZDlEbWViT01RUDlMNF9MWFdRU294NHRSS3hpWG8zQjFFb2dqY1BaSk4tNGFockNLMTYwX0JJT3lUdmF0Y29udURsWi0yN3VMV0NhYWxj0gHYAUFVX3lxTFBrdVNtVENuanJwOGNUVlRKWG5hNjBkTTdvRjl5VnVaUnZSX3N2ZXhSY3NnWVc5bDViZzRkR291YjdBem96VTc4OE13SThsRUl3NmdiTl9yNXNFVDA1eEJTd0V4MlJ3bHdKQ1o5TnJoZGVNUE16bmVEY2lJRmF3UHJjOFYtbm5QdzRNTDE0eW1zdVV2TXowZHJTeUdsMURPODJxZzRyYi1MdE85aWI5bkRkd2s4LWxZeENOem1FcnVkU25VVEZrRktRSzdONnlwNWlRcUxSSVpWTQ?oc=5",
+      "date": "Tue, 22 Dec 2026 00:00:40 GMT",
+      "source": "CNX Software",
       "kind": "뉴스·기관 발표",
-      "evidence": "NASA Offers Up to $225,000 to Print Metal Aerospace Parts Larger Than One Meter by Combining LPBF and DED    3D Printing Industry"
+      "evidence": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)    CNX Software"
     },
     {
       "category": "PBF",
-      "title": "Kickstarter’s Affordable Metal 3D Printing Gold Rush Is Gaining Momentum With Another Sub-$5,000 Machine - All3DP",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHZLVmJ4RTVuM1h3cmFSMGw5aF90SVlUTWNxSnNiMXRDNjVlREFzcmZVLTExNktXcWtKaWZyMTVrcTNJNjc1c3dGVzB6b0x3UnJjUjNjVEd4aFE4SnJrOXloTXlvcW5neU9hRFJPSERRSHRaZlZYSEllc3BvRDBiWGlxMkQwdWxBOGd6cy1NMkFIbXR4dXpRZF9TLUlrYWxmaHJxZ0VCMHctQWFnNU5ORTAtN09oR3YxdVZ3VGoyWW8?oc=5",
-      "date": "Mon, 21 Dec 2026 16:43:00 GMT",
-      "source": "All3DP",
+      "title": "Selective Laser Sintering Equipment Market Growth Through 2035 Supported by Industrial Adoption of End-Use Part Production - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeGxKeWU5M2xEUHJadHZDTXZTV3pjam9RLVIyVWwwZFRydHI2Vm4zNENIU09RNGNkbURKTWRueTdyWlhmYUdqMEZoR0lEd0pCdVo1Tk9TbUZ0S2Y0OUE5aV9peldlYmZVOTVySXJ0UjJfVDhWWHFnRUUzRDJNUTJiRTFONklOdzMyWHJfcS1pY0trRzRaRlM2UXV5c0tjcEFPSXVrMTVkV1RldkhOU3hSVDR6amRJU24tTENNVV9MMGVEdzNnZVc3YjltanR4TloxOHU0dkxVbFRoRjlk?oc=5",
+      "date": "Mon, 28 Dec 2026 05:01:20 GMT",
+      "source": "IndexBox",
       "kind": "뉴스·기관 발표",
-      "evidence": "Kickstarter’s Affordable Metal 3D Printing Gold Rush Is Gaining Momentum With Another Sub-$5,000 Machine    All3DP"
-    },
-    {
-      "category": "PBF",
-      "title": "3D Printing Market Analysis, Growth, Trends | Forecast 2035 - Market Research Future",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zenJLeUU1MlJXeTNKYTA0cVhFY1RnWlh4Slk2VkNiem03SWdqY0ZHUlV4VTF6SHZ5TUNPaGMzYTlRZjdOMnF6ZUtIcWc4UU1KSjRzM3hHLWh5NFQ1enBMc3EwMXFXRzhIX09HWUJwUThESGxlWi1F?oc=5",
-      "date": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "source": "Market Research Future",
-      "kind": "뉴스·기관 발표",
-      "evidence": "3D Printing Market Analysis, Growth, Trends | Forecast 2035    Market Research Future"
+      "evidence": "Selective Laser Sintering Equipment Market Growth Through 2035 Supported by Industrial Adoption of End-Use Part Production - News and Statistics    IndexBox"
     },
     {
       "category": "PBF",
@@ -577,6 +577,42 @@
       "source": "Structural durability & health monitoring",
       "kind": "논문·연구자료",
       "evidence": "Truss systems are essential structural components for efficient load transfer in many engineering applications, such as long-span bridges, space and aerospace structures, industrial roofs, transmission towers, and offshore installations. Traditional deterministic methodologies, such as linear finite element modeling, flexibility and stiffness formulations, and static equilibrium principles, have been superseded by data-centric frameworks that incorporate artificial intelligence and AI technologies into truss design. This article highlights contemporary data-driven approaches for assessing, planning, optimizing, and monitoring truss structural health. The study also examines cutting-edge techniques such as surrogate-assisted optimization, topology and size optimization, digital twin-enabled structural management, and machine learning applications for vibration monitoring and damage diagnosis. This paper examines how recent advances in generative design approaches, graph-based neural networks, reinforcement learning frameworks, and physics-informed learning models have affected structural engineering practices. According to the findings, these techniques can greatly increase computational efficiency and structural performance and enable near-real-time structural issue analysis. Despite these advantages, downsides include difficulty maintaining physical realism in trained models, limited training data, uneven data quality, and limited transferability across structural configurations. Finally, the paper outlines future research objectives, focusing on long-term structural optimization, adaptive self-learning structural systems, and the seamless integration of digital twin technologies into truss lifecycle management."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Metal Additive Manufacturing Printers Market in Australia: Size, Trends and Forecast to 2035 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNVhFd0JLdUIwVTY4TDAwLTdGRzNlbDA1YlU2bkl2U1Vidm5xZ3dCZEY4RkhpUHc2aTQxMlRnTlZ6MHZfWi1xenNJdGJtNUI0aXZHUjRfM2ljWVB4TzRXUEhqRHBnU3VaUmI5bXo4RlhMU0JPYmtMQWw2YlgxaVJ4N2FSMXcxSThpNU44cmJFMUdZZ2M4S29aMVZPbUdGYWdDcUtUQ1kyakpXZGVJMFIyaEZGOUxsZWIzOW1jZXE2UU1sSmU2ZjBB?oc=5",
+      "date": "Sun, 27 Dec 2026 17:40:07 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Metal Additive Manufacturing Printers Market in Australia: Size, Trends and Forecast to 2035    IndexBox"
+    },
+    {
+      "category": "PBF",
+      "title": "NASA Offers Up to $225,000 to Print Metal Aerospace Parts Larger Than One Meter by Combining LPBF and DED - 3D Printing Industry",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZkJVYVladG9VUE04eVJZVHhYOExtaVhBSmlLNzNvTXZlNUNzdjI4ZTVyZWlIc1Y2a3N3Ym16QmlZV3FpX2xtajlxXzN4OGRpeDRvZVdLTGg0XzV2WjVGUWFUOGFtaS02TVlHNHVQYmRDTnFTWk9vNlB2bUxGUlVrSDkyOWFINkRlV3ZjeTRsMzRFWUY3X0VvOGRFbnRfVk45RDEzd3VvMktFWVZkTnlnX3pHRlFEcmV1ajFkVEVLcWVZT1kxZ0pwd0NaNlh6eFBCb0xtWU1fcWh4NDZBVFU1Sg?oc=5",
+      "date": "Mon, 21 Dec 2026 12:02:26 GMT",
+      "source": "3D Printing Industry",
+      "kind": "뉴스·기관 발표",
+      "evidence": "NASA Offers Up to $225,000 to Print Metal Aerospace Parts Larger Than One Meter by Combining LPBF and DED    3D Printing Industry"
+    },
+    {
+      "category": "PBF",
+      "title": "Kickstarter’s Affordable Metal 3D Printing Gold Rush Is Gaining Momentum With Another Sub-$5,000 Machine - All3DP",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHZLVmJ4RTVuM1h3cmFSMGw5aF90SVlUTWNxSnNiMXRDNjVlREFzcmZVLTExNktXcWtKaWZyMTVrcTNJNjc1c3dGVzB6b0x3UnJjUjNjVEd4aFE4SnJrOXloTXlvcW5neU9hRFJPSERRSHRaZlZYSEllc3BvRDBiWGlxMkQwdWxBOGd6cy1NMkFIbXR4dXpRZF9TLUlrYWxmaHJxZ0VCMHctQWFnNU5ORTAtN09oR3YxdVZ3VGoyWW8?oc=5",
+      "date": "Mon, 21 Dec 2026 16:43:00 GMT",
+      "source": "All3DP",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Kickstarter’s Affordable Metal 3D Printing Gold Rush Is Gaining Momentum With Another Sub-$5,000 Machine    All3DP"
+    },
+    {
+      "category": "PBF",
+      "title": "3D Printing Market Analysis, Growth, Trends | Forecast 2035 - Market Research Future",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zenJLeUU1MlJXeTNKYTA0cVhFY1RnWlh4Slk2VkNiem03SWdqY0ZHUlV4VTF6SHZ5TUNPaGMzYTlRZjdOMnF6ZUtIcWc4UU1KSjRzM3hHLWh5NFQ1enBMc3EwMXFXRzhIX09HWUJwUThESGxlWi1F?oc=5",
+      "date": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "source": "Market Research Future",
+      "kind": "뉴스·기관 발표",
+      "evidence": "3D Printing Market Analysis, Growth, Trends | Forecast 2035    Market Research Future"
     },
     {
       "category": "DED·WAAM",
