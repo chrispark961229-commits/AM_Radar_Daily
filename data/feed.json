@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:37:08.579400+00:00",
+  "updated": "2026-12-29T23:31:56.818862+00:00",
   "errors": [],
   "items": [
     {
@@ -112,6 +112,15 @@
     },
     {
       "category": "BAAM",
+      "title": "The Gut–Brain Axis Interplay: How Microbiota-Derived Metabolites Influence Neuropharmacological Responses in Treatment-Resistant Depression",
+      "url": "https://doi.org/10.5530/ijopp.20270090",
+      "date": "2027-02-22",
+      "source": "Indian Journal of Pharmacy Practice",
+      "kind": "논문·연구자료",
+      "evidence": "Treatment-Resistant Depression (TRD), commonly defined as failure to respond to at least two adequate antidepressant trials, affects a substantial minority of patients with Major Depressive Disorder (MDD) and accounts for disproportionate morbidity and health-care costs. Beyond monoaminergic mechanisms, altered immune signalling, Hypothalamic-Pituitary-Adrenal (HPA) axis activity, and impaired neuroplasticity have been implicated. The gut-brain axis, linking intestinal microbiota with the central nervous system through neural, endocrine, immune, and metabolic routes, has emerged as a plausible modulator of these processes. This narrative review examines how microbiota-derived metabolites, particularly Short-Chain Fatty Acids (SCFAs), tryptophan-kynurenine pathway products, and secondary bile acids, may influence neuroinflammation, barrier integrity, and neuroplasticity in TRD, and evaluates pharmacomicrobiomics. PubMed, Scopus, and Google Scholar were searched for English-language articles published up to November 2026. Priority was given to systematic reviews, mechanistic studies, and Randomised Controlled Trials (RCTs), distinguishing association from causation. Human studies report altered gut microbial composition in depression, and rodent faecal transfer experiments suggest transmissibility of behavioural phenotypes; however, no diagnostic microbial signature for TRD is established. Microbial metabolites provide biologically coherent links to microglial function and barrier integrity, but human translation remains preliminary. Pharmacomicrobiomic data show bidirectional drug-microbiome interactions, while probiotic, dietary, and faecal transplant interventions remain investigational for TRD. Microbiota-derived metabolites offer a useful framework for probing antidepressant-response heterogeneity, but do not yet support routine microbiome-based diagnosis or treatment. Evidence-based TRD management with structured medication review remains the standard."
+    },
+    {
+      "category": "BAAM",
       "title": "Inductor for a Low-power Helical Savonius Vertical Axis Wind Turbine",
       "url": "https://doi.org/10.47176/jafm.20.2.4624",
       "date": "2027-02-01",
@@ -183,15 +192,6 @@
       "evidence": "In response to the current energy crisis and escalating concerns about pollution, research efforts have increasingly focused on reducing fuel consumption and minimizing the emission of toxic substances from combustion processes. This has led to the exploration of non-petroleum, renewable, sustainable, and environmentally friendly fuels, unlike conventional energy sources such as natural gas, oil, and coal, which are non-renewable. Renewable and sustainable resources can be used to produce alcohol, such as ethanol. This study compares the combustion and emission characteristics of neat diesel fuel with those of ethanol-diesel fuel blends. Experiments were conducted under steady-state conditions using a four-cylinder, direct-injection diesel engine operating at various load and 1500 rpm. The results showed that blending ethanol with Diesel at 10%, 15%, 20%, and 25% significantly reduced carbon monoxide emissions by 10.06%, 20.89%, 40.34%, and 49.13%, respectively. For unburned hydrocarbons (HC), the reduction rates were 6.3%, 14.86%, 19.70%, and 28.62%, while the nitrogen oxides (NOx) reduction rates were 19.73%, 10.53%, 17.65%, and 12.69%, respectively, compared to Diesel. However, due to ethanol’s lower calorific value, ethanol-diesel blends increased specific fuel consumption by 12%, 8.9%, 5.4%, and 2%, respectively, when the engine was operated at the optimal injection timing for each fuel type. When the engine was operated at the optimal diesel timing, the BSFC was reduced by 2%, 5.4%, 8.9% and 12%, compared to diesel, respectively. These results suggest that ethanol can be efficiently blended with diesel and used in existing engines without modifications."
     },
     {
-      "category": "BAAM",
-      "title": "A snapshot of the volcanic activity during the early evolution of the Ligurian-Piedmont Ocean: Insigts from the pillow lava sequence of the Balagne Nappe (Alpine Corsica)",
-      "url": "https://doi.org/10.4454/ofioliti.v52i1.592",
-      "date": "2027-01-01",
-      "source": "Ofioliti",
-      "kind": "논문·연구자료",
-      "evidence": "In Alpine Corsica, the Upper Units consist of weakly metamorphosed Middle to Late Jurassic ophiolites and their Late Jurassic to Late Cretaceous sedimentary covers. The Navaccia Unit in the Balagne area is one of the best preserved within the Upper Units. It is characterized by a sequence of pillow lava basalts, which is at least 700-800 m thick, which occurs at the top of an oceanic basement, consisting of serpentinized peridotites and gabbros, topped by ophiolitic breccias. This sequence of pillow lavas features dolerite sills as well levels of radiolarites and continental-derived silty sandstones and siltstones. Geochemically, the Navaccia pillow lavas are mainly tholeiitic basalts with minor basaltic andesites, displaying an overall N-MORB affinity but clear enrichment in incompatible elements such as Ti, Nb, Th, Ta, Hf, and LREE relative to other Corsican ophiolites. Their chondrite- normalized REE patterns, with HREE depletion (DyN/YbN = 1.29-1.59), indicate a mantle source influenced by residual garnet. Accordingly, based on Dy/Yb vs. Ce/Yb co-variation, the Navaccia basalts can be classified as garnet-influenced basalts like those formed at the ocean-continent transition zone. They are characterized by hump-shaped LREE patterns (La/Nd)N = 0.64-0.93) indicating source heterogeneity and/or source enrichment. Petrogenetic modelling (Ce, Dy, Yb, Th, and Nb) suggests primary magmas derived from 8-12% partial melting of an enriched spinel- facies mantle, combined with 20-30% melting of a garnet-pyroxenite component. The exceptional thickness and preservation of the sequence enable a chemostratigraphic reconstruction of OCTZ volcanism, revealing uniform incompatible-element contents and Mg# (63-47) throughout the pile. This implies construction through repeated small eruptions tapping magmas with comparable partial-melting degrees and fractional-crystallization histories, likely governed by stable magma- chamber processes. Overall, its geochemistry and the occurrence of continental-derived sediments indicates that the sequence of pillow lavas originated in the initial stage of spreading of the Ligurian-Piedmont oceanic basin, close to the European continental margin."
-    },
-    {
       "category": "PBF",
       "title": "Open-Source Laser Powder Bed Fusion Machine - Hackaday",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjIzVU1aVG9rU2Rtd255alhXOTVyZWVCbFhndDJQQmlfTGdNUDBTU0otX3ByZEFKTFdkRzNLeTF3eUluR010NVZmUG53RTR3NzJoa1V3Z2lFZzBkS0JtY1JLTVJ3Z2Fra3U4S2hhMXBubmwxUTZRajNjWHU4bmhQMDJB?oc=5",
@@ -211,30 +211,21 @@
     },
     {
       "category": "PBF",
-      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - 01net",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenJyWXotdXlhd2JPSTM4ZVNJY2NFWWRlbTRqamprTVVGNVBpdDM4Tng2LXNvMFRaRkhBMVk3Q1NRenNtVXdubnZIb2l4SHRPaWwzbHdMY2xzemNLMVBLNFNYeTEzNmtjcWxYUGhySTJwelFVa2hxMl9rTFIyLUdHcEZqOUhaRGphcE9TV0phNGJoZkswWGc?oc=5",
-      "date": "Fri, 25 Dec 2026 18:01:00 GMT",
-      "source": "01net",
+      "title": "Metal 3D Printing: Precixion and Purdue Research Reactive Metal Alloys - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN29DTjdmNFRUZUdmbjh6UWo5clV5djVpbnBxbXVZSzJkT2JWSVQtVFhmSk9SQTRkOXhBYzJ0QVdOTVRJUng4cVlORkhWWHNjMXpiZ0EwM2pILUFKeVRwVFRfR3p4SzVaT1MwMVdsbmFMRE9qZlpkcHBoMl9UQ1NBUVZrN0lqVl9xSzhPTTNYZDc0VUJieVJLX3BWYnE5eFcwM1MzOFdvYy1KWXhSZm5fR0J3?oc=5",
+      "date": "Mon, 28 Dec 2026 10:23:48 GMT",
+      "source": "3Druck.com",
       "kind": "뉴스·기관 발표",
-      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    01net"
+      "evidence": "Metal 3D Printing: Precixion and Purdue Research Reactive Metal Alloys    3Druck.com"
     },
     {
       "category": "PBF",
-      "title": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding) - CNX Software",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnRzVW1XcWFqS1RPWHVxVlRxdDZPQVVZYjVaLUNRR0t0eDZqQ2FmQjlGdHk0S1lDUlJmekNTOGZvVWdza0hoclBNbmJha2RyU2tzd21aUkVtSF80QmE5UlJ0WjRKZXFwWXpuTzJaaTNhWWM0aU5FSGE1SWdDNnVORnhIZDlEbWViT01RUDlMNF9MWFdRU294NHRSS3hpWG8zQjFFb2dqY1BaSk4tNGFockNLMTYwX0JJT3lUdmF0Y29udURsWi0yN3VMV0NhYWxj0gHYAUFVX3lxTFBrdVNtVENuanJwOGNUVlRKWG5hNjBkTTdvRjl5VnVaUnZSX3N2ZXhSY3NnWVc5bDViZzRkR291YjdBem96VTc4OE13SThsRUl3NmdiTl9yNXNFVDA1eEJTd0V4MlJ3bHdKQ1o5TnJoZGVNUE16bmVEY2lJRmF3UHJjOFYtbm5QdzRNTDE0eW1zdVV2TXowZHJTeUdsMURPODJxZzRyYi1MdE85aWI5bkRkd2s4LWxZeENOem1FcnVkU25VVEZrRktRSzdONnlwNWlRcUxSSVpWTQ?oc=5",
-      "date": "Tue, 22 Dec 2026 00:00:40 GMT",
-      "source": "CNX Software",
+      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd3RJcXI1SG9NM0hEZkxzWjl5b2pLb3BKenBxNVhBbTBvXzBaMDhrcFBEMVRsM0szS193ZE5reVNXWElhOUg4TnJ6VEd6dlNTa2lJQmVlUlhnRTlkMXRJdlZwZGlVTnRQTGpoR0pBQk1kbmZvYzlaQ1pRMUJaeEFuRVZIQmNfV3dsQVI2eDlsSFJqMW9Jd1NQQnQtYWpmOFZ2dmlpdFZpQVRGd0dPLUh4NVlpaEx0Mm41NnZWUjJUMlBSQ1JPb1E?oc=5",
+      "date": "Fri, 25 Dec 2026 15:01:00 GMT",
+      "source": "Business Wire",
       "kind": "뉴스·기관 발표",
-      "evidence": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)    CNX Software"
-    },
-    {
-      "category": "PBF",
-      "title": "Selective Laser Sintering Equipment Market Growth Through 2035 Supported by Industrial Adoption of End-Use Part Production - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeGxKeWU5M2xEUHJadHZDTXZTV3pjam9RLVIyVWwwZFRydHI2Vm4zNENIU09RNGNkbURKTWRueTdyWlhmYUdqMEZoR0lEd0pCdVo1Tk9TbUZ0S2Y0OUE5aV9peldlYmZVOTVySXJ0UjJfVDhWWHFnRUUzRDJNUTJiRTFONklOdzMyWHJfcS1pY0trRzRaRlM2UXV5c0tjcEFPSXVrMTVkV1RldkhOU3hSVDR6amRJU24tTENNVV9MMGVEdzNnZVc3YjltanR4TloxOHU0dkxVbFRoRjlk?oc=5",
-      "date": "Mon, 28 Dec 2026 05:01:20 GMT",
-      "source": "IndexBox",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Selective Laser Sintering Equipment Market Growth Through 2035 Supported by Industrial Adoption of End-Use Part Production - News and Statistics    IndexBox"
+      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    Business Wire"
     },
     {
       "category": "PBF",
@@ -262,6 +253,15 @@
       "source": "International Journal of Engineering",
       "kind": "논문·연구자료",
       "evidence": "This study investigates the effect of various energy density (VED) levels—determined by process parameters such as laser scan spacing (h), layer thickness (t), laser power (P), and scan speed (v)—on the hardness, porosity defects, and microstructure of Ti6Al4V alloy blocks fabricated using the Selective Laser Melting (SLM) process. In this work, the scan spacing (h) and layer thickness (t) were kept constant, while various combinations of laser power (P) and scanning speed (v) were systematically evaluated. In the initial phase of the study, two power levels—200 W and 400 W—were applied under a constant VED of 262 J/mm³ to assess their influence on the process response. The results revealed that the samples produced at the lower power (200 W) exhibited significantly poorer surface quality. In the second stage, ten different parameter combinations were tested using a constant laser power of 400 W, with the corresponding VED values ranging from 97 to 427 J/mm³. The results indicated a substantial reduction in porosity and LOF defects as the VED increased up to 262 J/mm³, beyond which no significant improvement in part quality was observed. Microhardness measurements (Vickers) and microstructural analyses using optical microscopy confirmed that the variation in energy density within the studied range had only a minor influence on hardness. The micrographs also demonstrated that the build direction notably affected grain orientation, with elongated columnar grains aligned along the build direction. Overall, this study concludes that energy density alone cannot serve as the sole criterion for process optimization, as it is a combined outcome of several parameters and may produce parts of distinctly different quality even at identical VED values."
+    },
+    {
+      "category": "PBF",
+      "title": "A snapshot of the volcanic activity during the early evolution of the Ligurian-Piedmont Ocean: Insigts from the pillow lava sequence of the Balagne Nappe (Alpine Corsica)",
+      "url": "https://doi.org/10.4454/ofioliti.v52i1.592",
+      "date": "2027-01-01",
+      "source": "Ofioliti",
+      "kind": "논문·연구자료",
+      "evidence": "In Alpine Corsica, the Upper Units consist of weakly metamorphosed Middle to Late Jurassic ophiolites and their Late Jurassic to Late Cretaceous sedimentary covers. The Navaccia Unit in the Balagne area is one of the best preserved within the Upper Units. It is characterized by a sequence of pillow lava basalts, which is at least 700-800 m thick, which occurs at the top of an oceanic basement, consisting of serpentinized peridotites and gabbros, topped by ophiolitic breccias. This sequence of pillow lavas features dolerite sills as well levels of radiolarites and continental-derived silty sandstones and siltstones. Geochemically, the Navaccia pillow lavas are mainly tholeiitic basalts with minor basaltic andesites, displaying an overall N-MORB affinity but clear enrichment in incompatible elements such as Ti, Nb, Th, Ta, Hf, and LREE relative to other Corsican ophiolites. Their chondrite- normalized REE patterns, with HREE depletion (DyN/YbN = 1.29-1.59), indicate a mantle source influenced by residual garnet. Accordingly, based on Dy/Yb vs. Ce/Yb co-variation, the Navaccia basalts can be classified as garnet-influenced basalts like those formed at the ocean-continent transition zone. They are characterized by hump-shaped LREE patterns (La/Nd)N = 0.64-0.93) indicating source heterogeneity and/or source enrichment. Petrogenetic modelling (Ce, Dy, Yb, Th, and Nb) suggests primary magmas derived from 8-12% partial melting of an enriched spinel- facies mantle, combined with 20-30% melting of a garnet-pyroxenite component. The exceptional thickness and preservation of the sequence enable a chemostratigraphic reconstruction of OCTZ volcanism, revealing uniform incompatible-element contents and Mg# (63-47) throughout the pile. This implies construction through repeated small eruptions tapping magmas with comparable partial-melting degrees and fractional-crystallization histories, likely governed by stable magma- chamber processes. Overall, its geochemistry and the occurrence of continental-derived sediments indicates that the sequence of pillow lavas originated in the initial stage of spreading of the Ligurian-Piedmont oceanic basin, close to the European continental margin."
     },
     {
       "category": "PBF",
@@ -579,6 +579,33 @@
       "evidence": "Truss systems are essential structural components for efficient load transfer in many engineering applications, such as long-span bridges, space and aerospace structures, industrial roofs, transmission towers, and offshore installations. Traditional deterministic methodologies, such as linear finite element modeling, flexibility and stiffness formulations, and static equilibrium principles, have been superseded by data-centric frameworks that incorporate artificial intelligence and AI technologies into truss design. This article highlights contemporary data-driven approaches for assessing, planning, optimizing, and monitoring truss structural health. The study also examines cutting-edge techniques such as surrogate-assisted optimization, topology and size optimization, digital twin-enabled structural management, and machine learning applications for vibration monitoring and damage diagnosis. This paper examines how recent advances in generative design approaches, graph-based neural networks, reinforcement learning frameworks, and physics-informed learning models have affected structural engineering practices. According to the findings, these techniques can greatly increase computational efficiency and structural performance and enable near-real-time structural issue analysis. Despite these advantages, downsides include difficulty maintaining physical realism in trained models, limited training data, uneven data quality, and limited transferability across structural configurations. Finally, the paper outlines future research objectives, focusing on long-term structural optimization, adaptive self-learning structural systems, and the seamless integration of digital twin technologies into truss lifecycle management."
     },
     {
+      "category": "PBF",
+      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - 01net",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenJyWXotdXlhd2JPSTM4ZVNJY2NFWWRlbTRqamprTVVGNVBpdDM4Tng2LXNvMFRaRkhBMVk3Q1NRenNtVXdubnZIb2l4SHRPaWwzbHdMY2xzemNLMVBLNFNYeTEzNmtjcWxYUGhySTJwelFVa2hxMl9rTFIyLUdHcEZqOUhaRGphcE9TV0phNGJoZkswWGc?oc=5",
+      "date": "Fri, 25 Dec 2026 18:01:00 GMT",
+      "source": "01net",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    01net"
+    },
+    {
+      "category": "PBF",
+      "title": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding) - CNX Software",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnRzVW1XcWFqS1RPWHVxVlRxdDZPQVVZYjVaLUNRR0t0eDZqQ2FmQjlGdHk0S1lDUlJmekNTOGZvVWdza0hoclBNbmJha2RyU2tzd21aUkVtSF80QmE5UlJ0WjRKZXFwWXpuTzJaaTNhWWM0aU5FSGE1SWdDNnVORnhIZDlEbWViT01RUDlMNF9MWFdRU294NHRSS3hpWG8zQjFFb2dqY1BaSk4tNGFockNLMTYwX0JJT3lUdmF0Y29udURsWi0yN3VMV0NhYWxj0gHYAUFVX3lxTFBrdVNtVENuanJwOGNUVlRKWG5hNjBkTTdvRjl5VnVaUnZSX3N2ZXhSY3NnWVc5bDViZzRkR291YjdBem96VTc4OE13SThsRUl3NmdiTl9yNXNFVDA1eEJTd0V4MlJ3bHdKQ1o5TnJoZGVNUE16bmVEY2lJRmF3UHJjOFYtbm5QdzRNTDE0eW1zdVV2TXowZHJTeUdsMURPODJxZzRyYi1MdE85aWI5bkRkd2s4LWxZeENOem1FcnVkU25VVEZrRktRSzdONnlwNWlRcUxSSVpWTQ?oc=5",
+      "date": "Tue, 22 Dec 2026 00:00:40 GMT",
+      "source": "CNX Software",
+      "kind": "뉴스·기관 발표",
+      "evidence": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)    CNX Software"
+    },
+    {
+      "category": "PBF",
+      "title": "Selective Laser Sintering Equipment Market Growth Through 2035 Supported by Industrial Adoption of End-Use Part Production - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeGxKeWU5M2xEUHJadHZDTXZTV3pjam9RLVIyVWwwZFRydHI2Vm4zNENIU09RNGNkbURKTWRueTdyWlhmYUdqMEZoR0lEd0pCdVo1Tk9TbUZ0S2Y0OUE5aV9peldlYmZVOTVySXJ0UjJfVDhWWHFnRUUzRDJNUTJiRTFONklOdzMyWHJfcS1pY0trRzRaRlM2UXV5c0tjcEFPSXVrMTVkV1RldkhOU3hSVDR6amRJU24tTENNVV9MMGVEdzNnZVc3YjltanR4TloxOHU0dkxVbFRoRjlk?oc=5",
+      "date": "Mon, 28 Dec 2026 05:01:20 GMT",
+      "source": "IndexBox",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Selective Laser Sintering Equipment Market Growth Through 2035 Supported by Industrial Adoption of End-Use Part Production - News and Statistics    IndexBox"
+    },
+    {
       "category": "DED·WAAM",
       "title": "Metal Additive Manufacturing Printers Market in Australia: Size, Trends and Forecast to 2035 - IndexBox",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNVhFd0JLdUIwVTY4TDAwLTdGRzNlbDA1YlU2bkl2U1Vidm5xZ3dCZEY4RkhpUHc2aTQxMlRnTlZ6MHZfWi1xenNJdGJtNUI0aXZHUjRfM2ljWVB4TzRXUEhqRHBnU3VaUmI5bXo4RlhMU0JPYmtMQWw2YlgxaVJ4N2FSMXcxSThpNU44cmJFMUdZZ2M4S29aMVZPbUdGYWdDcUtUQ1kyakpXZGVJMFIyaEZGOUxsZWIzOW1jZXE2UU1sSmU2ZjBB?oc=5",
@@ -658,15 +685,6 @@
       "source": "IndexBox",
       "kind": "뉴스·기관 발표",
       "evidence": "High-Viscosity Thick-Layer Resin Market Growth Forecast Rises Toward 2035 as Large-Format Additive Manufacturing Expands - News and Statistics    IndexBox"
-    },
-    {
-      "category": "PBF",
-      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd3RJcXI1SG9NM0hEZkxzWjl5b2pLb3BKenBxNVhBbTBvXzBaMDhrcFBEMVRsM0szS193ZE5reVNXWElhOUg4TnJ6VEd6dlNTa2lJQmVlUlhnRTlkMXRJdlZwZGlVTnRQTGpoR0pBQk1kbmZvYzlaQ1pRMUJaeEFuRVZIQmNfV3dsQVI2eDlsSFJqMW9Jd1NQQnQtYWpmOFZ2dmlpdFZpQVRGd0dPLUh4NVlpaEx0Mm41NnZWUjJUMlBSQ1JPb1E?oc=5",
-      "date": "Fri, 25 Dec 2026 15:01:00 GMT",
-      "source": "Business Wire",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    Business Wire"
     },
     {
       "category": "SLA",
