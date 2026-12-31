@@ -1,15 +1,33 @@
 {
-  "updated": "2026-12-29T23:31:56.818862+00:00",
+  "updated": "2026-12-31T00:00:38.789927+00:00",
   "errors": [],
   "items": [
     {
       "category": "DED·WAAM",
-      "title": "AML3D Signs Agreement with DEFENSE MARITIME SOLUTIONS for Wire Arc Additive Manufacturing - 3DPrint.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSWZyNGhQZnhWMF96SlhZXzJUaGV2UXFxU0VzNXV6Qko2QnRZdWZ1YXhlZFBBdWpIV19sQXU4MHhvWHJiVnNHc1N4TTh2OUlkbncydXNtUGp3Nm9ZMzZRbWVlb05mZG03TlBXUVdOeS1zZDQ1NjBVRjA1ZzdLVDVWVGFn0gGHAUFVX3lxTE90SUVEMzlpcm1ablpBOUZudEdsWDB2STZrLWxISGwyTmltTTdtR095bHMzMU9zYzVGUmhfX1J0Ri1Fd1AwVmJRVXFFVFFpbWFVeExSZ2UybGJMeVlfS3hCdExiTXAtQm9fcWVmZHg1WG9nV3JxTzl3TFpWX3I5Z3RGaU9aaUg5WQ?oc=5",
-      "date": "Wed, 23 Dec 2026 15:03:26 GMT",
-      "source": "3DPrint.com",
+      "title": "WashU to study metal 3D printing physics aboard ISS - 3D Printing Industry",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUtDWU9FN3hTdFhSenluYnIwNGs1Ykw4SDJJX0RJaHhMVnBsUnJIZklOSGZMcUZhVnN3VmgwdHpEVmVZdDRrNWJhT0hUcWtCbmdFeWEwQk9NWDBJUnkwckNXTDQ5RG5MYkdudnhXaDZwNEpvUzZZU1dvWjFtNV9aUW9vYlMwakdLZmwzRFU0OFMtUjRNLVV2RTJnVQ?oc=5",
+      "date": "Wed, 30 Dec 2026 09:26:59 GMT",
+      "source": "3D Printing Industry",
       "kind": "뉴스·기관 발표",
-      "evidence": "AML3D Signs Agreement with DEFENSE MARITIME SOLUTIONS for Wire Arc Additive Manufacturing    3DPrint.com"
+      "evidence": "WashU to study metal 3D printing physics aboard ISS    3D Printing Industry"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "US Navy Amphibious Assault Ship Uses 3D Printing To Make Replacement Parts At Sea - Marine Insight",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHN3SzduVERJQVZWSWdYcGlfNXpMMjF4dWpGaTBvYl95VDRQNGlCRXFHZlZTZ2kzUFVOMDdvbWtoMzd0ZW1vekNOODlVTXROVlNPZFZaOG5wQkxZUkUtSUVaNl9FdFFLUl9CSDBEZmswM2c2UWltMFVZb3pRSEJWNnhpcjNlZC10WHVoNQ?oc=5",
+      "date": "Wed, 30 Dec 2026 11:47:25 GMT",
+      "source": "Marine Insight",
+      "kind": "뉴스·기관 발표",
+      "evidence": "US Navy Amphibious Assault Ship Uses 3D Printing To Make Replacement Parts At Sea    Marine Insight"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "DISCMAM tests mobile metal 3D printing for repairs and spare parts - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTBjR1hzWWpYanFUb3RFM2I1TEF0SUNsWnQzNmhwcmtKY3RzUG5RVlNtc0EtX0poYXp3OF9tQ21wYVRCQms1bWhjYzNFMGVRejYzcUZwbTFiQjNQbHptd0xGSEZBRFNISXZ3eFlVMm5EQW5kRjg0ZVJrSXV3WUhSNXN3d25LdU1wY2RfOXVtQzhiNlVQRnZjN0pGSFgxa1BidnBsaGtRMERiMzJsb3dXMw?oc=5",
+      "date": "Mon, 28 Dec 2026 10:23:54 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "DISCMAM tests mobile metal 3D printing for repairs and spare parts    3Druck.com"
     },
     {
       "category": "DED·WAAM",
@@ -130,6 +148,15 @@
     },
     {
       "category": "BAAM",
+      "title": "3D-VASE: Volumetric-Aware Scalable and Efficient Multi-Layer Design Synthesis for 3D-Printed Microfluidics",
+      "url": "https://doi.org/10.1145/3840404.3848160",
+      "date": "2027-01-24",
+      "source": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+      "kind": "논문·연구자료",
+      "evidence": "Additive manufacturing (3D printing) enables complex multi-layer microfluidic devices, but the physical synthesis of passive-flow designs remains a key bottleneck. In such systems, designers must encode timing synchronization and target dosing directly into channel geometry, even though the available routing space across multiple 3D layers is often highly congested, which makes scaling to complex designs difficult. Existing approaches formulate placement, routing, and fluidic constraints as a single monolithic optimization, leading to combinatorial explosion and poor performance on complex designs. This paper presents a volumetric-aware two-stage synthesis framework that decouples global structure from routing detail. A Mixed-Integer Programming (MIP) model first computes a compact multi-layer placement, followed by a dynamic 3D routing engine that enforces timing and volumetric constraints during path construction. To further improve routability in dense layouts, we introduce a hierarchical conflict resolution strategy combining local rip-up-and-reroute with controlled global expansion. Experimental results show that, under timing and volumetric constraints, 3D-VASE consistently improves synthesis speed and, in most test cases, also improves layout quality. Notably, for difficult large-scale cases where prior methods often failed to return any solution within the time limit, 3D-VASE produces feasible high-quality layouts within practical runtimes. These advances enable fast, iterative design-space exploration for complex 3D-printed microfluidic systems."
+    },
+    {
+      "category": "BAAM",
       "title": "Preparation and characterization of starch-based bioactive films incorporated with natural phenolic compounds",
       "url": "https://doktori.bibl.u-szeged.hu/id/eprint/13190/1/PhD%20Dissertation_MI%20Perdana.pdf",
       "date": "2027-01-05",
@@ -183,15 +210,6 @@
       "evidence": "Within the investigated system, an intermediate formation temperature balances solvation-mediated reactions and thermal interphase evolution, producing a compact, passivating SEI with low resistance and stable cycling."
     },
     {
-      "category": "BAAM",
-      "title": "Influence of Ethanol-Diesel Blends on Pollutant Emissions and Engine Behavior in Compression Ignition Engines",
-      "url": "https://doi.org/10.32604/ee.2026.086929",
-      "date": "2027-01-01",
-      "source": "Energy Engineering",
-      "kind": "논문·연구자료",
-      "evidence": "In response to the current energy crisis and escalating concerns about pollution, research efforts have increasingly focused on reducing fuel consumption and minimizing the emission of toxic substances from combustion processes. This has led to the exploration of non-petroleum, renewable, sustainable, and environmentally friendly fuels, unlike conventional energy sources such as natural gas, oil, and coal, which are non-renewable. Renewable and sustainable resources can be used to produce alcohol, such as ethanol. This study compares the combustion and emission characteristics of neat diesel fuel with those of ethanol-diesel fuel blends. Experiments were conducted under steady-state conditions using a four-cylinder, direct-injection diesel engine operating at various load and 1500 rpm. The results showed that blending ethanol with Diesel at 10%, 15%, 20%, and 25% significantly reduced carbon monoxide emissions by 10.06%, 20.89%, 40.34%, and 49.13%, respectively. For unburned hydrocarbons (HC), the reduction rates were 6.3%, 14.86%, 19.70%, and 28.62%, while the nitrogen oxides (NOx) reduction rates were 19.73%, 10.53%, 17.65%, and 12.69%, respectively, compared to Diesel. However, due to ethanol’s lower calorific value, ethanol-diesel blends increased specific fuel consumption by 12%, 8.9%, 5.4%, and 2%, respectively, when the engine was operated at the optimal injection timing for each fuel type. When the engine was operated at the optimal diesel timing, the BSFC was reduced by 2%, 5.4%, 8.9% and 12%, compared to diesel, respectively. These results suggest that ethanol can be efficiently blended with diesel and used in existing engines without modifications."
-    },
-    {
       "category": "PBF",
       "title": "Open-Source Laser Powder Bed Fusion Machine - Hackaday",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjIzVU1aVG9rU2Rtd255alhXOTVyZWVCbFhndDJQQmlfTGdNUDBTU0otX3ByZEFKTFdkRzNLeTF3eUluR010NVZmUG53RTR3NzJoa1V3Z2lFZzBkS0JtY1JLTVJ3Z2Fra3U4S2hhMXBubmwxUTZRajNjWHU4bmhQMDJB?oc=5",
@@ -199,6 +217,15 @@
       "source": "Hackaday",
       "kind": "뉴스·기관 발표",
       "evidence": "Open-Source Laser Powder Bed Fusion Machine    Hackaday"
+    },
+    {
+      "category": "PBF",
+      "title": "Additive Manufacturing: Understanding and Applying Key Design Considerations - Autodesk",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxONjNaRG5TM0hCaTlXMWE3ZklSWEswOFFabUFBUUhJQ1ZhYUhrLWQxSEZOcDlnZTludVhiaGxSZzFpOGI4RmJKSG1rQmVoRExJdFl0dFhzNXd4MWFybldKVXRqWjBKWThtdElUaUVvdGlMOC1Ea0tTcnp5TjhpYXlCc3VxUUU0NzhWS0lNVFRFTkp4NkJ1X09XMFc5ZThCa2NTbUt4UFhrY2hDZjJ1M0ZuNDM0V01XSkpzeHQ4Q0xRR3k5a0FiNXZ6TEFEVTZpRUYzbW9NUklWS1RYTEpyNTBYY01INnBqTk1JZnBkUFNpWmQxQVI4OGJZdW1fcUI1blF3ZHNZY0FXUzJsVlh3WVViV1l5VFBpNE5aa1BkVnhfbDFxcFFjYS1QTDR3VWxTZFRiN3JPX3ZSeTA0XzduZGZEZEpPaHFiNmtyMEVFc2dJQzR2T3ZyVF96WXhYTDNHU3I4Q2NwWGY2TktOUEdtOENOMk1TRmd2enFkOGhwTFdRQmZRWnJxVHZ3d183TV9OQQ?oc=5",
+      "date": "Tue, 29 Dec 2026 17:05:43 GMT",
+      "source": "Autodesk",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Additive Manufacturing: Understanding and Applying Key Design Considerations    Autodesk"
     },
     {
       "category": "PBF",
@@ -400,15 +427,6 @@
     },
     {
       "category": "SLA",
-      "title": "3D Printing Pioneer Chuck Hull on His New Book and an Industry Bigger Than Any One Inventor - All3DP",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmZqWVNZLTRVWWt4NHUxbENWR3E3VDQxdWMxOHRua2tNZ2NSNml4S1M1amo2bklKZTVRd0VzRzJHWUFlYzZadzNhS0tFenZVUHNMbnNNY1FqTGJaSm5TTFV3emJMMWktQmVoSjF2RkxyNEczV0tWRkNPYnJhU3pDTlJjMnhXa2JKYzUxSXU2RkkyTmkxSkFOZWd4anduNlFTWkJIb2dTbDdDWEZMUHlYdWFtVQ?oc=5",
-      "date": "Wed, 23 Dec 2026 13:42:25 GMT",
-      "source": "All3DP",
-      "kind": "뉴스·기관 발표",
-      "evidence": "3D Printing Pioneer Chuck Hull on His New Book and an Industry Bigger Than Any One Inventor    All3DP"
-    },
-    {
-      "category": "SLA",
       "title": "Optimization of Process Parameters in a Newly Developed UV-Curing 3D Printing System for Printed (UV Resin/HA Particle) Composites",
       "url": "https://doi.org/10.5829/ije.2027.40.01a.16",
       "date": "2027-01-01",
@@ -487,15 +505,6 @@
       "source": "RSC Applied Polymers",
       "kind": "논문·연구자료",
       "evidence": "Photo-curable poly(globalide) resins were developed to investigate how pre-polymer architecture and crosslinking strategy (via native mid-chain unsaturations or introduced terminal acrylates) influence network structure and mechanical properties."
-    },
-    {
-      "category": "SLA",
-      "title": "Development of rice husk ash-filled photopolymer resin for 3D printing",
-      "url": "https://doi.org/10.1590/0104-1428.20260043",
-      "date": "2027-01-01",
-      "source": "Polímeros",
-      "kind": "논문·연구자료",
-      "evidence": "This study focuses on evaluating the dispersion of rice husk ash (RHA) in a photocurable epoxy acrylate resin. Additionally, aims to evaluate the mechanical properties of the composite produced by dual-curing in a silicone mold, targeting potential applications in 3D printing. RHA, used as an inorganic filler (SiO2 - 95%), was incorporated at varying concentrations (1%, 5%, 10%, 15%, and 20% by weight) to assess dispersion quality and suspension stability. Homogenization and stabilization tests were performed to monitor stability overtime. RHA was successfully dispersed in the 3D printing resin at concentrations of up to 1 wt% without the need for surfactant addition. The results contribute to understanding the interaction between inorganic fillers and photocurable polymer matrices. They also support the development of functional resin-based composites for additive manufacturing."
     },
     {
       "category": "기타 소식",
@@ -577,6 +586,42 @@
       "source": "Structural durability & health monitoring",
       "kind": "논문·연구자료",
       "evidence": "Truss systems are essential structural components for efficient load transfer in many engineering applications, such as long-span bridges, space and aerospace structures, industrial roofs, transmission towers, and offshore installations. Traditional deterministic methodologies, such as linear finite element modeling, flexibility and stiffness formulations, and static equilibrium principles, have been superseded by data-centric frameworks that incorporate artificial intelligence and AI technologies into truss design. This article highlights contemporary data-driven approaches for assessing, planning, optimizing, and monitoring truss structural health. The study also examines cutting-edge techniques such as surrogate-assisted optimization, topology and size optimization, digital twin-enabled structural management, and machine learning applications for vibration monitoring and damage diagnosis. This paper examines how recent advances in generative design approaches, graph-based neural networks, reinforcement learning frameworks, and physics-informed learning models have affected structural engineering practices. According to the findings, these techniques can greatly increase computational efficiency and structural performance and enable near-real-time structural issue analysis. Despite these advantages, downsides include difficulty maintaining physical realism in trained models, limited training data, uneven data quality, and limited transferability across structural configurations. Finally, the paper outlines future research objectives, focusing on long-term structural optimization, adaptive self-learning structural systems, and the seamless integration of digital twin technologies into truss lifecycle management."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "AML3D Signs Agreement with DEFENSE MARITIME SOLUTIONS for Wire Arc Additive Manufacturing - 3DPrint.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSWZyNGhQZnhWMF96SlhZXzJUaGV2UXFxU0VzNXV6Qko2QnRZdWZ1YXhlZFBBdWpIV19sQXU4MHhvWHJiVnNHc1N4TTh2OUlkbncydXNtUGp3Nm9ZMzZRbWVlb05mZG03TlBXUVdOeS1zZDQ1NjBVRjA1ZzdLVDVWVGFn0gGHAUFVX3lxTE90SUVEMzlpcm1ablpBOUZudEdsWDB2STZrLWxISGwyTmltTTdtR095bHMzMU9zYzVGUmhfX1J0Ri1Fd1AwVmJRVXFFVFFpbWFVeExSZ2UybGJMeVlfS3hCdExiTXAtQm9fcWVmZHg1WG9nV3JxTzl3TFpWX3I5Z3RGaU9aaUg5WQ?oc=5",
+      "date": "Wed, 23 Dec 2026 15:03:26 GMT",
+      "source": "3DPrint.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "AML3D Signs Agreement with DEFENSE MARITIME SOLUTIONS for Wire Arc Additive Manufacturing    3DPrint.com"
+    },
+    {
+      "category": "BAAM",
+      "title": "Influence of Ethanol-Diesel Blends on Pollutant Emissions and Engine Behavior in Compression Ignition Engines",
+      "url": "https://doi.org/10.32604/ee.2026.086929",
+      "date": "2027-01-01",
+      "source": "Energy Engineering",
+      "kind": "논문·연구자료",
+      "evidence": "In response to the current energy crisis and escalating concerns about pollution, research efforts have increasingly focused on reducing fuel consumption and minimizing the emission of toxic substances from combustion processes. This has led to the exploration of non-petroleum, renewable, sustainable, and environmentally friendly fuels, unlike conventional energy sources such as natural gas, oil, and coal, which are non-renewable. Renewable and sustainable resources can be used to produce alcohol, such as ethanol. This study compares the combustion and emission characteristics of neat diesel fuel with those of ethanol-diesel fuel blends. Experiments were conducted under steady-state conditions using a four-cylinder, direct-injection diesel engine operating at various load and 1500 rpm. The results showed that blending ethanol with Diesel at 10%, 15%, 20%, and 25% significantly reduced carbon monoxide emissions by 10.06%, 20.89%, 40.34%, and 49.13%, respectively. For unburned hydrocarbons (HC), the reduction rates were 6.3%, 14.86%, 19.70%, and 28.62%, while the nitrogen oxides (NOx) reduction rates were 19.73%, 10.53%, 17.65%, and 12.69%, respectively, compared to Diesel. However, due to ethanol’s lower calorific value, ethanol-diesel blends increased specific fuel consumption by 12%, 8.9%, 5.4%, and 2%, respectively, when the engine was operated at the optimal injection timing for each fuel type. When the engine was operated at the optimal diesel timing, the BSFC was reduced by 2%, 5.4%, 8.9% and 12%, compared to diesel, respectively. These results suggest that ethanol can be efficiently blended with diesel and used in existing engines without modifications."
+    },
+    {
+      "category": "SLA",
+      "title": "3D Printing Pioneer Chuck Hull on His New Book and an Industry Bigger Than Any One Inventor - All3DP",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmZqWVNZLTRVWWt4NHUxbENWR3E3VDQxdWMxOHRua2tNZ2NSNml4S1M1amo2bklKZTVRd0VzRzJHWUFlYzZadzNhS0tFenZVUHNMbnNNY1FqTGJaSm5TTFV3emJMMWktQmVoSjF2RkxyNEczV0tWRkNPYnJhU3pDTlJjMnhXa2JKYzUxSXU2RkkyTmkxSkFOZWd4anduNlFTWkJIb2dTbDdDWEZMUHlYdWFtVQ?oc=5",
+      "date": "Wed, 23 Dec 2026 13:42:25 GMT",
+      "source": "All3DP",
+      "kind": "뉴스·기관 발표",
+      "evidence": "3D Printing Pioneer Chuck Hull on His New Book and an Industry Bigger Than Any One Inventor    All3DP"
+    },
+    {
+      "category": "SLA",
+      "title": "Development of rice husk ash-filled photopolymer resin for 3D printing",
+      "url": "https://doi.org/10.1590/0104-1428.20260043",
+      "date": "2027-01-01",
+      "source": "Polímeros",
+      "kind": "논문·연구자료",
+      "evidence": "This study focuses on evaluating the dispersion of rice husk ash (RHA) in a photocurable epoxy acrylate resin. Additionally, aims to evaluate the mechanical properties of the composite produced by dual-curing in a silicone mold, targeting potential applications in 3D printing. RHA, used as an inorganic filler (SiO2 - 95%), was incorporated at varying concentrations (1%, 5%, 10%, 15%, and 20% by weight) to assess dispersion quality and suspension stability. Homogenization and stabilization tests were performed to monitor stability overtime. RHA was successfully dispersed in the 3D printing resin at concentrations of up to 1 wt% without the need for surfactant addition. The results contribute to understanding the interaction between inorganic fillers and photocurable polymer matrices. They also support the development of functional resin-based composites for additive manufacturing."
     },
     {
       "category": "PBF",
