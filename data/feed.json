@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:00:38.789927+00:00",
+  "updated": "2026-12-31T23:31:36.692325+00:00",
   "errors": [],
   "items": [
     {
@@ -76,6 +76,15 @@
     },
     {
       "category": "DED·WAAM",
+      "title": "Phthalates in the Plastic Age: Environmental Fate, Human Exposure, Toxicological Impacts, and Microbial Remediation",
+      "url": "https://doi.org/10.70977/jmcra/2026(1)102",
+      "date": "2027-07-20",
+      "source": "OpenAlex",
+      "kind": "논문·연구자료",
+      "evidence": "Phthalates are man-made chemicals commonly utilized as plasticizers to improve the flexibility and durability of plastics found in a wide range of industrial and consumer products. Their widespread use in food packaging, medical devices, construction materials, and personal care items has led to their pervasive presence in the environment. In the present “Plastic Age,” the rise in plastic production and inadequate waste management practices have exacerbated phthalate contamination in both terrestrial and aquatic ecosystems. Due to their non-covalent interactions with polymer matrices, phthalates easily leach into air, water, and soil, resulting in ongoing human exposure through ingestion, inhalation, and skin absorption. Phthalates are identified as endocrine-disrupting chemicals that disrupt hormonal systems and are linked to reproductive toxicity, developmental issues, metabolic irregularities, and possible carcinogenic effects. Their persistence, semi-volatile characteristics, and connection to microplastics increase their environmental mobility and bioavailability. This review emphasizes the environmental fate, exposure routes, and toxicological effects of phthalates, particularly focusing on microbial degradation as a sustainable remediation approach. Grasping these mechanisms is essential for reducing phthalate pollution and safeguarding both environmental and human health."
+    },
+    {
+      "category": "DED·WAAM",
       "title": "Nasal in-situ Transferosomes as a Platform Technology for Nose-to-Brain Drug Delivery",
       "url": "https://doi.org/10.52403/gijhsr.20260303",
       "date": "2027-07-13",
@@ -105,15 +114,6 @@
       "category": "DED·WAAM",
       "title": "Photocurrent Performance of Copper (II) 2, 9, 16, 23-tetra-tert-butyl Phthalocyanine/Carbon Nanotube Active Layer Deposited on Silicon/Silicon Dioxide (Si/SiO2) Substrate",
       "url": "https://doi.org/10.22075/ppam.2026.41075.1221",
-      "date": "2027-05-01",
-      "source": "Progress in Physics of Applied Materials",
-      "kind": "논문·연구자료",
-      "evidence": ""
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "Effect of Annealing Time on Spin-Coated ZnO Thin Film Properties",
-      "url": "https://doi.org/10.22075/ppam.2026.41142.1224",
       "date": "2027-05-01",
       "source": "Progress in Physics of Applied Materials",
       "kind": "논문·연구자료",
@@ -337,6 +337,15 @@
     },
     {
       "category": "FDM",
+      "title": "Annealing Strengthens 3D-Printed PLA–PBS Blends in Material Tests - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVF9jbzUwQ2ctd0dXVDFRNk9mQWx0UXRYd1hibTVFQm42di1xNm9aMDBiR2FhU3pSdUdlM3ZNVEhPYmwxcEhPcFNNc0p3R3FiMkJqYWpPejl0QmFkOE5XSnpUbEZWdnFwbUt0MWNIVThnZ2NsTGs1RDFyTm1KSE9TSmZwWERDdjhHSUVfV1pyTDdaeXJO?oc=5",
+      "date": "Thu, 31 Dec 2026 15:06:46 GMT",
+      "source": "Bioengineer.org",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Annealing Strengthens 3D-Printed PLA–PBS Blends in Material Tests    Bioengineer.org"
+    },
+    {
+      "category": "FDM",
       "title": "Formulation of Polypropylene/Ultra-high Molecular Weight Polyethylene (PP/UHMWPE) as Bio Filament of Fused Filament Fabrication (FFF) for Biomedical 3D Printing",
       "url": "https://doi.org/10.17632/k7zpjkxghv",
       "date": "2027-08-12",
@@ -424,6 +433,15 @@
       "source": "Natural Product Reports",
       "kind": "논문·연구자료",
       "evidence": "Covering: up to 2026Natural products are an important source of medicines, yet their discovery can be a slow and laborious process. The recent development of chemical language models (CLMs), which process string-based molecular representations, is reshaping the field of natural product science. This review provides an overview of the role of CLMs in natural product drug discovery, tracing their evolution from early neural networks to modern large-scale Transformers. We describe how these models accelerate discovery timelines by predicting bioactivity, biosynthetic pathways, and spectral data. Furthermore, we cover their use in proposing novel, natural-product-like scaffolds that expand the computationally explored chemical space. The review also addresses persistent challenges, including the limited availability of natural product data and the need for model interpretability. Finally, we discuss future directions, outlining the current status and prospects for CLM-enabled natural product science."
+    },
+    {
+      "category": "SLA",
+      "title": "Fried Vancraen - Co-founder and Chairman, Materialise - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55ZTJMSF84eEwwTDJrMEhYdy1MVG1NdFRxeE1IUWF4bjRvMzVXeTBWQW5qdmktZTFLbk5CVFpmVGFQQzRpZlJCaTFR?oc=5",
+      "date": "Wed, 30 Dec 2026 08:00:00 GMT",
+      "source": "yespress.io",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Fried Vancraen - Co-founder and Chairman, Materialise    yespress.io"
     },
     {
       "category": "SLA",
@@ -586,6 +604,15 @@
       "source": "Structural durability & health monitoring",
       "kind": "논문·연구자료",
       "evidence": "Truss systems are essential structural components for efficient load transfer in many engineering applications, such as long-span bridges, space and aerospace structures, industrial roofs, transmission towers, and offshore installations. Traditional deterministic methodologies, such as linear finite element modeling, flexibility and stiffness formulations, and static equilibrium principles, have been superseded by data-centric frameworks that incorporate artificial intelligence and AI technologies into truss design. This article highlights contemporary data-driven approaches for assessing, planning, optimizing, and monitoring truss structural health. The study also examines cutting-edge techniques such as surrogate-assisted optimization, topology and size optimization, digital twin-enabled structural management, and machine learning applications for vibration monitoring and damage diagnosis. This paper examines how recent advances in generative design approaches, graph-based neural networks, reinforcement learning frameworks, and physics-informed learning models have affected structural engineering practices. According to the findings, these techniques can greatly increase computational efficiency and structural performance and enable near-real-time structural issue analysis. Despite these advantages, downsides include difficulty maintaining physical realism in trained models, limited training data, uneven data quality, and limited transferability across structural configurations. Finally, the paper outlines future research objectives, focusing on long-term structural optimization, adaptive self-learning structural systems, and the seamless integration of digital twin technologies into truss lifecycle management."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "Effect of Annealing Time on Spin-Coated ZnO Thin Film Properties",
+      "url": "https://doi.org/10.22075/ppam.2026.41142.1224",
+      "date": "2027-05-01",
+      "source": "Progress in Physics of Applied Materials",
+      "kind": "논문·연구자료",
+      "evidence": ""
     },
     {
       "category": "DED·WAAM",
