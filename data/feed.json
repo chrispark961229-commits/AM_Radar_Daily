@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-31T23:31:36.692325+00:00",
+  "updated": "2027-01-01T23:30:27.311167+00:00",
   "errors": [],
   "items": [
-    {
-      "category": "DED·WAAM",
-      "title": "WashU to study metal 3D printing physics aboard ISS - 3D Printing Industry",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUtDWU9FN3hTdFhSenluYnIwNGs1Ykw4SDJJX0RJaHhMVnBsUnJIZklOSGZMcUZhVnN3VmgwdHpEVmVZdDRrNWJhT0hUcWtCbmdFeWEwQk9NWDBJUnkwckNXTDQ5RG5MYkdudnhXaDZwNEpvUzZZU1dvWjFtNV9aUW9vYlMwakdLZmwzRFU0OFMtUjRNLVV2RTJnVQ?oc=5",
-      "date": "Wed, 30 Dec 2026 09:26:59 GMT",
-      "source": "3D Printing Industry",
-      "kind": "뉴스·기관 발표",
-      "evidence": "WashU to study metal 3D printing physics aboard ISS    3D Printing Industry"
-    },
     {
       "category": "DED·WAAM",
       "title": "US Navy Amphibious Assault Ship Uses 3D Printing To Make Replacement Parts At Sea - Marine Insight",
@@ -19,15 +10,6 @@
       "source": "Marine Insight",
       "kind": "뉴스·기관 발표",
       "evidence": "US Navy Amphibious Assault Ship Uses 3D Printing To Make Replacement Parts At Sea    Marine Insight"
-    },
-    {
-      "category": "DED·WAAM",
-      "title": "DISCMAM tests mobile metal 3D printing for repairs and spare parts - 3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTBjR1hzWWpYanFUb3RFM2I1TEF0SUNsWnQzNmhwcmtKY3RzUG5RVlNtc0EtX0poYXp3OF9tQ21wYVRCQms1bWhjYzNFMGVRejYzcUZwbTFiQjNQbHptd0xGSEZBRFNISXZ3eFlVMm5EQW5kRjg0ZVJrSXV3WUhSNXN3d25LdU1wY2RfOXVtQzhiNlVQRnZjN0pGSFgxa1BidnBsaGtRMERiMzJsb3dXMw?oc=5",
-      "date": "Mon, 28 Dec 2026 10:23:54 GMT",
-      "source": "3Druck.com",
-      "kind": "뉴스·기관 발표",
-      "evidence": "DISCMAM tests mobile metal 3D printing for repairs and spare parts    3Druck.com"
     },
     {
       "category": "DED·WAAM",
@@ -130,6 +112,15 @@
     },
     {
       "category": "BAAM",
+      "title": "Analysis of Techniques to Enhance the Properties and Performance of Polyvinyl Chloride in the Footwear Industry",
+      "url": "https://doi.org/10.48309/ajca.2027.555337.1991",
+      "date": "2027-04-01",
+      "source": "Advanced Journal of Chemistry-Section A",
+      "kind": "논문·연구자료",
+      "evidence": ""
+    },
+    {
+      "category": "BAAM",
       "title": "The Gut–Brain Axis Interplay: How Microbiota-Derived Metabolites Influence Neuropharmacological Responses in Treatment-Resistant Depression",
       "url": "https://doi.org/10.5530/ijopp.20270090",
       "date": "2027-02-22",
@@ -184,30 +175,21 @@
     },
     {
       "category": "BAAM",
+      "title": "A Physico-Data Hybrid Driven Approach to Digital Twin Modeling and Coordinated Optimization of Generation-Grid-Load-Storage Systems",
+      "url": "https://doi.org/10.32604/ee.2026.079361",
+      "date": "2027-01-01",
+      "source": "Energy Engineering",
+      "kind": "논문·연구자료",
+      "evidence": "As the penetration of renewable energy in power systems continues to increase, traditional simulation and modeling methods encounter challenges, including low accuracy and high computational costs, when addressing multi-timescale dynamics and complex control. To overcome these challenges, a hybrid physics- and data-driven digital twin modeling approach for source-grid-load-storage systems is proposed. The method introduces a two-stage correction model for the digital twin: first, an initial mechanistic model is established based on factory data of the equipment; second, the control system structure and parameters are refined by comparing actual operational data. Additionally, an adaptive long short-term memory network is employed, integrating physical models and virtual data through a bidirectional feedback mechanism. The adaptive mechanism dynamically adjusts model parameters, constructing a hybrid physics- and data-driven digital twin model for the power system’s generation-grid-load-storage framework, thereby mitigating overfitting. Furthermore, an improved firefly algorithm is adopted to solve the cost-minimization collaborative operation problem of generation-grid-load-storage systems, enhancing the utilization rate of renewable energy. Simulation results demonstrate that the proposed method significantly improves the fitting capability and real-time updating performance of the digital twin model. The enhanced algorithm also strengthens the collaborative operation of generation-grid-load-storage systems, exhibiting superior accuracy and robustness compared to traditional methods."
+    },
+    {
+      "category": "BAAM",
       "title": "Influence of Heat Treatment on Structure Density and Hardness of Al–Mg–Fe–Ni Alloys for High-Density Nuclear Applications",
       "url": "https://doi.org/10.5829/ije.2027.40.01a.02",
       "date": "2027-01-01",
       "source": "International Journal of Engineering",
       "kind": "논문·연구자료",
       "evidence": "The development of aluminum-based cladding materials for nuclear fuel confinement is advancing in line with the increasing demand for high-density fuels. Alloying aluminum with magnesium (Mg), iron (Fe), and nickel (Ni) is expected to improve mechanical strength and thermal stability, thereby compensating for the higher hardness associated with high-density fuels. Heat treatment is a proven strategy to further enhance the performance of Al-based alloys in nuclear applications. In this study, Al–Mg–Fe–Ni alloys were fabricated by arc melting, homogenized, rolled, and subjected to heat treatment at 500 °C for 1.5, 3, and 4.5 h. Structural analysis using XRD and GSAS confirmed the formation of a substitutional solid solution with partial preferred orientation. Heat treatment decreased hardness due to recovery and partial recrystallization, but increased bulk density. The sample treated for 1.5 h exhibited the best balance, with a hardness of 82.81± 0.06 HV and a density of 2.7232 ± 0.0002 g/cm³. These results demonstrate that controlled thermal treatment can be used to optimize the structure–property relationship of Al-based alloys, offering valuable insights for the design of advanced cladding materials for high-density nuclear fuels."
-    },
-    {
-      "category": "BAAM",
-      "title": "Steel Fiber Reinforced Concrete: A Review of Mechanical Properties and Durability",
-      "url": "https://doi.org/10.32604/sdhm.2026.085978",
-      "date": "2027-01-01",
-      "source": "Structural durability & health monitoring",
-      "kind": "논문·연구자료",
-      "evidence": "Steel fiber reinforced concrete (SFRC) has gained extensive attention for its superior crack resistance, toughness, and post-cracking residual capacity. This review provides a comprehensive synthesis of SFRC research covering mechanical properties, fiber–matrix interface bond, durability, structural member behavior, novel materials, and predictive modeling. At the material level, steel fibers improve flexural and tensile behavior most significantly (60%–120%), moderately enhance shear, and contribute limitedly to compressive strength, where their core value lies in converting brittle failure to ductile crushing. The fiber–matrix interface, governed by chemical adhesion, friction, and mechanical anchorage, serves as the critical bridge between micro-mechanisms and macro-performance. SFRC durability exhibits a pronounced dual character—an optimal fiber content (0.5%–2.0%) exists beyond which excessive interfacial transition zones accelerate deterioration. At the member level, fibers enable the transition from brittle shear to ductile flexure in beams and produce synergistic gains with external confinement in columns. Emerging frontiers including recycled steel fibers, UHPFRC, fiber orientation control, multiscale constitutive models, and machine learning prediction are critically reviewed. Key research gaps in thin-walled shells, multi-field coupled durability, and life-cycle validation of recycled SFRC are identified."
-    },
-    {
-      "category": "BAAM",
-      "title": "Unraveling the molecular mechanism of formation temperature mediated SEI evolution from solvation sheath to electrochemical performance",
-      "url": "https://doi.org/10.1039/d6im00249h",
-      "date": "2027-01-01",
-      "source": "Industrial Chemistry and Materials",
-      "kind": "논문·연구자료",
-      "evidence": "Within the investigated system, an intermediate formation temperature balances solvation-mediated reactions and thermal interphase evolution, producing a compact, passivating SEI with low resistance and stable cycling."
     },
     {
       "category": "PBF",
@@ -229,12 +211,12 @@
     },
     {
       "category": "PBF",
-      "title": "Tekna secures $1.6m titanium powder order from US parts manufacturer - VoxelMatters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGJVRVNnMXV1cWZsS1AxVDg3TXJSZVZqbDl0VzZMQ1V3MjdFZWVqVWM1cDc3Q0Y4SjFIOV9pbkx5YmpxXzdzY2YweTFRRkZ2cEJGOHI3MEduclVWb3JacVNYa0ZpalBEb3pvVDRSUlRZcjhnb3V0dURsdmtmeEQzMERqcF9JSUJvVUd5RVZtZkZ6SmdJVGxZbllZekgxZ9IBowFBVV95cUxOWWpkLWJKWWNmeEtlaEV3LXBidWlWS1pwdEhhZWx0c1ItWTZteXJFVDJnb3Nxd3JzZ3I3NU0yRG1CQ0RPZEZjN1h3Mk1OQkVQcWpoQ1pzNFphQTZPSEhGc0F5Vml6OHhSNkNKVUJhSEVZeFdUckN2SGZSS0t1bEhIcGc2a0EwbW1DV29tby1KZUdCN0xMM2lMVjBRLTdka2FvNXdR?oc=5",
-      "date": "Mon, 28 Dec 2026 11:26:19 GMT",
-      "source": "VoxelMatters",
+      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXZ6MkpXOHBVbnd0YWl3bnZTNnNjVnQ1ZGVhRXJZSWVuMk9ySWMzMnVrMHp4QU5vbDJEaGZNbndQUWFKSENQTWlYeEhjdUN4ODRtclkyRmk4MDVRcDhKc0o5c0dNdWxjMC1CT3R0VnZNbE1hbkJfMU5XdTFsTmllRzVMVXdWRUoxX0NPTGJ5aUhiQ003TFdiY0xuWDlOVGN3S2tVYXBjQVpjU3FZMnc?oc=5",
+      "date": "Mon, 28 Dec 2026 01:17:13 GMT",
+      "source": "BioSpace",
       "kind": "뉴스·기관 발표",
-      "evidence": "Tekna secures $1.6m titanium powder order from US parts manufacturer    VoxelMatters"
+      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    BioSpace"
     },
     {
       "category": "PBF",
@@ -244,15 +226,6 @@
       "source": "3Druck.com",
       "kind": "뉴스·기관 발표",
       "evidence": "Metal 3D Printing: Precixion and Purdue Research Reactive Metal Alloys    3Druck.com"
-    },
-    {
-      "category": "PBF",
-      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd3RJcXI1SG9NM0hEZkxzWjl5b2pLb3BKenBxNVhBbTBvXzBaMDhrcFBEMVRsM0szS193ZE5reVNXWElhOUg4TnJ6VEd6dlNTa2lJQmVlUlhnRTlkMXRJdlZwZGlVTnRQTGpoR0pBQk1kbmZvYzlaQ1pRMUJaeEFuRVZIQmNfV3dsQVI2eDlsSFJqMW9Jd1NQQnQtYWpmOFZ2dmlpdFZpQVRGd0dPLUh4NVlpaEx0Mm41NnZWUjJUMlBSQ1JPb1E?oc=5",
-      "date": "Fri, 25 Dec 2026 15:01:00 GMT",
-      "source": "Business Wire",
-      "kind": "뉴스·기관 발표",
-      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    Business Wire"
     },
     {
       "category": "PBF",
@@ -426,15 +399,6 @@
       "evidence": "In this work, various aryl-pyrroles 3a-d were synthesized by condensing different primary amines with 2,5-dimethoxytetrahydrofuran. Then, a Vilsmeier-Haack reaction was performed on the synthesized rings, affording the required formylated derivatives 4a-d with good yields up to 81%. These compounds were subsequently used to generate a series of new unsaturated α-β alkenes via condensation with two different activated methylenes. Beyond the standard spectroscopic characterization IR, ¹H and ¹³C-NMR spectra, X-ray diffraction analysis was also performed. Alternatively, molecular docking was used to predict and discuss possible interactions between these compounds and the active pockets of the crystal structure of water-forming NADPH Oxidase (PDB: 2CDU), revealing satisfying features regarding compounds 6a and 6b. Finally, additional computational investigations such as DFT computations and ADME profile screening were carried out on the top active compounds to gain some insight into their structure-activity correlations. A safe ADMET profile was predicted, and the relation between their electronic structures and their potential reactive sites was determined. KEY WORDS: Pyrrole derivatives, Antioxidant activity, Molecular docking, ADMET, DFT Bull. Chem. Soc. Ethiop. 2027, 41(1), 81-97. DOI: https://dx.doi.org/10.4314/bcse.v41i1.7"
     },
     {
-      "category": "FDM",
-      "title": "Chemical language models for natural product discovery",
-      "url": "https://doi.org/10.1039/d6np00002a",
-      "date": "2027-01-01",
-      "source": "Natural Product Reports",
-      "kind": "논문·연구자료",
-      "evidence": "Covering: up to 2026Natural products are an important source of medicines, yet their discovery can be a slow and laborious process. The recent development of chemical language models (CLMs), which process string-based molecular representations, is reshaping the field of natural product science. This review provides an overview of the role of CLMs in natural product drug discovery, tracing their evolution from early neural networks to modern large-scale Transformers. We describe how these models accelerate discovery timelines by predicting bioactivity, biosynthetic pathways, and spectral data. Furthermore, we cover their use in proposing novel, natural-product-like scaffolds that expand the computationally explored chemical space. The review also addresses persistent challenges, including the limited availability of natural product data and the need for model interpretability. Finally, we discuss future directions, outlining the current status and prospects for CLM-enabled natural product science."
-    },
-    {
       "category": "SLA",
       "title": "Fried Vancraen - Co-founder and Chairman, Materialise - yespress.io",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55ZTJMSF84eEwwTDJrMEhYdy1MVG1NdFRxeE1IUWF4bjRvMzVXeTBWQW5qdmktZTFLbk5CVFpmVGFQQzRpZlJCaTFR?oc=5",
@@ -526,12 +490,30 @@
     },
     {
       "category": "기타 소식",
+      "title": "Research on a Comprehensive Value Evaluation Model for Grid-Forming Energy Storage from a Power System Resilience Perspective",
+      "url": "https://doi.org/10.32604/ee.2026.079148",
+      "date": "2027-01-01",
+      "source": "Energy Engineering",
+      "kind": "논문·연구자료",
+      "evidence": "Faced with challenges such as declining system inertia and increased oscillation risks due to the weakening of synchronous stability mechanisms in power systems with high penetration of renewable energy, the deep strategic value of grid-forming energy storage—a key technology capable of autonomously establishing grid voltage and frequency—proves difficult to fully quantify within traditional economically-oriented energy storage evaluation systems. To address this, this paper constructs a comprehensive value evaluation indicator system for grid-forming energy storage encompassing four dimensions: stability, economic efficiency, reliability, and synergy. It proposes a hybrid decision-making model integrating a combined weighting method Grey-DEMATEL-CRITIC-Game Theory and a comprehensive evaluation approach GRA-MARCOS, to achieve scientific quantification and precise comparison of the multi-dimensional value of grid-forming energy storage. Case studies across five typical application scenarios reveal that the indicators for renewable energy hosting capacity increase, critical load guarantee duration, and virtual inertia support capacity rank highest in weight, highlighting the core value of grid-forming energy storage in system synergy, reliable support, and stability enhancement. The comprehensive evaluation results show that the overall utility function values across the scenarios range between 0.4110 and 0.4484, ranked as follows: High-Penetration Renewable Energy Base (0.4484) > Industrial Park (0.4446) > Islanded Microgrid (0.4406) > Urban Power Grid (0.4254) > Remote Weak Grid (0.4110). This verifies the model’s effectiveness in discerning the value realisation degree of grid-forming energy storage across different scenarios. Further validation confirms that the proposed method outperforms traditional models in both ranking consistency and sample discrimination, demonstrating strong robustness and distinguishing capability."
+    },
+    {
+      "category": "기타 소식",
       "title": "VAR fabric chemically anchored onto covalently multi-modified carbon nanotubes with improved ultraviolet-shielding and antibacterial properties",
       "url": "https://doi.org/10.1039/d6nr03364d",
       "date": "2027-01-01",
       "source": "Nanoscale",
       "kind": "논문·연구자료",
       "evidence": "In this study, we functionalized multi-walled carbon nanotubes (MWCNTs) using diazonium salts with three different components, each terminating in distinct amine-protected groups. This approach allows for selective deprotection and subsequent functionalization with target molecules. Specifically, after the first and second deprotection steps, the amines were coupled with benzotriazole and employed as nucleation centers for the growth of silver nanoparticles, respectively. The subsequent deprotected sites on multi-modified MWCNTs were able to react with VAR fabrics, specifically with the cellulose component. The resulting material is a hybrid in which all the target species are covalently bound, coating and interconnecting the VAR fibers. IR and Raman spectroscopy proved to be essential for understanding the chemical nature, while TEM and EDX revealed the morphology of the material. The resulting functionalized VAR fabric exhibits remarkable properties, including movement tracking, hydrophobicity, and preservation of the mechanical strength as well as thermal stability due to the presence of MWCNTs, UV shielding provided by benzotriazole, and antibacterial activity enhanced by silver nanoparticles. The ultimate strength and IR spectroscopy, employed as representative evaluation techniques, confirm the stability of the material for three years and after a washing cycle of 6 hours at 80 °C, while the retention of Ag nanoparticles was confirmed by SEM imaging. This modified VAR fabric is of great interest for the fabrication of textiles designed for harsh conditions, such as sports apparel, as it helps preserve the textile integrity and contributes to the protection of users through its multifunctional properties."
+    },
+    {
+      "category": "기타 소식",
+      "title": "Steel Fiber Reinforced Concrete: A Review of Mechanical Properties and Durability",
+      "url": "https://doi.org/10.32604/sdhm.2026.085978",
+      "date": "2027-01-01",
+      "source": "Structural durability & health monitoring",
+      "kind": "논문·연구자료",
+      "evidence": "Steel fiber reinforced concrete (SFRC) has gained extensive attention for its superior crack resistance, toughness, and post-cracking residual capacity. This review provides a comprehensive synthesis of SFRC research covering mechanical properties, fiber–matrix interface bond, durability, structural member behavior, novel materials, and predictive modeling. At the material level, steel fibers improve flexural and tensile behavior most significantly (60%–120%), moderately enhance shear, and contribute limitedly to compressive strength, where their core value lies in converting brittle failure to ductile crushing. The fiber–matrix interface, governed by chemical adhesion, friction, and mechanical anchorage, serves as the critical bridge between micro-mechanisms and macro-performance. SFRC durability exhibits a pronounced dual character—an optimal fiber content (0.5%–2.0%) exists beyond which excessive interfacial transition zones accelerate deterioration. At the member level, fibers enable the transition from brittle shear to ductile flexure in beams and produce synergistic gains with external confinement in columns. Emerging frontiers including recycled steel fibers, UHPFRC, fiber orientation control, multiscale constitutive models, and machine learning prediction are critically reviewed. Key research gaps in thin-walled shells, multi-field coupled durability, and life-cycle validation of recycled SFRC are identified."
     },
     {
       "category": "기타 소식",
@@ -577,6 +559,60 @@
       "source": "Journal of Pharmacy Practice and Community Medicine",
       "kind": "논문·연구자료",
       "evidence": "Quality Control (QC) and Quality Assurance (QA) are key elements in the pharmaceutical sector. They help to ensure the safety, efficacy and consistency of medicines. This article discusses the purpose of QC and QA for pharmaceutical manufacturing in the modern era and outlines their development, principles and problems relating to the application of technology and universal quality standards. The article reaffirms the need for continuous and seamless improvement in the maintenance of quality system improvements that are responsible for global health standards and that can be applied to licensed drugs in a wide range of settings, ensuring the effectiveness of medicines delivered to patients in a sustainable manner. QC and QA are important components in pharmaceutical production. Their combined function is to ensure that all products are safe, efficient and reliable. As the industry evolves and moves toward digitalization, automation and data-centric systems, QC and QA evolve from reactive functions to predictive and preventive tools. Continuous improvements, regulatory compliance and the adoption of technology will shape the future of pharmaceutical quality. This paper also analyzes the beneficial use of Artificial Intelligence (AI) within the pharmaceutical sector throughout all phases, from drug discovery to drug development, as well as in various departments. Besides necessitating less human labor, it also improves the efficacy of clinical research and pharmaceutical output while diminishing the likelihood of mistake. The report examines the existing challenges in the implementation of AI within the pharmaceutical sector. Furthermore, it evaluates existing challenges and proposes remedies."
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "WashU to study metal 3D printing physics aboard ISS - 3D Printing Industry",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUtDWU9FN3hTdFhSenluYnIwNGs1Ykw4SDJJX0RJaHhMVnBsUnJIZklOSGZMcUZhVnN3VmgwdHpEVmVZdDRrNWJhT0hUcWtCbmdFeWEwQk9NWDBJUnkwckNXTDQ5RG5MYkdudnhXaDZwNEpvUzZZU1dvWjFtNV9aUW9vYlMwakdLZmwzRFU0OFMtUjRNLVV2RTJnVQ?oc=5",
+      "date": "Wed, 30 Dec 2026 09:26:59 GMT",
+      "source": "3D Printing Industry",
+      "kind": "뉴스·기관 발표",
+      "evidence": "WashU to study metal 3D printing physics aboard ISS    3D Printing Industry"
+    },
+    {
+      "category": "DED·WAAM",
+      "title": "DISCMAM tests mobile metal 3D printing for repairs and spare parts - 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTBjR1hzWWpYanFUb3RFM2I1TEF0SUNsWnQzNmhwcmtKY3RzUG5RVlNtc0EtX0poYXp3OF9tQ21wYVRCQms1bWhjYzNFMGVRejYzcUZwbTFiQjNQbHptd0xGSEZBRFNISXZ3eFlVMm5EQW5kRjg0ZVJrSXV3WUhSNXN3d25LdU1wY2RfOXVtQzhiNlVQRnZjN0pGSFgxa1BidnBsaGtRMERiMzJsb3dXMw?oc=5",
+      "date": "Mon, 28 Dec 2026 10:23:54 GMT",
+      "source": "3Druck.com",
+      "kind": "뉴스·기관 발표",
+      "evidence": "DISCMAM tests mobile metal 3D printing for repairs and spare parts    3Druck.com"
+    },
+    {
+      "category": "BAAM",
+      "title": "Unraveling the molecular mechanism of formation temperature mediated SEI evolution from solvation sheath to electrochemical performance",
+      "url": "https://doi.org/10.1039/d6im00249h",
+      "date": "2027-01-01",
+      "source": "Industrial Chemistry and Materials",
+      "kind": "논문·연구자료",
+      "evidence": "Within the investigated system, an intermediate formation temperature balances solvation-mediated reactions and thermal interphase evolution, producing a compact, passivating SEI with low resistance and stable cycling."
+    },
+    {
+      "category": "PBF",
+      "title": "Tekna secures $1.6m titanium powder order from US parts manufacturer - VoxelMatters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGJVRVNnMXV1cWZsS1AxVDg3TXJSZVZqbDl0VzZMQ1V3MjdFZWVqVWM1cDc3Q0Y4SjFIOV9pbkx5YmpxXzdzY2YweTFRRkZ2cEJGOHI3MEduclVWb3JacVNYa0ZpalBEb3pvVDRSUlRZcjhnb3V0dURsdmtmeEQzMERqcF9JSUJvVUd5RVZtZkZ6SmdJVGxZbllZekgxZ9IBowFBVV95cUxOWWpkLWJKWWNmeEtlaEV3LXBidWlWS1pwdEhhZWx0c1ItWTZteXJFVDJnb3Nxd3JzZ3I3NU0yRG1CQ0RPZEZjN1h3Mk1OQkVQcWpoQ1pzNFphQTZPSEhGc0F5Vml6OHhSNkNKVUJhSEVZeFdUckN2SGZSS0t1bEhIcGc2a0EwbW1DV29tby1KZUdCN0xMM2lMVjBRLTdka2FvNXdR?oc=5",
+      "date": "Mon, 28 Dec 2026 11:26:19 GMT",
+      "source": "VoxelMatters",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Tekna secures $1.6m titanium powder order from US parts manufacturer    VoxelMatters"
+    },
+    {
+      "category": "PBF",
+      "title": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd3RJcXI1SG9NM0hEZkxzWjl5b2pLb3BKenBxNVhBbTBvXzBaMDhrcFBEMVRsM0szS193ZE5reVNXWElhOUg4TnJ6VEd6dlNTa2lJQmVlUlhnRTlkMXRJdlZwZGlVTnRQTGpoR0pBQk1kbmZvYzlaQ1pRMUJaeEFuRVZIQmNfV3dsQVI2eDlsSFJqMW9Jd1NQQnQtYWpmOFZ2dmlpdFZpQVRGd0dPLUh4NVlpaEx0Mm41NnZWUjJUMlBSQ1JPb1E?oc=5",
+      "date": "Fri, 25 Dec 2026 15:01:00 GMT",
+      "source": "Business Wire",
+      "kind": "뉴스·기관 발표",
+      "evidence": "Precixion Inc. and Purdue University Sign Five-Year Research Agreement    Business Wire"
+    },
+    {
+      "category": "FDM",
+      "title": "Chemical language models for natural product discovery",
+      "url": "https://doi.org/10.1039/d6np00002a",
+      "date": "2027-01-01",
+      "source": "Natural Product Reports",
+      "kind": "논문·연구자료",
+      "evidence": "Covering: up to 2026Natural products are an important source of medicines, yet their discovery can be a slow and laborious process. The recent development of chemical language models (CLMs), which process string-based molecular representations, is reshaping the field of natural product science. This review provides an overview of the role of CLMs in natural product drug discovery, tracing their evolution from early neural networks to modern large-scale Transformers. We describe how these models accelerate discovery timelines by predicting bioactivity, biosynthetic pathways, and spectral data. Furthermore, we cover their use in proposing novel, natural-product-like scaffolds that expand the computationally explored chemical space. The review also addresses persistent challenges, including the limited availability of natural product data and the need for model interpretability. Finally, we discuss future directions, outlining the current status and prospects for CLM-enabled natural product science."
     },
     {
       "category": "기타 소식",
